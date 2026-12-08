@@ -2,6 +2,7 @@
 // original course: automatically checked exercises + completed interactive blocks + checkpoint parts.
 import type { Progress } from './progress';
 import type { Course, Exercise, Lesson, Module } from './types';
+import { parseRoute } from './route';
 
 export const QUIZ_PASS_PERCENT = 70;
 
@@ -76,4 +77,33 @@ export function exerciseState(P: Progress, id: string): ExerciseState {
 export function nextLesson(course: Course, P: Progress): { mod: Module; lesson: Lesson } {
   for (const mod of course.modules) for (const lesson of mod.lessons) if (!P.lessons[lesson.id]) return { mod, lesson };
   return { mod: course.modules[0], lesson: course.modules[0].lessons[0] };
+}
+
+export type StudyActivity =
+  | { kind: 'lesson'; mod: Module; lesson: Lesson; hash: string }
+  | { kind: 'checkpoint'; mod: Module; hash: string }
+  | { kind: 'review'; hash: 'review' };
+
+/** Recommend a checkpoint before moving beyond a read module. Explicitly visited unfinished
+ * work can still be resumed; this is guidance, never a lock on the rest of the course. */
+export function nextStudyActivity(course: Course, P: Progress): StudyActivity {
+  const unfinished = (mod: Module): StudyActivity | null => {
+    const lesson = mod.lessons.find(l => !P.lessons[l.id]);
+    if (lesson) return { kind: 'lesson', mod, lesson, hash: lesson.id };
+    if (mod.checkpoint && !checkpointCompleted(course, P, mod)) return { kind: 'checkpoint', mod, hash: mod.id + '-cp' };
+    return null;
+  };
+  const last = parseRoute(course, P.last ?? '');
+  if (last.kind === 'lesson') {
+    const lesson = last.mod.lessons[last.idx];
+    if (!P.lessons[lesson.id]) return { kind: 'lesson', mod: last.mod, lesson, hash: lesson.id };
+    const next = unfinished(last.mod);
+    if (next) return next;
+  }
+  if (last.kind === 'checkpoint' && !checkpointCompleted(course, P, last.mod)) return { kind: 'checkpoint', mod: last.mod, hash: last.hash };
+  for (const mod of course.modules) {
+    const next = unfinished(mod);
+    if (next) return next;
+  }
+  return { kind: 'review', hash: 'review' };
 }

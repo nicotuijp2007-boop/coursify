@@ -1,15 +1,29 @@
-# Wft Basis: first usable release
+# Wft Basis: available course modules
 
 ## What is available
 
 Open the course catalogue, then **Wft Basis — Van klantvraag naar vakkennis**, or use
-`/?course=wft-basis#home` directly after sign-in. This release adds two complete course modules with
-ten Dutch lessons. It covers the first part of the planned programme; it is not the whole Wft syllabus.
-The remaining ten modules are listed as planned and do not masquerade as available lesson links.
+`/?course=wft-basis#home` directly after sign-in. This release offers five course modules with
+twenty-eight Dutch lessons: professional conduct; money, payments and saving; investing;
+responsible borrowing; and mortgages. It covers the first part of the planned programme;
+it is not the whole Wft syllabus. The remaining seven modules are listed as planned.
+
+| Module | Lessons | Approximate hours | Lesson / review questions | Checkpoint questions |
+| --- | ---: | ---: | ---: | ---: |
+| 01 — De klant en professioneel handelen | 4 | 2 | 12 / 8 | 6 |
+| 02 — Geld, betalen en sparen | 6 | 3.5 | 18 / 12 | 6 |
+| 03 — Beleggen en risico begrijpen | 6 | 3 | 18 / 12 | 8 |
+| 04 — Verantwoord lenen | 6 | 3.5 | 18 / 12 | 7 |
+| 05 — Een woning financieren | 6 | 3.5 | 18 / 12 | 8 |
+
+The available content totals 28 lessons, 140 practice/review questions and 35 checkpoint questions,
+plus 28 supplementary interactive activities, 28 written reflections and five applied client cases.
+The 15.5-hour estimate includes lessons, practice and checkpoints; additional spaced review takes
+extra time. The eight-week roadmap remains a planning estimate for the eventual full course.
 
 The design reuses Coursify's typefaces, petrol palette, lesson structure, interactive blocks,
 checkpoints and account navigation. The Wft home page adds a client-case introduction, the next
-lesson, a review queue, evidence summaries, a source page and the full roadmap. A sixty-minute
+study activity, a review queue, evidence summaries, a source page and the full roadmap. A sixty-minute
 daily routine is a planning aid, not a promise of an exam date or a required daily quota.
 
 The detailed objective inventory and partial-coverage notes are in [COVERAGE.md](COVERAGE.md).
@@ -38,6 +52,13 @@ silently become recall evidence. A module-completion tick requires its lessons t
 checkpoint parts to be completed; the checkpoint quiz's 70% practice guideline is separate from the
 official examination pass mark.
 
+After all lessons in a module have been marked read, the dashboard recommends that module's
+checkpoint until both the quiz and self-assessed client case are complete. It then recommends the
+next unread lesson. An explicitly visited unfinished lesson in another module can still be resumed;
+there are no prerequisite locks. Once the available modules are complete, the dashboard suggests
+review rather than looping back to the first lesson. Counts and available-module links are derived
+from the course data, so later modules do not leave a stale two-module release notice.
+
 Review only includes topics the learner has read or attempted. It prefers unused review families and
 then the least recently attempted review item. The first independent successful attempt schedules
 review after one day; further spaced successes use intervals of 3, 7, 14 and 30 days. An incorrect
@@ -55,6 +76,7 @@ the current question before the learner has read its feedback. The learner expli
 | `src/lib/study.ts` | Deterministic grading, number parsing, validated attempts and review scheduling |
 | `src/components/Practice.tsx` | Accessible Dutch input, feedback, hints and attempt persistence |
 | `src/pages/Study.tsx` | Wft dashboard, review, roadmap, sources and exam information |
+| `src/lib/course-progress.ts` | Activity counts, checkpoint completion and next-study recommendation |
 | `src/lib/language.ts` | Small English/Dutch helper for shared learning components |
 | `src/styles/study.css` | Responsive additions using the existing Coursify theme |
 
@@ -96,7 +118,10 @@ table; they do not write to real learner accounts. Screenshots and logs go to ig
 Study unit tests cover locale parsing, invalid inputs, answer keys, saved-data validation, assistance,
 spaced recall, setbacks and scheduling. Content integrity tests check lesson and kit references, valid
 question keys, sources, distinct review families, roadmap reachability, completion boundaries and
-progress compatibility. Browser checks cover the actual mounted learning flow and persisted results.
+progress compatibility. Browser checks cover the actual mounted learning flow, persisted results,
+checkpoint recommendations and every available lesson at a narrow screen width.
+The calculation audit also independently recomputes all 24 numeric practice keys in modules 03–05
+from their stated quantities and checks Dutch decimal input against those results.
 
 ## Continuing the course
 

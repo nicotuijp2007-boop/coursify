@@ -2,7 +2,7 @@ import { ArrowRight, Check, Flag, Play, Target } from 'lucide-react';
 import { Banners } from '@/components/Banners';
 import { Html } from '@/components/Html';
 import { Reveal } from '@/components/ui';
-import { QUIZ_PASS_PERCENT, checkpointCompleted, lessonProgress, moduleProgress } from '@/lib/course-progress';
+import { QUIZ_PASS_PERCENT, checkpointCompleted, lessonProgress, moduleProgress, nextStudyActivity } from '@/lib/course-progress';
 import type { Module } from '@/lib/types';
 import { useApp } from '@/state/app';
 import { courseTranslator } from '@/lib/language';
@@ -12,7 +12,15 @@ export function ModulePage({ mod }: { mod: Module }) {
   const t = courseTranslator(course);
   const pr = moduleProgress(course, P, mod);
   const nm = course.modules[course.modules.indexOf(mod) + 1];
-  const firstOpen = mod.lessons.find(l => !P.lessons[l.id]) ?? mod.lessons[0];
+  const unread = mod.lessons.find(l => !P.lessons[l.id]);
+  const firstOpen = unread ?? mod.lessons[0];
+  const nextIsCheckpoint = !!course.study && !unread && !!mod.checkpoint && !checkpointCompleted(course, P, mod);
+  const nextStudy = course.study && !unread && !nextIsCheckpoint ? nextStudyActivity(course, P) : null;
+  const continueHash = nextIsCheckpoint ? mod.id + '-cp' : nextStudy?.hash ?? firstOpen?.id ?? mod.id + '-cp';
+  const continueLabel = nextIsCheckpoint || nextStudy?.kind === 'checkpoint' ? 'Naar de moduletoets'
+    : nextStudy?.kind === 'review' ? 'Naar herhalen'
+    : nextStudy ? 'Verder met de cursus'
+    : mod.lessons.some(l => P.lessons[l.id]) ? t('Continue', 'Verdergaan') : t('Start the first lesson', 'Start de eerste les');
   const best = P.quizBest[mod.id];
   return (
     <>
@@ -27,7 +35,7 @@ export function ModulePage({ mod }: { mod: Module }) {
           {mod.kind !== 'core' && <span className="mp-chip" data-tone="muted">{t('Optional', 'Optioneel')}</span>}
           {pr.done > 0 && <span className="mp-chip" data-tone="ok">{pr.pct}% {t('done', 'afgerond')}</span>}
         </div>
-        <a className="btn-primary" href={'#' + (firstOpen?.id ?? mod.id + '-cp')}><Play size={16} aria-hidden="true" />{mod.lessons.some(l => P.lessons[l.id]) ? t('Continue', 'Verdergaan') : t('Start the first lesson', 'Start de eerste les')}</a>
+        <a className="btn-primary" href={'#' + continueHash}><Play size={16} aria-hidden="true" />{continueLabel}</a>
       </header>
       <Banners />
 

@@ -7,12 +7,13 @@ their progress is saved to their account per course, so it follows them to every
 ## Wft Basis course
 
 The Dutch **Wft Basis — Van klantvraag naar vakkennis** pilot is at `/?course=wft-basis`.
-It adds the first two modules of a planned twelve-module course: professional conduct and money,
-payments and saving. Lessons use fictional client cases, short activities, worked calculations,
+It adds the first five modules of a planned twelve-module course: professional conduct; money,
+payments and saving; investing; responsible borrowing; and mortgages. Lessons use fictional client cases, short activities, worked calculations,
 practice with explanations, and later review questions. The existing SQL course keeps its English UI.
 
 The Wft dashboard separates lessons read, independent correct answers and later retention. Progress
 uses the existing account save mechanism; this release needs no Supabase migration or model API key.
+After a module's reading, the dashboard recommends its quiz and client case before the next module.
 The remaining modules and full weighted mock exams are visibly planned. The pilot does not issue a
 certificate or claim that completing it makes a learner ready for the official exam.
 

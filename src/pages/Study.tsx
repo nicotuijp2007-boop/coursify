@@ -3,8 +3,7 @@ import { ArrowRight, ArrowUpRight, BookOpen, Check, ChevronLeft, Clock, FileText
 import { Banners } from '@/components/Banners';
 import { PracticeCard } from '@/components/Practice';
 import { Reveal } from '@/components/ui';
-import { nextLesson, moduleProgress } from '@/lib/course-progress';
-import { parseRoute } from '@/lib/route';
+import { nextStudyActivity, moduleProgress } from '@/lib/course-progress';
 import { reviewQueue, studyConcepts, type PracticeAttempt, type PracticeQuestion } from '@/lib/study';
 import { useApp } from '@/state/app';
 
@@ -50,11 +49,11 @@ export function StudyHome() {
   const read = lessons.filter(l => P.lessons[l.id]).length;
   const independent = concepts.filter(c => c.independentCorrect > 0).length;
   const retained = concepts.filter(c => c.status === 'retained').length;
-  const next = nextLesson(course, P);
-  const last = P.last ? parseRoute(course, P.last) : null;
-  const resume = last?.kind === 'lesson' && !P.lessons[last.mod.lessons[last.idx].id] ? last.mod.lessons[last.idx] : next.lesson;
-  const allRead = read === lessons.length;
-  const started = read > 0 || last?.kind === 'lesson' || concepts.some(c => c.latestAt !== null);
+  const next = nextStudyActivity(course, P);
+  const started = read > 0 || !!P.last || concepts.some(c => c.latestAt !== null);
+  const nextTitle = next.kind === 'lesson' ? next.lesson.title : next.kind === 'checkpoint' ? `Moduletoets: ${next.mod.title}` : 'Maak de kennis van jou';
+  const nextLead = next.kind === 'lesson' ? next.lesson.goal : next.kind === 'checkpoint' ? 'Verbind wat je hebt geleerd in een oefenquiz en een klantcasus. Gebruik de feedback om te kiezen wat je nog wilt herhalen.' : 'De beschikbare lessen en moduletoetsen zijn afgerond. Gebruik andere voorbeelden om te ontdekken wat je zelfstandig blijft onthouden.';
+  const nextLabel = next.kind === 'lesson' ? (started ? 'Verder leren' : 'Start de eerste les') : next.kind === 'checkpoint' ? 'Naar de moduletoets' : 'Naar herhalen';
   const future = concepts.flatMap(c => c.dueAt !== null && c.dueAt > Date.now() ? [c.dueAt] : []);
   const nextDue = future.length ? Math.min(...future) : null;
 
@@ -82,16 +81,16 @@ export function StudyHome() {
       </header>
 
       <Banners />
-      <div className="study-release-note"><BookOpen size={19} aria-hidden="true" /><p><strong>Je kunt nu modules 1 en 2 volgen.</strong> Dit is de eerste versie van de cursus. De overige {plan.plannedModules - course.modules.length} modules en volledige proefexamens staan op de leerroute.</p></div>
+      <div className="study-release-note"><BookOpen size={19} aria-hidden="true" /><p><strong>Je kunt nu {course.modules.length} van de {plan.plannedModules} modules volgen.</strong> De cursus is in opbouw. De overige {plan.plannedModules - course.modules.length} modules en volledige proefexamens staan op de leerroute.</p></div>
 
       <section className="study-today section" aria-labelledby="today-heading">
         <div className="study-section-title"><div><div className="mp-eyebrow">Een haalbare volgende stap</div><h2 id="today-heading">Vandaag aan de slag</h2></div><span className="mp-chip" data-tone="muted">Jouw tempo</span></div>
         <div className="study-today-grid">
           <Reveal className="card study-next-card">
-            <div className="study-card-label"><BookOpen size={18} aria-hidden="true" />{allRead ? 'Alle beschikbare lessen gelezen' : started ? 'Ga verder met je les' : 'Begin bij de klant'}</div>
-            <h3>{allRead ? 'Maak de kennis van jou' : resume.title}</h3>
-            <p>{allRead ? 'Gebruik de moduletoetsen en herhaalvragen om te ontdekken wat je zelfstandig kunt toepassen.' : resume.goal}</p>
-            <div className="study-next-foot"><span className="muted small">{allRead ? 'Oefenen en terughalen' : `Les ${resume.num} · ongeveer ${resume.minutes} minuten`}</span><a className="btn-primary" href={allRead ? '#review' : '#' + resume.id}>{allRead ? 'Naar herhalen' : started ? 'Verder leren' : 'Start de eerste les'}<ArrowRight size={16} aria-hidden="true" /></a></div>
+            <div className="study-card-label"><BookOpen size={18} aria-hidden="true" />{next.kind === 'review' ? 'Blijf oefenen' : next.kind === 'checkpoint' ? 'Breng de module samen' : started ? 'Ga verder met je les' : 'Begin bij de klant'}</div>
+            <h3>{nextTitle}</h3>
+            <p>{nextLead}</p>
+            <div className="study-next-foot"><span className="muted small">{next.kind === 'lesson' ? `Les ${next.lesson.num} · ongeveer ${next.lesson.minutes} minuten` : next.kind === 'checkpoint' ? `Module ${next.mod.num} · quiz en klantcasus` : 'Oefenen en terughalen'}</span><a className="btn-primary" href={'#' + next.hash}>{nextLabel}<ArrowRight size={16} aria-hidden="true" /></a></div>
           </Reveal>
           <Reveal className="card study-review-card" delay={70}>
             <div className="study-card-label"><RefreshCw size={18} aria-hidden="true" />Even terughalen</div>
@@ -113,7 +112,7 @@ export function StudyHome() {
       </section>
 
       <section className="section" aria-labelledby="available-heading">
-        <div className="study-section-title"><div><div className="mp-eyebrow">Je eerste leerweek</div><h2 id="available-heading">De basis begint hier</h2></div><a className="study-text-link" href="#roadmap">Alle {plan.plannedModules} modules <ArrowRight size={16} aria-hidden="true" /></a></div>
+        <div className="study-section-title"><div><div className="mp-eyebrow">Stap voor stap verder</div><h2 id="available-heading">Jouw beschikbare modules</h2></div><a className="study-text-link" href="#roadmap">Alle {plan.plannedModules} modules <ArrowRight size={16} aria-hidden="true" /></a></div>
         <div className="mod-grid study-available-grid">
           {course.modules.map((m, i) => {
             const progress = moduleProgress(course, P, m);
@@ -157,7 +156,9 @@ export function ReviewPage() {
     setAnswers({}); setIndex(0); setSessionNumber(n => n + 1);
   };
   const firstTryCorrect = Object.values(answers).filter(a => a.correct && !a.assisted).length;
-  const next = nextLesson(course, P).lesson;
+  const next = nextStudyActivity(course, P);
+  const continueHash = next.kind === 'review' ? 'roadmap' : next.hash;
+  const continueLabel = next.kind === 'checkpoint' ? 'Naar de moduletoets' : next.kind === 'review' ? 'Bekijk de leerroute' : 'Verder met een les';
   return (
     <>
       <StudyHeading eyebrow="Kennis terughalen" title="Even herhalen" lead="Andere voorbeelden, dezelfde belangrijke ideeën. Geef eerst zelf antwoord; daarna krijg je de uitleg." />
@@ -165,7 +166,7 @@ export function ReviewPage() {
       {session === null && <div className="card study-session-intro">
         <RefreshCw size={30} aria-hidden="true" /><h2>{due.length ? `${due.length} onderwerpen klaar om te herhalen` : 'Je bent bij voor nu'}</h2>
         <p>{due.length ? `Deze sessie bevat ${Math.min(8, due.length)} vragen. Je krijgt de uitleg na iedere vraag en gaat zelf door naar de volgende.` : 'Herhalingen verschijnen na een gelezen les of een oefenpoging. Daarna plannen we ze met tussenpozen opnieuw.'}</p>
-        <div className="btn-row">{due.length > 0 && <button className="btn-primary" type="button" onClick={start}>Start herhaling <ArrowRight size={16} aria-hidden="true" /></button>}<a className="btn-secondary" href={'#' + next.id}>Verder met een les</a></div>
+        <div className="btn-row">{due.length > 0 && <button className="btn-primary" type="button" onClick={start}>Start herhaling <ArrowRight size={16} aria-hidden="true" /></button>}<a className="btn-secondary" href={'#' + continueHash}>{continueLabel}</a></div>
       </div>}
       {current && session && <section className="study-session" aria-label="Herhaalsessie">
         <div className="study-session-head"><h2 className="study-session-label" ref={sessionHeading} tabIndex={-1}>Vraag {index + 1} van {session.length}</h2><span className="muted small">Eerst zelf proberen</span></div>
@@ -177,7 +178,7 @@ export function ReviewPage() {
         <Check size={32} aria-hidden="true" /><h2 ref={sessionHeading} tabIndex={-1}>Goed dat je het hebt teruggehaald</h2>
         <p>{firstTryCorrect} van de {session!.length} vragen waren bij de eerste poging goed zonder hulp. Je antwoorden zijn toegevoegd aan je voortgang.</p>
         <p className="muted">Lastige onderwerpen komen eerder terug. Een goed antwoord vandaag is een stap; een later, ander voorbeeld laat zien wat je hebt onthouden.</p>
-        <div className="btn-row"><a className="btn-primary" href="#home">Terug naar mijn leerwerkplek</a><a className="btn-secondary" href={'#' + next.id}>Verder leren</a></div>
+        <div className="btn-row"><a className="btn-primary" href="#home">Terug naar mijn leerwerkplek</a><a className="btn-secondary" href={'#' + continueHash}>{continueLabel}</a></div>
       </div>}
       <section className="section" aria-labelledby="review-method"><h2 id="review-method">Zo kiezen we je herhalingen</h2>
         <div className="prose"><p>We gebruiken alleen onderwerpen die je al hebt gelezen of geprobeerd. Nieuwe voorbeelden hebben voorrang. Een eerste herhaling volgt meestal na een dag; bij succes wordt de tussenpoos langer. Na een fout in een herhaalsessie komt het onderwerp eerder terug.</p>
@@ -212,7 +213,7 @@ export function StudySourcesPage() {
   return <>
     <StudyHeading eyebrow="Controleerbare uitleg" title="Bronnen en leerstof" lead="Bij iedere les en oefenvraag kun je terugvinden waarop de uitleg is gebaseerd. De situaties en vragen zijn voor deze cursus geschreven." />
     <div className="card study-source-profile"><ShieldCheck size={25} aria-hidden="true" /><div><h2>Examenprofiel {plan.exam.profile}</h2><p>Uitgangspunt: examens vanaf {date(plan.exam.validFrom)}, met wet- en regelgeving op {date(plan.exam.lawReferenceDate)}. Bij een latere examenperiode moet de leerstof opnieuw worden gecontroleerd.</p></div></div>
-    <section className="section"><h2>Wat deze versie behandelt</h2><div className="prose"><p>De eerste twee modules behandelen professioneel handelen en de basis van geld, betalen en sparen. Het ontbrekende hoofdstuk over professioneel gedrag en de aanvullende privacydoelen zijn uitgewerkt met officiële bronnen.</p><p>Beleggen, kredieten, verzekeringen, belastingen en de overige onderdelen volgen in de geplande modules. De beschikbare lessen vormen dus nog geen volledige voorbereiding op Wft Basis.</p></div><a className="study-text-link" href="#roadmap">Bekijk de dekking per module <ArrowRight size={16} aria-hidden="true" /></a></section>
+    <section className="section"><h2>Wat deze versie behandelt</h2><div className="prose"><p>Er zijn {course.modules.length} modules met {course.modules.reduce((n, m) => n + m.lessons.length, 0)} lessen beschikbaar:</p><ul>{course.modules.map(m => <li key={m.id}><a href={'#' + m.id}>{m.title}</a></li>)}</ul><p>Het ontbrekende hoofdstuk over professioneel gedrag en aanvullende doelen zijn uitgewerkt met officiële bronnen. Regels en bedragen zijn gecontroleerd voor de gekozen examenperiode.</p><p>De resterende modules en volledige proefexamens staan op de leerroute. De beschikbare lessen vormen nog geen volledige voorbereiding op Wft Basis.</p></div><a className="study-text-link" href="#roadmap">Bekijk de dekking per module <ArrowRight size={16} aria-hidden="true" /></a></section>
     <section className="section" aria-labelledby="sources-heading"><h2 id="sources-heading">Bronnen bij de lessen</h2><ul className="study-sources">
       {Object.entries(course.sources ?? {}).map(([id, source]) => <li className="card" key={id}><div><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}<ArrowUpRight size={15} aria-hidden="true" /></a>{source.section && <p>{source.section}</p>}{source.checkedAt && <p className="small muted">Gecontroleerd op {date(source.checkedAt)}{source.referenceDate ? ` · referentie ${date(source.referenceDate)}` : ''}</p>}</div></li>)}
     </ul></section>
@@ -226,6 +227,6 @@ export function StudyExamPage() {
     <StudyHeading eyebrow="Weten waar je naartoe werkt" title="Je Wft Basis-examen" lead="Oefen kennis, berekeningen en professioneel handelen. Het officiële examen vraagt dat je ze zelfstandig kunt gebruiken." />
     <div className="study-exam-stats"><div className="card"><strong>{exam.questions}</strong><span>vragen</span></div><div className="card"><strong>{exam.minutes}</strong><span>minuten</span></div><div className="card"><strong>{exam.points}</strong><span>punten</span></div><div className="card"><strong>{exam.passPercent}%</strong><span>van de punten nodig</span></div></div>
     <section className="section"><h2>De punten zijn verschillend verdeeld</h2><div className="result"><table><caption className="sr-only">Examen Basis vanaf 1 april 2026</caption><thead><tr><th scope="col">Onderdeel</th><th scope="col">Vragen</th><th scope="col">Punten</th></tr></thead><tbody><tr><th scope="row">Kennis en begrip</th><td>21</td><td>21</td></tr><tr><th scope="row">Professioneel gedrag</th><td>2</td><td>4</td></tr><tr><th scope="row">Vaardigheden en competenties</th><td>19</td><td>38</td></tr></tbody></table></div><p className="muted">Een percentage goede antwoorden is niet hetzelfde als een percentage punten. Bij sommige vraagvormen is een deels goed antwoord ook punten waard.</p><a className="study-text-link" href="https://cdfd.nl/initieel-examen-basis/" target="_blank" rel="noopener noreferrer">Bekijk de officiële exameninformatie <ArrowUpRight size={16} aria-hidden="true" /></a></section>
-    <div className="card study-exam-planned"><GraduationCap size={30} aria-hidden="true" /><div><span className="mp-chip" data-tone="muted">Gepland</span><h2>Volledige proefexamens volgen later</h2><p>Je kunt nu de eerste twee modules, hun moduletoetsen en herhaalvragen gebruiken. De volledige leerstof en gewogen proefexamens zijn nog niet beschikbaar. Daarom geeft deze versie geen oordeel dat je klaar bent voor het examen.</p><p>Een Coursify-oefening of moduletoets levert geen officieel Wft-certificaat op. Daarvoor leg je het examen af bij een erkend exameninstituut.</p><a className="btn-secondary" href="#roadmap">Bekijk de leerroute <ListChecks size={16} aria-hidden="true" /></a></div></div>
+    <div className="card study-exam-planned"><GraduationCap size={30} aria-hidden="true" /><div><span className="mp-chip" data-tone="muted">Gepland</span><h2>Volledige proefexamens volgen later</h2><p>Je kunt nu {course.modules.length} modules, hun moduletoetsen en herhaalvragen gebruiken. De volledige leerstof en gewogen proefexamens zijn nog niet beschikbaar. Daarom geeft deze versie geen oordeel dat je klaar bent voor het examen.</p><p>Een Coursify-oefening of moduletoets levert geen officieel Wft-certificaat op. Daarvoor leg je het examen af bij een erkend exameninstituut.</p><a className="btn-secondary" href="#roadmap">Bekijk de leerroute <ListChecks size={16} aria-hidden="true" /></a></div></div>
   </>;
 }

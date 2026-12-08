@@ -224,6 +224,39 @@ try {
     check('evidence: same-day practice does not award delayed retention', /^0\b/.test((await retained.locator('strong').textContent()).trim()));
   });
 
+  await scenario('module-progression', async ({ page }) => {
+    const first = course.modules[0], second = course.modules[1];
+    await page.goto(courseUrl(first.lessons[0].id));
+    for (const lesson of first.lessons) {
+      await openLesson(page, lesson);
+      await page.locator('[data-act=done]').click();
+    }
+    await go(page, first.id, first.title);
+    check('progression: the module page continues to the checkpoint after reading', await page.locator('.hero .btn-primary').getAttribute('href') === '#' + first.id + '-cp');
+    await go(page, 'home', 'Van klantvraag');
+    const next = page.locator('.study-next-card .btn-primary');
+    check('progression: finishing the reading recommends its checkpoint', await next.getAttribute('href') === '#' + first.id + '-cp');
+    await next.click();
+    await page.locator('#quizform').waitFor();
+    for (const q of first.checkpoint.quiz.filter(q => q.type === 'mc')) {
+      const correct = q.options.findIndex(o => o.correct);
+      await page.locator(`[data-q=${JSON.stringify(q.id)}] input[value=${JSON.stringify(String(correct))}]`).check();
+    }
+    await page.getByRole('button', { name: 'Controleer antwoorden', exact: true }).click();
+    await page.locator('#quizresult .score').waitFor();
+    await go(page, 'home', 'Van klantvraag');
+    check('progression: quiz success alone still leaves the client case to do', await next.getAttribute('href') === '#' + first.id + '-cp');
+    await next.click();
+    await page.locator('#prac textarea').fill('Mijn eigen samenvatting van de klantvraag, de passende controle en de vervolgstap.');
+    await page.locator('#prac [data-act=check]').click();
+    await page.locator('#prac [data-act=self-pass]').click();
+    await go(page, first.id, first.title);
+    check('progression: a completed module recommends the next activity', await page.locator('.hero .btn-primary').getAttribute('href') === '#' + second.lessons[0].id);
+    await go(page, 'home', 'Van klantvraag');
+    check('progression: completing both parts suggests the following module', await next.getAttribute('href') === '#' + second.lessons[0].id);
+    check('progression: checkpoint activity does not manufacture recall evidence', (await attempts(page)).length === 0);
+  });
+
   await scenario('sources-roadmap-exam', async ({ page }) => {
     await page.goto(courseUrl('roadmap'));
     await page.getByRole('heading', { name: 'Jouw leerroute', exact: true }).waitFor();
@@ -265,6 +298,17 @@ try {
       assert(size.scroll <= size.width + 1, `${hash}: horizontal overflow ${size.scroll}px at ${size.width}px`);
     }
     check('mobile: course, lesson, review, roadmap, sources and exam fit 390px', true);
+    for (const lesson of lessons) {
+      await openLesson(page, lesson);
+      if (refs(lesson).length) await page.waitForFunction(() => [...document.querySelectorAll('.kblock[data-k]')].every(el => el.children.length > 0));
+      const size = await noOverflow(page);
+      assert(size.scroll <= size.width + 1, `${lesson.id}: horizontal overflow ${size.scroll}px at ${size.width}px`);
+    }
+    check('mobile: every available lesson and its interactive blocks fit 390px', true, `${lessons.length} lessons`);
+    for (const mod of course.modules.slice(2)) {
+      await openLesson(page, mod.lessons[0]);
+      await page.screenshot({ path: path.join(shots, `${mod.id}-mobile.png`) });
+    }
     await openLesson(page, lessonFor(numeric));
     await cardFor(page, numeric).scrollIntoViewIfNeeded();
     await page.screenshot({ path: path.join(shots, 'mobile-practice.png') });

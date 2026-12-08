@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import type { Course } from './types';
 import { parseRoute } from './route';
 import { emptyProgress, loadProgress, saveProgress } from './progress';
-import { checkpointCompleted, moduleStatus } from './course-progress';
+import { checkpointCompleted, moduleStatus, nextStudyActivity } from './course-progress';
 import { gradePracticeAnswer, studyConcepts } from './study';
 import { loadCourse } from '@/test/node-host';
 
@@ -101,6 +101,43 @@ describe('Wft authored content integrity', () => {
 });
 
 describe('Wft integration boundaries', () => {
+  it('starts fresh learners at the first lesson and ignores a stale last route', () => {
+    const P = emptyProgress();
+    const first = course.modules[0].lessons[0];
+    expect(nextStudyActivity(course, P)).toMatchObject({ kind: 'lesson', hash: first.id });
+    P.last = 'm99-l99';
+    expect(nextStudyActivity(course, P)).toMatchObject({ kind: 'lesson', hash: first.id });
+  });
+
+  it('recommends both checkpoint parts before the next module, without locking later work', () => {
+    const P = emptyProgress(), first = course.modules[0], second = course.modules[1];
+    for (const lesson of first.lessons) P.lessons[lesson.id] = true;
+    P.last = first.lessons.at(-1)!.id;
+    expect(nextStudyActivity(course, P)).toMatchObject({ kind: 'checkpoint', hash: first.id + '-cp' });
+    P.quizBest[first.id] = { score: 100, passed: true };
+    expect(nextStudyActivity(course, P).kind).toBe('checkpoint');
+    P.practical[first.checkpoint!.practical!.id] = true;
+    expect(nextStudyActivity(course, P)).toMatchObject({ kind: 'lesson', hash: second.lessons[0].id });
+
+    // Choosing another module is an explicit choice; recommendation is not a prerequisite gate.
+    delete P.quizBest[first.id];
+    P.last = second.lessons[1].id;
+    expect(nextStudyActivity(course, P)).toMatchObject({ kind: 'lesson', hash: second.lessons[1].id });
+    P.last = first.id + '-cp';
+    expect(nextStudyActivity(course, P)).toMatchObject({ kind: 'checkpoint', hash: first.id + '-cp' });
+  });
+
+  it('suggests review after all available lessons and checkpoints are complete', () => {
+    const P = emptyProgress();
+    for (const mod of course.modules) {
+      for (const lesson of mod.lessons) P.lessons[lesson.id] = true;
+      P.quizBest[mod.id] = { score: 100, passed: true };
+      if (mod.checkpoint?.practical) P.practical[mod.checkpoint.practical.id] = true;
+    }
+    P.last = course.modules.at(-1)!.id + '-cp';
+    expect(nextStudyActivity(course, P)).toEqual({ kind: 'review', hash: 'review' });
+  });
+
   it('does not make the new study routes available to the existing SQL course', () => {
     const sql = loadCourse().course;
     for (const route of ['review', 'roadmap', 'sources'] as const) {

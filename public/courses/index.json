@@ -28,15 +28,16 @@
       "eyebrow": "Leren voor je Wft Basis-examen",
       "brand": "Wft Basis · Coursify",
       "shortTitle": "Wft Basis",
-      "summary": "Begin met professioneel handelen, geld, betalen en sparen. Leer met klantdossiers, berekeningen en herhaalvragen. De eerste twee modules zijn beschikbaar.",
-      "lead": "Oefen met herkenbare klantvragen en ontdek waarom een antwoord klopt. Je eerste leerweek: zorgvuldig handelen en geldzaken begrijpen.",
+      "summary": "Leer met klantdossiers, berekeningen en herhaalvragen. Vijf modules beschikbaar: professioneel handelen, geldzaken, beleggen, lenen en woningfinanciering.",
+      "lead": "Maak een keuze voor een fictieve klant, onderzoek het waarom en oefen het later opnieuw. Van de eerste klantvraag tot sparen, beleggen, lenen en een woning financieren.",
       "pace": "Ongeveer 1 uur per dag",
       "outcomes": [
         "zorgvuldig omgaan met klantvragen, grenzen en persoonsgegevens;",
-        "geldstromen, betaalvormen en sparen uitleggen;",
-        "basisberekeningen maken en depositogarantie toepassen."
+        "geldstromen, betaalvormen, sparen en beleggingsrisico uitleggen;",
+        "krediet en woningfinanciering beoordelen op de gegeven gegevens;",
+        "basisberekeningen maken en beslissingen begrijpelijk toelichten."
       ],
-      "modules": 2
+      "modules": 5
     }
   ]
 }
