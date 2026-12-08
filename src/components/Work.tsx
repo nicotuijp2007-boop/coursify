@@ -9,6 +9,7 @@ import { exerciseState } from '@/lib/course-progress';
 import type { JsResult } from '@/lib/engine';
 import type { Example, Exercise, Mistake, Module, Practical, ResultTable as Table } from '@/lib/types';
 import { useApp } from '@/state/app';
+import { courseTranslator } from '@/lib/language';
 
 const msg = (e: unknown) => (e instanceof Error ? e.message : String(e));
 
@@ -41,9 +42,10 @@ export function ExampleCard({ mod, idx, ex, i }: { mod: Module; idx: number; ex:
 
 /** A worked example to read (general courses): no code to run. */
 function ReadingExample({ ex, i }: { ex: Example; i: number }) {
+  const t = courseTranslator(useApp().course);
   return (
     <div className="work-card" data-ex={i} data-kind="reading">
-      <div className="work-head"><span className="mp-eyebrow"><BookOpen size={16} aria-hidden="true" />Example {i + 1}</span></div>
+      <div className="work-head"><span className="mp-eyebrow"><BookOpen size={16} aria-hidden="true" />{t('Example', 'Voorbeeld')} {i + 1}</span></div>
       <div className="work-body"><Html html={ex.note} /></div>
     </div>
   );
@@ -84,7 +86,8 @@ function RunnableExample({ mod, idx, ex, i }: { mod: Module; idx: number; ex: Ex
 
 // ------------------------------------------------------------------ common mistake
 export function MistakeCard({ mod, idx, m, i }: { mod: Module; idx: number; m: Mistake; i: number }) {
-  const { engine } = useApp();
+  const { engine, course } = useApp();
+  const t = courseTranslator(course);
   const [code, setCode] = useState(m.sql ?? '');
   const r = useRunner();
   const run = r.go('run', async () => {
@@ -96,7 +99,7 @@ export function MistakeCard({ mod, idx, m, i }: { mod: Module; idx: number; m: M
   return (
     <div className="work-card" data-kind="mistake" data-mis={i}>
       <div className="work-head">
-        <span className="mp-eyebrow"><Bug size={16} aria-hidden="true" />Mistake {i + 1}</span>
+        <span className="mp-eyebrow"><Bug size={16} aria-hidden="true" />{t('Mistake', 'Valkuil')} {i + 1}</span>
         <span className="grow" />
         {m.sql && <ActButton className="btn-secondary btn-sm" busy={r.busy === 'run'} onClick={run} data-act="run"><Play size={15} aria-hidden="true" />Run it</ActButton>}
       </div>
@@ -131,54 +134,55 @@ export function ExerciseCard(props: ExProps) {
 
 /**
  * A written exercise (general courses): the learner writes an answer, compares it with the model answer and
- * says honestly whether they had it. "I had it" counts as passed; the checkpoint quiz and the final exam are the
- * checks nobody can mark themselves.
+ * says honestly whether they had it. The saved mark tracks this activity's completion; it is not evidence
+ * of independent mastery. Dutch courses make that distinction explicit in the visible labels.
  */
 function WrittenExercise({ e, title, onPass, extraHead, footer, domId }: ExProps) {
-  const { P, setP, toast } = useApp();
+  const { P, setP, toast, course } = useApp();
+  const t = courseTranslator(course);
   const saved = P.drafts[e.id];
   const [text, setTextState] = useState<string>(typeof saved === 'string' ? saved : '');
   const setText = (v: string) => { setTextState(v); setP('drafts', e.id, v); };
   const state = exerciseState(P, e.id);
   const [open, setOpen] = useState(state === 'passed');
   const compare = () => {
-    if (!text.trim()) { toast('Write your answer first, then compare.', 'info'); return; }
+    if (!text.trim()) { toast(t('Write your answer first, then compare.', 'Schrijf eerst je eigen antwoord en vergelijk het daarna.'), 'info'); return; }
     if (!P.drafts[e.id + ':tried']) setP('drafts', e.id + ':tried', true);
     setOpen(true);
   };
   const judge = (ok: boolean) => {
-    if (ok) { if (!P.ex[e.id]) { setP('ex', e.id, true); toast(`${title} done.`, 'ok'); } onPass?.(); }
-    else { setP('ex', e.id, undefined); setOpen(false); toast('Improve your answer with the model answer in mind, then compare again.', 'info'); }
+    if (ok) { if (!P.ex[e.id]) { setP('ex', e.id, true); toast(t(`${title} done.`, `${title}: zelfbeoordeling opgeslagen.`), 'ok'); } onPass?.(); }
+    else { setP('ex', e.id, undefined); setOpen(false); toast(t('Improve your answer with the model answer in mind, then compare again.', 'Verbeter je antwoord met de uitwerking in gedachten en vergelijk opnieuw.'), 'info'); }
   };
   return (
     <div className="work-card" data-split="true" data-exid={e.id} id={domId} data-state={state} data-kind="written">
       <div className="work-head">
         <span className="mp-eyebrow"><PenLine size={16} aria-hidden="true" />{title}</span>
-        <span className="mp-chip" data-tone="muted">Written answer</span>
-        {'level' in e && e.level && <span className="mp-chip" data-tone="muted">{e.level}</span>}
+        <span className="mp-chip" data-tone="muted">{t('Written answer', 'Zelfbeoordeling')}</span>
+        {'level' in e && e.level && <span className="mp-chip" data-tone="muted">{e.level === 'basic' ? t('basic', 'basis') : e.level === 'stretch' ? t('stretch', 'verdieping') : e.level}</span>}
         <span className="grow" />
         {extraHead}
-        <StatusChip state={state} />
+        {course.language === 'nl' ? <span className="mp-chip" data-tone={state === 'passed' ? 'ok' : 'muted'}>{state === 'passed' ? 'Zelf beoordeeld' : state === 'not-started' ? 'Nog niet begonnen' : 'In uitvoering'}</span> : <StatusChip state={state} />}
       </div>
       <div className="work-body">
         <div className="work-prompt"><Html html={e.prompt} /></div>
         <div className="work-side">
-          <Editor value={text} onChange={setText} label={`${title} answer`} plain placeholder="Write your answer in your own words…" />
+          <Editor value={text} onChange={setText} label={t(`${title} answer`, `${title}: jouw antwoord`)} plain placeholder={t('Write your answer in your own words…', 'Schrijf je antwoord in je eigen woorden…')} />
           <div className="btn-row">
-            <button type="button" className="btn-primary" onClick={compare} data-act="check"><ListChecks size={16} aria-hidden="true" />Compare with the model answer</button>
+            <button type="button" className="btn-primary" onClick={compare} data-act="check"><ListChecks size={16} aria-hidden="true" />{t('Compare with the model answer', 'Vergelijk met de uitwerking')}</button>
             {'hint' in e && e.hint && <HintButton hint={e.hint} />}
           </div>
           {open && (
             <div className="solution mp-fade-in">
-              <ResLabel>Model answer</ResLabel>
+              <ResLabel>{t('Model answer', 'Uitwerking')}</ResLabel>
               <Html html={e.solution || ''} />
               {state !== 'passed' ? (
                 <div className="btn-row" style={{ marginTop: 'var(--space-4)' }}>
-                  <span className="small" style={{ alignSelf: 'center' }}>Did your answer cover the same points?</span>
-                  <button type="button" className="btn-secondary btn-sm" onClick={() => judge(true)} data-act="self-pass"><Check size={15} aria-hidden="true" />Yes, I had it</button>
-                  <button type="button" className="btn-ghost btn-sm" onClick={() => judge(false)} data-act="self-retry"><RotateCcw size={15} aria-hidden="true" />Not yet, I'll improve it</button>
+                  <span className="small" style={{ alignSelf: 'center' }}>{t('Did your answer cover the same points?', 'Stonden deze punten ook in jouw antwoord?')}</span>
+                  <button type="button" className="btn-secondary btn-sm" onClick={() => judge(true)} data-act="self-pass"><Check size={15} aria-hidden="true" />{t('Yes, I had it', 'Ja, deze punten had ik')}</button>
+                  <button type="button" className="btn-ghost btn-sm" onClick={() => judge(false)} data-act="self-retry"><RotateCcw size={15} aria-hidden="true" />{t("Not yet, I'll improve it", 'Nog niet, ik verbeter het')}</button>
                 </div>
-              ) : <p className="editor-hint" style={{ marginTop: 'var(--space-3)' }}>Marked as done.</p>}
+              ) : <p className="editor-hint" style={{ marginTop: 'var(--space-3)' }}>{t('Marked as done.', 'Zelfbeoordeling opgeslagen. Je zelfstandige oefenvragen tellen apart mee.')}</p>}
             </div>
           )}
           {footer}
@@ -189,10 +193,11 @@ function WrittenExercise({ e, title, onPass, extraHead, footer, domId }: ExProps
 }
 
 function HintButton({ hint }: { hint: string }) {
+  const t = courseTranslator(useApp().course);
   const [show, setShow] = useState(false);
   return <>
-    <button type="button" className="btn-ghost" onClick={() => setShow(s => !s)} aria-expanded={show} data-act="hint"><Lightbulb size={16} aria-hidden="true" />Hint</button>
-    {show && <Feedback tone="info" title="Hint:">{hint}</Feedback>}
+    <button type="button" className="btn-ghost" onClick={() => setShow(s => !s)} aria-expanded={show} data-act="hint"><Lightbulb size={16} aria-hidden="true" />{t('Hint', 'Hint')}</button>
+    {show && <Feedback tone="info" title={t('Hint:', 'Denkstap:')}>{hint}</Feedback>}
   </>;
 }
 

@@ -1,0 +1,2884 @@
+{
+  "built": "2026-12-08",
+  "engine": "none",
+  "language": "nl",
+  "setups": {},
+  "files": {},
+  "kit": {
+    "wft-listening-choice": {
+      "type": "dilemma",
+      "id": "wft-listening-choice",
+      "who": "Noor · belt voor de tweede keer",
+      "scenario": "“Ik heb drie keer iets opgestuurd. Nu vraagt iemand alweer hetzelfde. Kan er eindelijk iemand helpen?” Je ziet een onvolledig dossier, maar weet nog niet welk stuk ontbreekt.",
+      "question": "Hoe open je dit gesprek?",
+      "options": [
+        {
+          "label": "A",
+          "text": "“Dan zal het document wel niet goed zijn. Stuur alles opnieuw.”",
+          "verdict": "bad",
+          "outcome": "Je maakt van een onbevestigde aanname een feit en geeft de klant extra werk."
+        },
+        {
+          "label": "B",
+          "text": "“Ik hoor dat dit veel tijd kost. Ik kijk met u welke stukken al binnen zijn en wat nog nodig is.”",
+          "verdict": "good",
+          "outcome": "Je erkent de ervaring, onderzoekt de feiten en neemt verantwoordelijkheid voor de volgende stap."
+        },
+        {
+          "label": "C",
+          "text": "“Ik beloof dat alles vandaag rond is.”",
+          "verdict": "risky",
+          "outcome": "Je kent de ontbrekende gegevens en verwerkingstijd nog niet. Een concrete terugkoppeling afspreken is betrouwbaarder."
+        }
+      ],
+      "advice": "Noem wat je nu kunt controleren, wie een eventuele vervolgactie uitvoert en wanneer de klant terugkoppeling krijgt."
+    },
+    "m01-l1-q1-block": {
+      "type": "practice",
+      "id": "m01-l1-q1-block",
+      "questionId": "m01-l1-q1"
+    },
+    "m01-l1-q2-block": {
+      "type": "practice",
+      "id": "m01-l1-q2-block",
+      "questionId": "m01-l1-q2"
+    },
+    "m01-l1-q3-block": {
+      "type": "practice",
+      "id": "m01-l1-q3-block",
+      "questionId": "m01-l1-q3"
+    },
+    "wft-role-sort": {
+      "type": "sort",
+      "id": "wft-role-sort",
+      "intro": "Welke handeling lees je? Sorteer op de beschreven inhoud, niet op het etiket van de medewerker.",
+      "categories": [
+        "Algemene informatie",
+        "Persoonlijke productaanbeveling",
+        "Gerichte doorverwijzing"
+      ],
+      "items": [
+        {
+          "text": "Uitleggen wat een eigen risico in het algemeen betekent.",
+          "cat": 0
+        },
+        {
+          "text": "Tegen Iris zeggen dat polis X van verzekeraar Y voor haar de beste keuze is.",
+          "cat": 1
+        },
+        {
+          "text": "Een bevoegde collega inschakelen voor een hypotheekvraag buiten je deskundigheid.",
+          "cat": 2
+        },
+        {
+          "text": "De objectieve looptijd en opnamevoorwaarden uit een productdocument toelichten, zonder aan te bevelen.",
+          "cat": 0
+        }
+      ],
+      "why": "De inhoud bepaalt de rol. Een persoonlijke aanbeveling blijft een aanbeveling als je er “alleen ter informatie” bij zegt.",
+      "hint": "Vraag je af: leg ik een kenmerk uit, kies ik voor deze klant een specifiek product of zorg ik voor de juiste deskundige?"
+    },
+    "m01-l2-q1-block": {
+      "type": "practice",
+      "id": "m01-l2-q1-block",
+      "questionId": "m01-l2-q1"
+    },
+    "m01-l2-q2-block": {
+      "type": "practice",
+      "id": "m01-l2-q2-block",
+      "questionId": "m01-l2-q2"
+    },
+    "m01-l2-q3-block": {
+      "type": "practice",
+      "id": "m01-l2-q3-block",
+      "questionId": "m01-l2-q3"
+    },
+    "wft-signal-file": {
+      "type": "spot-errors",
+      "id": "wft-signal-file",
+      "intro": "Controleer dit interne conceptverslag. Selecteer de drie onzorgvuldige regels.",
+      "lines": [
+        {
+          "text": "Op de loonstrook staat een ander rekeningnummer dan op het aangeleverde rekeningoverzicht."
+        },
+        {
+          "text": "De klant is dus een fraudeur.",
+          "error": "Een afwijking is een signaal om te onderzoeken, geen vastgestelde fraude."
+        },
+        {
+          "text": "Ik heb de afwijking met datum vastgelegd en de interne controleprocedure gestart."
+        },
+        {
+          "text": "Om de aanvraag snel te laten slagen pas ik zelf de loonstrook aan.",
+          "error": "Je mag een bewijsstuk niet aanpassen om een aanvraag te laten slagen."
+        },
+        {
+          "text": "Ik stuur de stukken naar een privé-groepschat met collega’s die geen taak in het dossier hebben.",
+          "error": "Gebruik de bevoegde interne route en deel alleen wat nodig is met bevoegde medewerkers."
+        }
+      ]
+    },
+    "m01-l3-q1-block": {
+      "type": "practice",
+      "id": "m01-l3-q1-block",
+      "questionId": "m01-l3-q1"
+    },
+    "m01-l3-q2-block": {
+      "type": "practice",
+      "id": "m01-l3-q2-block",
+      "questionId": "m01-l3-q2"
+    },
+    "m01-l3-q3-block": {
+      "type": "practice",
+      "id": "m01-l3-q3-block",
+      "questionId": "m01-l3-q3"
+    },
+    "wft-privacy-sort": {
+      "type": "sort",
+      "id": "wft-privacy-sort",
+      "intro": "Welk soort persoonsgegeven is dit? De categorie beïnvloedt welke extra regels gelden.",
+      "categories": [
+        "Gewoon persoonsgegeven",
+        "Bijzonder persoonsgegeven",
+        "Strafrechtelijk persoonsgegeven"
+      ],
+      "items": [
+        {
+          "text": "Het woonadres van een identificeerbare klant.",
+          "cat": 0
+        },
+        {
+          "text": "Het rekeningnummer dat bij een klant hoort.",
+          "cat": 0
+        },
+        {
+          "text": "Een medische diagnose.",
+          "cat": 1
+        },
+        {
+          "text": "Informatie over een strafrechtelijke veroordeling.",
+          "cat": 2
+        },
+        {
+          "text": "Een geregistreerde religieuze overtuiging.",
+          "cat": 1
+        }
+      ],
+      "why": "“Gewoon” betekent niet openbaar of onbelangrijk. Ook rekeningnummers en adressen moeten rechtmatig en veilig worden verwerkt. Voor bijzondere en strafrechtelijke gegevens gelden extra eisen.",
+      "hint": "Gezondheid en religie horen bij de bijzondere categorieën; strafrechtelijke gegevens hebben een apart regime."
+    },
+    "m01-l4-q1-block": {
+      "type": "practice",
+      "id": "m01-l4-q1-block",
+      "questionId": "m01-l4-q1"
+    },
+    "m01-l4-q2-block": {
+      "type": "practice",
+      "id": "m01-l4-q2-block",
+      "questionId": "m01-l4-q2"
+    },
+    "m01-l4-q3-block": {
+      "type": "practice",
+      "id": "m01-l4-q3-block",
+      "questionId": "m01-l4-q3"
+    },
+    "wft-money-sort": {
+      "type": "sort",
+      "id": "wft-money-sort",
+      "intro": "Wat gebeurt er met Sams geld? Sorteer de handelingen.",
+      "categories": [
+        "Sparen",
+        "Ontsparen",
+        "Lenen",
+        "Beleggen"
+      ],
+      "items": [
+        {
+          "text": "Een deel van het salaris apart houden voor een opleiding.",
+          "cat": 0
+        },
+        {
+          "text": "De opleiding betalen uit eerder opgebouwd spaargeld.",
+          "cat": 1
+        },
+        {
+          "text": "Een bedrag ontvangen dat Sam later moet terugbetalen.",
+          "cat": 2
+        },
+        {
+          "text": "Met eigen geld aandelen kopen om financieel rendement te behalen.",
+          "cat": 3
+        }
+      ],
+      "why": "Kijk naar het economische doel: inkomen bewaren, eerder vermogen aanspreken, een terugbetalingsplicht aangaan of geld in een belegging steken.",
+      "hint": "Een groot saldo zegt niet hoe het is ontstaan. Geleend geld op een rekening blijft verbonden aan een schuld."
+    },
+    "m02-l1-q1-block": {
+      "type": "practice",
+      "id": "m02-l1-q1-block",
+      "questionId": "m02-l1-q1"
+    },
+    "m02-l1-q2-block": {
+      "type": "practice",
+      "id": "m02-l1-q2-block",
+      "questionId": "m02-l1-q2"
+    },
+    "m02-l1-q3-block": {
+      "type": "practice",
+      "id": "m02-l1-q3-block",
+      "questionId": "m02-l1-q3"
+    },
+    "wft-budget-sort": {
+      "type": "sort",
+      "id": "wft-budget-sort",
+      "intro": "In welk overzicht hoort deze informatie? Een bedrag op één datum is iets anders dan een bedrag over een periode.",
+      "categories": [
+        "Vermogen op een datum",
+        "Inkomsten of uitgaven over een periode"
+      ],
+      "items": [
+        {
+          "text": "Spaarsaldo op 1 januari: €4.000.",
+          "cat": 0
+        },
+        {
+          "text": "Netto salaris per maand: €2.400.",
+          "cat": 1
+        },
+        {
+          "text": "Resterende schuld op 1 januari: €1.600.",
+          "cat": 0
+        },
+        {
+          "text": "Jaarpremie: €720.",
+          "cat": 1
+        },
+        {
+          "text": "Waarde auto op 1 januari: €5.000.",
+          "cat": 0
+        }
+      ],
+      "why": "Het vermogensoverzicht is een foto: bezittingen min schulden. De begroting beschrijft stromen tijdens een periode. Je hebt beide nodig.",
+      "hint": "Vraag: gaat het om “op die datum” of “per maand/jaar”?"
+    },
+    "m02-l2-q1-block": {
+      "type": "practice",
+      "id": "m02-l2-q1-block",
+      "questionId": "m02-l2-q1"
+    },
+    "m02-l2-q2-block": {
+      "type": "practice",
+      "id": "m02-l2-q2-block",
+      "questionId": "m02-l2-q2"
+    },
+    "m02-l2-q3-block": {
+      "type": "practice",
+      "id": "m02-l2-q3-block",
+      "questionId": "m02-l2-q3"
+    },
+    "wft-payment-sort": {
+      "type": "sort",
+      "id": "wft-payment-sort",
+      "intro": "Wie zet de betaling in gang? Kies de vorm die bij de opdracht past.",
+      "categories": [
+        "Losse overboeking",
+        "Periodieke opdracht",
+        "Incasso"
+      ],
+      "items": [
+        {
+          "text": "Sam geeft zijn bank eenmalig opdracht €85 aan een vriend te betalen.",
+          "cat": 0
+        },
+        {
+          "text": "Noor laat haar bank iedere maand een vast bedrag naar de gezamenlijke rekening sturen.",
+          "cat": 1
+        },
+        {
+          "text": "De energieleverancier schrijft een bedrag af op basis van een machtiging.",
+          "cat": 2
+        },
+        {
+          "text": "Milan stelt zelf een maandelijkse vaste betaling aan zijn verhuurder in.",
+          "cat": 1
+        }
+      ],
+      "why": "Bij een overboeking of periodieke opdracht geeft de betaler de bank de opdracht. Bij incasso begint de begunstigde de afschrijving op basis van een machtiging.",
+      "hint": "Een betaling die iedere maand terugkomt is niet automatisch een incasso. Kijk wie de opdracht initieert."
+    },
+    "m02-l3-q1-block": {
+      "type": "practice",
+      "id": "m02-l3-q1-block",
+      "questionId": "m02-l3-q1"
+    },
+    "m02-l3-q2-block": {
+      "type": "practice",
+      "id": "m02-l3-q2-block",
+      "questionId": "m02-l3-q2"
+    },
+    "m02-l3-q3-block": {
+      "type": "practice",
+      "id": "m02-l3-q3-block",
+      "questionId": "m02-l3-q3"
+    },
+    "wft-saving-dilemma": {
+      "type": "dilemma",
+      "id": "wft-saving-dilemma",
+      "who": "Sam · heeft €4.000 voor een opleiding over vijf maanden",
+      "scenario": "Hij vergelijkt een vrij opneembare rekening met een fictief deposito van twee jaar. Het deposito noemt een hoger rentepercentage, maar tussentijds opnemen is volgens de gegeven voorwaarden niet mogelijk.",
+      "question": "Welk gegeven verdient eerst aandacht in je uitleg?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Alleen het hoogste rentepercentage.",
+          "verdict": "bad",
+          "outcome": "De beschikbaarheid over vijf maanden is beslissend. Een hoger percentage helpt niet als Sam het geld niet tijdig kan gebruiken."
+        },
+        {
+          "label": "B",
+          "text": "De aansluiting tussen zijn opnamedatum en de vastgezette looptijd.",
+          "verdict": "good",
+          "outcome": "Je koppelt een feitelijke productvoorwaarde aan zijn doel. Je legt het knelpunt uit zonder een specifiek product aan te raden."
+        },
+        {
+          "label": "C",
+          "text": "Of de naam van het deposito aantrekkelijk klinkt.",
+          "verdict": "risky",
+          "outcome": "Een marketingnaam vertelt niets over tussentijdse beschikbaarheid of voorwaarden."
+        }
+      ],
+      "advice": "Vergelijk eerst doel, termijn en behoefte aan beschikbaar geld. Bekijk daarna rente, kosten, risico en de toepasselijke bescherming."
+    },
+    "m02-l4-q1-block": {
+      "type": "practice",
+      "id": "m02-l4-q1-block",
+      "questionId": "m02-l4-q1"
+    },
+    "m02-l4-q2-block": {
+      "type": "practice",
+      "id": "m02-l4-q2-block",
+      "questionId": "m02-l4-q2"
+    },
+    "m02-l4-q3-block": {
+      "type": "practice",
+      "id": "m02-l4-q3-block",
+      "questionId": "m02-l4-q3"
+    },
+    "wft-interest-stepper": {
+      "type": "stepper",
+      "id": "wft-interest-stepper",
+      "title": "Volg €1.000 bij 4% samengestelde jaarrente",
+      "columns": [
+        {
+          "title": "Begin en eerste jaar",
+          "items": [
+            {
+              "id": "rate-start",
+              "text": "Begin: €1.000"
+            },
+            {
+              "id": "rate-y1",
+              "text": "Jaar 1: €1.000 × 4% = €40",
+              "hidden": true
+            },
+            {
+              "id": "rate-end1",
+              "text": "Na jaar 1: €1.040",
+              "hidden": true
+            }
+          ]
+        },
+        {
+          "title": "Tweede jaar",
+          "items": [
+            {
+              "id": "rate-y2",
+              "text": "Jaar 2: €1.040 × 4% = €41,60",
+              "hidden": true
+            },
+            {
+              "id": "rate-end2",
+              "text": "Na jaar 2: €1.081,60",
+              "hidden": true
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "caption": "Je begint met de oorspronkelijke inleg. De rente wordt jaarlijks toegevoegd en blijft staan.",
+          "highlight": [
+            "rate-start"
+          ]
+        },
+        {
+          "caption": "Na één jaar verdien je €40. De nieuwe grondslag is €1.040.",
+          "show": [
+            "rate-y1",
+            "rate-end1"
+          ],
+          "highlight": [
+            "rate-y1",
+            "rate-end1"
+          ]
+        },
+        {
+          "caption": "In jaar twee krijg je ook rente over de eerdere rente: €41,60. Het eindsaldo wordt €1.081,60.",
+          "show": [
+            "rate-y2",
+            "rate-end2"
+          ],
+          "highlight": [
+            "rate-y2",
+            "rate-end2"
+          ]
+        }
+      ]
+    },
+    "m02-l5-q1-block": {
+      "type": "practice",
+      "id": "m02-l5-q1-block",
+      "questionId": "m02-l5-q1"
+    },
+    "m02-l5-q2-block": {
+      "type": "practice",
+      "id": "m02-l5-q2-block",
+      "questionId": "m02-l5-q2"
+    },
+    "m02-l5-q3-block": {
+      "type": "practice",
+      "id": "m02-l5-q3-block",
+      "questionId": "m02-l5-q3"
+    },
+    "wft-bank-brand-sort": {
+      "type": "sort",
+      "id": "wft-bank-brand-sort",
+      "intro": "De fictieve merken zijn hieronder expliciet aan bankvergunningen gekoppeld. Groepeer de tegoeden per bank.",
+      "categories": [
+        "Bankvergunning Noordbank",
+        "Bankvergunning Zuidbank"
+      ],
+      "items": [
+        {
+          "text": "Merk Noord Direct — onderdeel van Noordbank.",
+          "cat": 0
+        },
+        {
+          "text": "Merk Spaarhaven — onderdeel van Noordbank.",
+          "cat": 0
+        },
+        {
+          "text": "Merk Zuid Sparen — onderdeel van Zuidbank.",
+          "cat": 1
+        }
+      ],
+      "why": "Twee merknamen onder één bankvergunning geven niet twee afzonderlijke standaardgaranties. Controleer in werkelijkheid de bank en het toepasselijke garantiestelsel.",
+      "hint": "Het logo is niet de rekeneenheid: de bankvergunning is bepalend voor het samenvoegen."
+    },
+    "m02-l6-q1-block": {
+      "type": "practice",
+      "id": "m02-l6-q1-block",
+      "questionId": "m02-l6-q1"
+    },
+    "m02-l6-q2-block": {
+      "type": "practice",
+      "id": "m02-l6-q2-block",
+      "questionId": "m02-l6-q2"
+    },
+    "m02-l6-q3-block": {
+      "type": "practice",
+      "id": "m02-l6-q3-block",
+      "questionId": "m02-l6-q3"
+    }
+  },
+  "modules": [
+    {
+      "id": "m01",
+      "num": "01",
+      "title": "De klant en professioneel handelen",
+      "kind": "core",
+      "hours": 2,
+      "setup": "",
+      "summary": "Je eerste diensten aan de klantbalie: ontdek de vraag achter de vraag, bewaak je deskundigheid en werk zorgvuldig met signalen en gegevens.",
+      "intro": "<p>Je werkt deze week aan een fictieve klantbalie. Een goed antwoord begint niet bij een productnaam, maar bij begrijpen wat er speelt. Kies reacties, herstel een dossier en leg uit waarom je een vervolgstap kiest.</p><p>Dit is de eerste versie van de cursus. Deze module behandelt de vijf onderwerpen van professioneel gedrag; later keren ze terug in moeilijkere krediet-, verzekerings- en klachtendossiers. Het oefenen hier is geen volledige beoordeling van alle examenvaardigheden.</p>",
+      "objectives": [
+        "De klantvraag verhelderen en een haalbare vervolgstap afspreken.",
+        "Informatie, advies en doorverwijzing uit elkaar houden.",
+        "Afwijkingen feitelijk onderzoeken en volgens de juiste procedure bespreken.",
+        "Gegevens doelgericht gebruiken en privacyrechten herkennen."
+      ],
+      "lessons": [
+        {
+          "id": "m01-l1",
+          "num": "1.1",
+          "title": "De echte klantvraag",
+          "minutes": 20,
+          "goal": "Je maakt van een onduidelijke of emotionele vraag een gecontroleerde samenvatting en een concrete vervolgstap.",
+          "objectiveIds": [
+            "4a.1",
+            "4a.2",
+            "4a.4",
+            "2c.1",
+            "3a.1",
+            "3b.1"
+          ],
+          "sourceIds": [
+            "cdfd-terms-2026",
+            "afm-advice"
+          ],
+          "explain": "<h3>Het verzoek is het begin van het gesprek</h3>\n<p>Sam begint aan zijn eerste baan. Hij zegt: “Ik wil de rekening met de hoogste rente.” Dat klinkt als een productvraag. Misschien spaart hij voor een rijbewijs over drie maanden, misschien voor een huis over vijf jaar. Hetzelfde verzoek kan dus een andere onderliggende behoefte hebben. Vraag eerst naar het doel, de termijn en de reden waarom iemand nu contact opneemt. Verzamel alleen informatie die je voor deze vraag nodig hebt.</p>\n<p>Een <strong>open vraag</strong> nodigt uit tot uitleg: “Waar wilt u het geld voor gebruiken?” Een <strong>gesloten vraag</strong> controleert een concreet punt: “Heeft u het bedrag in juni nodig?” Begin ruim en maak daarna precies. Een suggestieve vraag zoals “U wilt zeker geen enkel risico?” duwt de klant al in een richting.</p>\n<h3>Feit, aanname en ontbrekende informatie</h3>\n<p>Een klantuitspraak is informatie om te onderzoeken. “Ik betaal veel te veel” vertelt je hoe de klant de situatie ervaart; je weet daarmee nog niet wat de kosten zijn. Maak drie kolommen in je hoofd: wat staat vast, wat denk ik, wat moet ik nog uitzoeken? Vat vervolgens neutraal samen: “U wilt weten waar de afschrijving vandaan komt en of het bedrag klopt. Begrijp ik u goed?” Zo kan de klant je corrigeren.</p>\n<h3>Emotie erkennen en verantwoordelijkheid nemen</h3>\n<p>Erken teleurstelling of onrust zonder meteen een fout, vergoeding of uitkomst te beloven. Rustig taalgebruik en één vraag tegelijk helpen om het probleem duidelijk te krijgen. Klantbelang betekent ook een onwenselijke keuze bespreken, een beperking uitleggen of een onhaalbare belofte weigeren. Een klant centraal stellen is dus geen automatische instemming.</p>\n<p>Sluit af met <strong>wie, wat en wanneer</strong>: wie onderzoekt het probleem, welke actie volgt en wanneer hoort de klant iets? Controleer of de uitleg is begrepen door de klant de afspraak in eigen woorden te laten herhalen. “Alles duidelijk?” levert vaak alleen een beleefd ja op. Leg relevante feiten en afspraken vast, zodat de klant bij een volgend contact niet opnieuw hoeft te beginnen.</p><div class=\"kblock\" data-k=\"wft-listening-choice\"></div>\n<div class=\"kblock\" data-k=\"m01-l1-q1-block\"></div>\n<div class=\"kblock\" data-k=\"m01-l1-q2-block\"></div>\n<div class=\"kblock\" data-k=\"m01-l1-q3-block\"></div>",
+          "examples": [
+            {
+              "note": "<p><strong>Van wens naar vraag:</strong> “Ik wil een hogere rente.” → “Wanneer heeft u het geld nodig?” → “Over drie maanden voor mijn opleiding.” De beschikbaarheid is nu een beslissend gegeven. Dat moet je eerst weten voordat je productkenmerken uitlegt.</p>"
+            },
+            {
+              "note": "<p><strong>Afspraak die houvast geeft:</strong> “Ik controleer vandaag welke stukken binnen zijn. U krijgt uiterlijk morgen om 15.00 uur bericht van mij, ook als het onderzoek dan nog loopt.” Dit belooft een actie die je kunt bewaken.</p>"
+            }
+          ],
+          "mistakes": [
+            {
+              "text": "<p>“De klant is boos, dus de bank heeft een fout gemaakt.” Een emotie is geen bewijs van de oorzaak. Erken de ervaring en onderzoek de feiten.</p>"
+            },
+            {
+              "text": "<p>Een snelle productoplossing aanbieden vóórdat doel, termijn en omstandigheden duidelijk zijn. Je kunt dan precies het verkeerde probleem oplossen.</p>"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "m01-l1-reflect",
+              "prompt": "<p>Schrijf een reactie van maximaal vier zinnen op Noor. Neem erkenning, een neutrale vraag, een haalbare afspraak en een begripscontrole op. Gebruik fictieve gegevens.</p>",
+              "check": "manual",
+              "level": "Toepassen",
+              "solution": "“Ik hoor dat u hier al veel tijd in heeft gestoken. Welke documenten heeft u wanneer verstuurd? Ik controleer wat wij hebben ontvangen en bel u morgen vóór 15.00 uur met de ontbrekende stukken of de stand van zaken. Kunt u kort aangeven welke afspraak we nu hebben gemaakt?” Vergelijk de vier onderdelen; andere formuleringen kunnen even goed zijn."
+            }
+          ],
+          "recap": [
+            "Begin met de behoefte en controleer daarna de concrete feiten.",
+            "Maak aannames zichtbaar en laat de klant je samenvatting corrigeren.",
+            "Erken emoties zonder een onbewezen oorzaak of uitkomst te beloven.",
+            "Sluit af met wie, wat, wanneer en een begripscontrole."
+          ],
+          "docs": [
+            {
+              "label": "CDFD — Eindtermen en toetstermen Basis vanaf 1 april 2026",
+              "url": "https://cdfd.nl/wp-content/uploads/2026/01/Toetstermen-Basis-260401-1.pdf"
+            },
+            {
+              "label": "AFM — Het verschil tussen adviseren en bemiddelen",
+              "url": "https://www.afm.nl/nl-nl/sector/adviseurs-bemiddelaars-en-gevolmachtigde-agenten/vergunning-nodig/het-verschil-tussen-adviseren-en-bemiddelen"
+            }
+          ]
+        },
+        {
+          "id": "m01-l2",
+          "num": "1.2",
+          "title": "Je rol, grenzen en doorverwijzen",
+          "minutes": 20,
+          "goal": "Je herkent wanneer uitleg overgaat in een persoonlijke aanbeveling en organiseert een bruikbare doorverwijzing.",
+          "objectiveIds": [
+            "4a.2",
+            "4a.4",
+            "1f.19",
+            "1f.25"
+          ],
+          "sourceIds": [
+            "afm-advice",
+            "afm-competence",
+            "basis-qualification-2019",
+            "cdfd-terms-2026"
+          ],
+          "explain": "<h3>Weten is iets anders dan mogen en kunnen</h3>\n<p>Wft Basis geeft je een fundament om financiële onderwerpen te begrijpen. Alleen deze module afronden maakt je niet bevoegd om over alle producten persoonlijk advies te geven. Bij werkzaamheden tellen de vergunning van de onderneming, je eigen vakbekwaamheid, de vereiste beroepskwalificatie en de interne bevoegdheden mee. Ook medewerkers die inhoudelijke informatie geven moeten actueel vakbekwaam zijn.</p>\n<h3>De grens zit in wat je doet</h3>\n<p><strong>Informeren</strong> is bijvoorbeeld uitleggen hoe een vaste rente werkt of welke kosten in een document staan. <strong>Adviseren</strong> in de Wft-betekenis gaat om een aanbeveling van een specifiek financieel product van een bepaalde aanbieder aan een bepaalde klant. “Op basis van uw situatie raad ik polis X van Y aan” gaat daarom verder dan een algemene uitleg. Een disclaimer, gratis gesprek of andere functietitel verandert de inhoud niet.</p>\n<p>De <strong>adviesregel</strong> gaat verder dan het herkennen van advies. Voor de producten waarop die regel van toepassing is, wint de adviseur relevante informatie in over financiële positie, kennis, ervaring, doelstellingen en risicobereidheid. Het advies moet, voor zover redelijkerwijs mogelijk, daarop aansluiten; de overwegingen worden toegelicht. De volledige toepassing en het adviestraject volgen in module 11.</p>\n<p><strong>Bemiddelen</strong> is een andere activiteit: werkzaamheden die erop gericht zijn als tussenpersoon een financieel product tot stand te brengen. Alleen geen aanbeveling doen betekent dus niet automatisch dat elke andere handeling vrij is van regels. De precieze vergunningregels en uitzonderingen komen later uitgebreider terug. In deze module leer je vooral tijdig je grens te herkennen.</p>\n<h3>Een grens uitleggen én helpen</h3>\n<p>Merk je dat een vraag buiten je kennis, bevoegdheid of opdracht valt? Benoem wat je wél hebt vastgesteld, leg de grens eenvoudig uit en verwijs naar de juiste deskundige. Draag alleen relevante gegevens over via de toegestane werkwijze. Vraag de klant niet onnodig het hele verhaal te herhalen, maar laat de nieuwe behandelaar wel controleren wat nodig is.</p>\n<p>Wees vooraf helder over de aard van de dienstverlening en bekende kosten. Een collega met het juiste diploma kan een vraag beoordelen; dat is geen garantie dat de gewenste uitkomst mogelijk is. Spreek af wie het contact regelt en wanneer. Als je twijfelt over een regel, controleer je die in een actuele gezaghebbende bron of bij een bevoegde collega voordat je een stellige uitspraak doet.</p><div class=\"kblock\" data-k=\"wft-role-sort\"></div>\n<div class=\"kblock\" data-k=\"m01-l2-q1-block\"></div>\n<div class=\"kblock\" data-k=\"m01-l2-q2-block\"></div>\n<div class=\"kblock\" data-k=\"m01-l2-q3-block\"></div>",
+          "examples": [
+            {
+              "note": "<p><strong>Grens in één zin:</strong> “Ik kan uitleggen hoe de dekking is opgebouwd. Om te bepalen welke specifieke verzekering bij u past, schakel ik onze bevoegde adviseur in.” Je maakt de klant duidelijk wat het vervolg toevoegt.</p>"
+            },
+            {
+              "note": "<p><strong>Geen sluiproute:</strong> “Dit is geen advies, maar neem product A van aanbieder B; dat past het best bij u.” De tweede helft is nog steeds een persoonlijke aanbeveling.</p>"
+            }
+          ],
+          "mistakes": [
+            {
+              "text": "<p>Een product goed kennen verwarren met zelfstandig alle handelingen mogen uitvoeren. Kennis, kwalificatie, vergunning en interne bevoegdheid zijn verschillende vragen.</p>"
+            },
+            {
+              "text": "<p>“Daar ga ik niet over” als eindantwoord gebruiken. Een professionele doorverwijzing benoemt de juiste deskundige en een uitvoerbare vervolgstap.</p>"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "m01-l2-reflect",
+              "prompt": "<p>Iris vraagt welke concrete arbeidsongeschiktheidsverzekering zij als zelfstandige moet nemen. Je bent medewerker van de informatiebalie en niet bevoegd voor dit advies. Schrijf je reactie en de overdrachtsafspraak.</p>",
+              "check": "manual",
+              "level": "Toepassen",
+              "solution": "Leg kort uit wat je over algemene kenmerken kunt toelichten. Zeg dat de persoonlijke productkeuze een bevoegde adviseur vereist. Benoem de vraag, vraag welke relevante gegevens via de toegestane route mogen worden overgedragen en spreek af wie de afspraak regelt en wanneer. Doe geen productaanbeveling en beloof geen acceptatie."
+            }
+          ],
+          "recap": [
+            "Kijk naar de inhoud van de handeling: informatie, aanbeveling of bemiddeling.",
+            "Wft Basis alleen geeft geen algemene adviesbevoegdheid.",
+            "Herken kennis- én bevoegdheidsgrenzen op tijd.",
+            "Verwijs gericht door en maak de overdracht en eventuele kosten begrijpelijk."
+          ],
+          "docs": [
+            {
+              "label": "AFM — Het verschil tussen adviseren en bemiddelen",
+              "url": "https://www.afm.nl/nl-nl/sector/adviseurs-bemiddelaars-en-gevolmachtigde-agenten/vergunning-nodig/het-verschil-tussen-adviseren-en-bemiddelen"
+            },
+            {
+              "label": "AFM — Vakbekwaamheidseisen",
+              "url": "https://www.afm.nl/nl-nl/sector/adviseurs-bemiddelaars-en-gevolmachtigde-agenten/themas/vakbekwaamheidseisen"
+            },
+            {
+              "label": "Staatsblad 2019, 62 — Wijziging vakbekwaamheidsbouwwerk",
+              "url": "https://zoek.officielebekendmakingen.nl/stb-2019-62.html"
+            }
+          ]
+        },
+        {
+          "id": "m01-l3",
+          "num": "1.3",
+          "title": "Signalen onderzoeken zonder te beschuldigen",
+          "minutes": 20,
+          "goal": "Je reageert op een afwijking met controleerbare feiten, een passende stop en de juiste interne route.",
+          "objectiveIds": [
+            "4a.3",
+            "4a.4",
+            "4a.5",
+            "2d.1"
+          ],
+          "sourceIds": [
+            "cdfd-terms-2026",
+            "avg"
+          ],
+          "explain": "<h3>Alert zijn is zorgvuldig kijken</h3>\n<p>Een onverklaarbare wijziging in een document, tegenstrijdige gegevens of de vraag om iets bewust weg te laten kan een integriteitssignaal zijn. Het signaal vraagt aandacht; het bewijst nog niet dat iemand fraudeert. Een verschil kan ook ontstaan door een vergissing, een verouderd document of een legitieme verandering. Je onderzoekt wat je daadwerkelijk ziet, zonder de uitkomst alvast in te vullen.</p>\n<p>Stel dat op een loonstrook een ander nettoloon staat dan op een aangeleverd rekeningoverzicht. Controleer eerst of het om dezelfde periode gaat en of er een verklaarbare correctie is. Noteer bron, datum en concrete afwijking. “Bedrag A in document X verschilt van bedrag B in document Y” is toetsbaar. “Klant ziet er onbetrouwbaar uit” is een oordeel dat geen inhoudelijke controle vervangt.</p>\n<h3>Vier veilige stappen</h3>\n<ol><li><strong>Signaleer:</strong> benoem het concrete verschil of verzoek.</li><li><strong>Begrens:</strong> verricht de betwiste handeling niet alsof alles vaststaat. Pas geen bewijsstuk aan en verzin geen ontbrekende informatie.</li><li><strong>Controleer:</strong> onderzoek volgens de toepasselijke procedure welke uitleg en bewijsstukken nodig zijn.</li><li><strong>Bespreek en leg vast:</strong> betrek de bevoegde collega of integriteitsfunctie en registreer feitelijk wat je hebt gedaan.</li></ol>\n<p>Welke nadere controle, melding of maatregel nodig is, hangt af van de instelling, activiteit, wet en omstandigheden. Een frontofficemedewerker moet dus niet iedere onduidelijkheid zelfstandig als fraude bij een externe instantie melden. Volg de juiste route, behandel gegevens vertrouwelijk en doe geen toezeggingen over een onderzoek dat je niet beheert. Deze les oefent herkennen en handelen; specialistische meldplichten worden hiermee niet volledig behandeld.</p>\n<h3>Ook commerciële druk vraagt een grens</h3>\n<p>Een verkoopdoel, haast of een bekende klant is geen reden om een vereiste controle over te slaan. Bespreek het dilemma als iemand druk uitoefent. Transparant werken betekent eerlijk zijn over wat je kunt doen en over het proces, met respect voor eventuele vertrouwelijkheid van een onderzoek. Het klantbelang wordt niet geholpen met een aanvraag die op onjuiste gegevens berust.</p><div class=\"kblock\" data-k=\"wft-signal-file\"></div>\n<div class=\"kblock\" data-k=\"m01-l3-q1-block\"></div>\n<div class=\"kblock\" data-k=\"m01-l3-q2-block\"></div>\n<div class=\"kblock\" data-k=\"m01-l3-q3-block\"></div>",
+          "examples": [
+            {
+              "note": "<p><strong>Een correctie is mogelijk:</strong> de klant legt uit dat zijn werkgever achterstallig loon apart betaalde. Je controleert deze verklaring met passende stukken en legt de uitkomst vast. De afwijking verdwijnt niet door alleen de verklaring aan te nemen.</p>"
+            },
+            {
+              "note": "<p><strong>Een duidelijk onjuist verzoek:</strong> “Kun je mijn schulden even weglaten? Dan komt de aanvraag door.” Je weigert die onjuiste vastlegging, legt uit dat juiste informatie nodig is en volgt de interne procedure.</p>"
+            }
+          ],
+          "mistakes": [
+            {
+              "text": "<p>Afwijkingen gelijkstellen aan bewezen fraude. Dat kan leiden tot een onjuiste beschuldiging en een ondeugdelijk dossier.</p>"
+            },
+            {
+              "text": "<p>Een verdachte handeling toch uitvoeren en de controle bewaren voor later. De latere controle maakt een bewust onjuiste handeling niet zorgvuldig.</p>"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "m01-l3-reflect",
+              "prompt": "<p>Een klant vraagt een schuld uit de aanvraag te verwijderen omdat die “binnenkort toch wordt afgelost”. Beschrijf jouw reactie en een feitelijke dossiernotitie van maximaal vijf regels.</p>",
+              "check": "manual",
+              "level": "Toepassen",
+              "solution": "Weiger een bestaande relevante schuld weg te laten. Leg uit dat de aanvraag de juiste situatie moet weergeven en vraag welk bewijs er voor een eventuele aflossing is. Volg de interne controle- en escalatieroute. Noteer het concrete verzoek, de bestaande gegevens, jouw reactie en de afgesproken controle; noem de klant niet zonder onderzoek een fraudeur."
+            }
+          ],
+          "recap": [
+            "Een signaal vraagt onderzoek; het is nog geen bewezen fraude.",
+            "Leg concrete feiten, bronnen en acties vast, geen karakteroordelen.",
+            "Werk niet mee aan het wijzigen of weglaten van relevante feiten.",
+            "Gebruik de bevoegde interne route; neem geen specialistische meldbeslissingen op basis van een simpele vuistregel."
+          ],
+          "docs": [
+            {
+              "label": "CDFD — Eindtermen en toetstermen Basis vanaf 1 april 2026",
+              "url": "https://cdfd.nl/wp-content/uploads/2026/01/Toetstermen-Basis-260401-1.pdf"
+            },
+            {
+              "label": "EUR-Lex — Algemene verordening gegevensbescherming",
+              "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32016R0679"
+            }
+          ]
+        },
+        {
+          "id": "m01-l4",
+          "num": "1.4",
+          "title": "Klantgegevens met zorg gebruiken",
+          "minutes": 25,
+          "goal": "Je koppelt gegevens aan een doel en grondslag, herkent extra beschermde categorieën en behandelt rechten en incidenten zorgvuldig.",
+          "objectiveIds": [
+            "4a.5",
+            "1f.39",
+            "1f.40",
+            "2d.1"
+          ],
+          "sourceIds": [
+            "avg",
+            "ap-handbook",
+            "cdfd-terms-2026"
+          ],
+          "explain": "<h3>Begin met het doel, niet met het formulier</h3>\n<p>Persoonsgegevens gaan over een geïdentificeerde of identificeerbare natuurlijke persoon. Naam, adres, een klantgebonden rekeningnummer en informatie in een klantdossier kunnen daaronder vallen. Verwerken is ruim: verzamelen, bekijken, bewaren, doorsturen, aanpassen en verwijderen zijn allemaal handelingen met gegevens.</p>\n<p>De AVG vraagt een duidelijk doel en een geldige grondslag. Verzamel wat nodig is voor dat doel, houd gegevens juist, bewaar ze niet langer dan nodig en beveilig ze passend. Een handig leeg veld in een formulier is geen reden om extra informatie te vragen. Gebruik klantgegevens ook niet zomaar voor een nieuw, onverenigbaar doel.</p>\n<h3>Zes mogelijke grondslagen</h3>\n<ul><li><strong>Toestemming:</strong> vrij, specifiek, geïnformeerd en ondubbelzinnig; intrekken moet mogelijk zijn.</li><li><strong>Overeenkomst:</strong> verwerking die noodzakelijk is voor uitvoering of voor gevraagde stappen vóór het sluiten.</li><li><strong>Wettelijke verplichting:</strong> verwerking die noodzakelijk is om een toepasselijke wettelijke plicht na te komen.</li><li><strong>Vitale belangen:</strong> bescherming van wezenlijke belangen van een persoon, bijvoorbeeld in een noodsituatie.</li><li><strong>Algemeen belang of openbaar gezag:</strong> voor een taak met de vereiste wettelijke basis.</li><li><strong>Gerechtvaardigd belang:</strong> een concreet legitiem belang, noodzakelijkheid en een afweging tegenover de rechten van betrokkenen. Dit is geen vrijbrief.</li></ul>\n<p>De organisatie moet de juiste grondslag bepalen en kunnen onderbouwen. “We vragen altijd toestemming” is dus geen universele oplossing. Toestemming voor iets anders rechtvaardigt geen onnodige gegevens. Als een wet bewaren vereist, verdwijnt die plicht niet omdat iemand toestemming intrekt.</p>\n<h3>Sommige gegevens krijgen extra bescherming</h3>\n<p><strong>Bijzondere persoonsgegevens</strong> zijn onder meer gegevens over gezondheid, godsdienst, politieke opvattingen en bepaalde biometrische gegevens voor unieke identificatie. In beginsel geldt een verwerkingsverbod, tenzij een toepasselijke uitzondering bestaat. Een grondslag voor gewone gegevens is niet automatisch genoeg. <strong>Strafrechtelijke gegevens</strong> vallen onder een afzonderlijk streng regime. Verwar een rekeningnummer dus niet met een bijzonder persoonsgegeven, maar behandel het wel vertrouwelijk.</p>\n<h3>Rechten serieus en precies behandelen</h3>\n<p>De klant heeft onder voorwaarden recht op informatie, inzage, correctie, verwijdering, beperking, overdraagbaarheid en bezwaar, en bescherming rond bepaalde uitsluitend geautomatiseerde besluiten. Deze rechten zijn niet allemaal in elke situatie onbegrensd. Controleer de identiteit op passende wijze, registreer het verzoek en volg de daarvoor ingerichte procedure. Beloof niet direct dat het hele dossier wordt gewist: wettelijke bewaarplichten en de rechten van anderen kunnen meespelen.</p>\n<p>Komt een dossier bij de verkeerde ontvanger terecht? Stop verdere verspreiding waar mogelijk en meld het incident direct via de interne route. De verantwoordelijke organisatie beoordeelt het risico en of melding aan de toezichthouder en betrokkenen nodig is. Een fout verbergen of wachten op een klacht maakt het probleem groter. Gebruik goedgekeurde systemen, controleer ontvangers en beperk toegang tot mensen die de gegevens nodig hebben.</p><div class=\"kblock\" data-k=\"wft-privacy-sort\"></div>\n<div class=\"kblock\" data-k=\"m01-l4-q1-block\"></div>\n<div class=\"kblock\" data-k=\"m01-l4-q2-block\"></div>\n<div class=\"kblock\" data-k=\"m01-l4-q3-block\"></div>",
+          "examples": [
+            {
+              "note": "<p><strong>Niet meer vragen dan nodig:</strong> voor uitleg over algemene spaarvoorwaarden is een medische diagnose niet nodig. Ook een klant die die informatie spontaan geeft, maakt opslag niet vanzelf rechtmatig of noodzakelijk.</p>"
+            },
+            {
+              "note": "<p><strong>Een verwijderverzoek:</strong> een klant wil een oud adres laten corrigeren en alle transacties laten wissen. Correctie en verwijdering zijn verschillende verzoeken. Laat de juiste behandelaar beoordelen wat gecorrigeerd kan worden en welke gegevens op grond van een bewaarplicht moeten blijven.</p>"
+            }
+          ],
+          "mistakes": [
+            {
+              "text": "<p>“Met toestemming mag alles.” Ook met toestemming gelden doelbinding, noodzakelijkheid, beveiliging en extra regels voor beschermde categorieën.</p>"
+            },
+            {
+              "text": "<p>“Het staat in ons systeem, dus iedere collega mag het zien.” Toegang hoort bij een noodzakelijke taak; nieuwsgierigheid is geen werkdoel.</p>"
+            },
+            {
+              "text": "<p>Een recht op verwijdering presenteren als een onvoorwaardelijk recht om ieder gegeven meteen te laten wissen. Eerst moeten de toepasselijke voorwaarden en uitzonderingen worden beoordeeld.</p>"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "m01-l4-reflect",
+              "prompt": "<p>Je hebt per ongeluk een bijlage met klantgegevens aan de verkeerde ontvanger gestuurd. Schrijf drie directe acties op. Een tweede klant vraagt tegelijk om “alles te wissen”. Schrijf ook hoe je dat verzoek zorgvuldig in behandeling neemt.</p>",
+              "check": "manual",
+              "level": "Toepassen",
+              "solution": "Beperk verdere verspreiding waar mogelijk, meld het incident onmiddellijk via de interne incidentprocedure en leg feitelijk vast welke gegevens, ontvanger en tijd betrokken zijn. Laat de bevoegde functie de risico- en meldbeoordeling uitvoeren. Controleer voor het verwijderverzoek de identiteit passend, registreer het verzoek, stuur het naar de juiste behandelaar en leg uit dat voorwaarden en eventuele bewaarplichten worden beoordeeld."
+            }
+          ],
+          "recap": [
+            "Koppel verwerking aan een duidelijk doel, noodzakelijke gegevens en een geldige grondslag.",
+            "Onderscheid gewone, bijzondere en strafrechtelijke persoonsgegevens.",
+            "Behandel privacyrechten volgens de juiste procedure en beloof geen onbeperkte uitkomst.",
+            "Beperk toegang, controleer ontvangers en meld incidenten direct intern."
+          ],
+          "docs": [
+            {
+              "label": "EUR-Lex — Algemene verordening gegevensbescherming",
+              "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32016R0679"
+            },
+            {
+              "label": "Autoriteit Persoonsgegevens — Handleiding AVG",
+              "url": "https://www.autoriteitpersoonsgegevens.nl/uploads/imported/handleiding_avg.pdf"
+            },
+            {
+              "label": "CDFD — Eindtermen en toetstermen Basis vanaf 1 april 2026",
+              "url": "https://cdfd.nl/wp-content/uploads/2026/01/Toetstermen-Basis-260401-1.pdf"
+            }
+          ]
+        }
+      ],
+      "checkpoint": {
+        "intro": "<p><strong>Baliedienst afgerond?</strong> Beantwoord deze zes nieuwe situaties en vergelijk daarna je eigen overdracht met het model. Dit checkpoint is gewone oefening met directe feedback. Het vervangt geen officieel Wft-examen of beoordeling van alle professionele vaardigheden.</p>",
+        "quiz": [
+          {
+            "id": "m01-c1",
+            "type": "mc",
+            "text": "<p>Een klant zegt: “Ik wil van mijn hoge kosten af.” Welke stap komt eerst?</p>",
+            "options": [
+              {
+                "text": "Een goedkoper product noemen."
+              },
+              {
+                "text": "Het probleem, de betreffende kosten en het doel verhelderen.",
+                "correct": true
+              },
+              {
+                "text": "Beloven alle kosten terug te betalen."
+              }
+            ],
+            "explain": "<p>Je moet eerst weten welke kosten en behoefte aan de orde zijn. Een lagere prijs kan andere voorwaarden hebben; zonder onderzoek is een productkeuze te vroeg.</p>"
+          },
+          {
+            "id": "m01-c2",
+            "type": "mc",
+            "text": "<p>Je kunt een belastingvraag niet betrouwbaar beantwoorden. Wat is een passende reactie?</p>",
+            "options": [
+              {
+                "text": "Een vermoedelijk antwoord geven en de klant laten beslissen."
+              },
+              {
+                "text": "Zeggen dat belastingen nooit belangrijk zijn."
+              },
+              {
+                "text": "De grens uitleggen en een gerichte doorverwijzing met vervolgafspraak organiseren.",
+                "correct": true
+              }
+            ],
+            "explain": "<p>Herken de grens, maak de juiste deskundige bereikbaar en bewaak de afspraak. Zeker klinken vervangt geen deskundigheid.</p>"
+          },
+          {
+            "id": "m01-c3",
+            "type": "mc",
+            "text": "<p>Een klant wil zijn bestaande schuld niet vermelden in een aanvraag. Wat doe je?</p>",
+            "options": [
+              {
+                "text": "Niet meewerken aan onjuiste gegevens en de controleprocedure volgen.",
+                "correct": true
+              },
+              {
+                "text": "De schuld weglaten als hij belooft snel af te lossen."
+              },
+              {
+                "text": "De schuld halveren als compromis."
+              }
+            ],
+            "explain": "<p>De aanvraag moet de relevante werkelijke situatie weergeven. Een toekomstbelofte maakt een bestaande schuld niet onbestaand.</p>"
+          },
+          {
+            "id": "m01-c4",
+            "type": "mc",
+            "text": "<p>Welke notitie is het meest feitelijk?</p>",
+            "options": [
+              {
+                "text": "“Klant liegt waarschijnlijk.”"
+              },
+              {
+                "text": "“Bedrag op document A verschilt van document B; periode en verklaring worden gecontroleerd.”",
+                "correct": true
+              },
+              {
+                "text": "“Klant is nerveus, dus aanvraag afwijzen.”"
+              }
+            ],
+            "explain": "<p>De afwijking en controle zijn toetsbaar. Karakteroordelen en conclusies zonder onderzoek horen niet in de plaats van feiten.</p>"
+          },
+          {
+            "id": "m01-c5",
+            "type": "mc",
+            "text": "<p>Een klant geeft toestemming om gegevens te verwerken. Welke conclusie is juist?</p>",
+            "options": [
+              {
+                "text": "Vanaf nu mag de organisatie alle gegevens voor elk doel gebruiken."
+              },
+              {
+                "text": "Toestemming maakt beveiliging overbodig."
+              },
+              {
+                "text": "Doelbinding, noodzakelijkheid en andere AVG-eisen blijven gelden.",
+                "correct": true
+              }
+            ],
+            "explain": "<p>Toestemming is één mogelijke grondslag. Zij heft de overige verplichtingen en de extra regels voor bijzondere gegevens niet op.</p>"
+          },
+          {
+            "id": "m01-c6",
+            "type": "mc",
+            "text": "<p>Welke afspraak kun je verantwoord doen als een inhoudelijk onderzoek nog loopt?</p>",
+            "options": [
+              {
+                "text": "“Ik geef u morgen vóór 14.00 uur een update, ook als de uitkomst nog niet vaststaat.”",
+                "correct": true
+              },
+              {
+                "text": "“U krijgt zeker gelijk.”"
+              },
+              {
+                "text": "“Ik garandeer dat u niets hoeft aan te leveren.”"
+              }
+            ],
+            "explain": "<p>Een concrete update is een eigen bewaakbare actie. De uitkomst of benodigde stukken kun je zonder onderzoek niet garanderen.</p>"
+          }
+        ],
+        "practical": {
+          "id": "m01-practical",
+          "check": "manual",
+          "minutes": 15,
+          "prompt": "<p><strong>Dossier Noor:</strong> Noor is boos omdat zij opnieuw documenten moet sturen. Je ontdekt een verschil tussen twee bedragen. Ze vraagt je het laagste bedrag te vervangen en wil daarna advies over een specifieke verzekering. Schrijf een gesprekssamenvatting van maximaal acht zinnen: klantvraag, erkenning, feiten, grens, controle, doorverwijzing, gegevensbescherming en vervolgafspraak.</p>",
+          "solution": "Erken dat het herhaald aanleveren tijd kost en controleer welke stukken al aanwezig zijn. Benoem het verschil zonder fraude vast te stellen. Pas geen bewijsstuk aan; controleer periode en verklaring volgens de procedure. Leg relevante feiten en acties vast. Geef aan dat de persoonlijke productkeuze een bevoegde adviseur vraagt en regel die overdracht. Deel alleen noodzakelijke gegevens via de toegestane route. Spreek af wie wanneer terugkoppelt en laat Noor de afspraak in eigen woorden bevestigen. Dit is een zelfvergelijking, geen automatische beoordeling van professionele bekwaamheid."
+        }
+      },
+      "objectiveIds": [
+        "1f.19",
+        "1f.25",
+        "1f.39",
+        "1f.40",
+        "2c.1",
+        "2d.1",
+        "3a.1",
+        "3b.1",
+        "4a.1",
+        "4a.2",
+        "4a.3",
+        "4a.4",
+        "4a.5"
+      ]
+    },
+    {
+      "id": "m02",
+      "num": "02",
+      "title": "Geld, betalen en sparen",
+      "kind": "core",
+      "hours": 3.5,
+      "setup": "",
+      "summary": "Volg Sams eerste salaris van betaalrekening naar buffer. Maak geldstromen zichtbaar, vergelijk spaarvoorwaarden, reken rente uit en zoek uit welke bank achter een merk zit.",
+      "intro": "<p>Sam start met werken. Noor en Milan delen een rekening. Iris ontvangt tijdelijk een groot bedrag. Hun vragen maken geld, betalingen en sparen concreet. Je rekent met fictieve bedragen en kiest steeds welke informatie de uitkomst bepaalt.</p><p>Deze module introduceert ook beleggen, banksparen en toekomstplanning. De uitgebreide beleggings- en belastingstof staat in latere, nog geplande modules. Alle percentages in rekenvoorbeelden zijn oefengegevens, geen actuele marktrentes of voorspellingen.</p>",
+      "objectives": [
+        "Sparen, ontsparen, lenen en verschillende geldstromen herkennen.",
+        "Een maandbegroting en vermogensoverzicht maken zonder dubbel te tellen.",
+        "Rekeninghouderschap, betaalopdrachten en veilige gegevensdeling uitleggen.",
+        "Spaarvormen vergelijken op beschikbaarheid, rendement en risico.",
+        "Enkelvoudige en samengestelde rente berekenen met juiste eenheden.",
+        "Depositogarantie per rekeninghouder en bankvergunning toepassen."
+      ],
+      "lessons": [
+        {
+          "id": "m02-l1",
+          "num": "2.1",
+          "title": "Van salaris naar geldstromen",
+          "minutes": 25,
+          "goal": "Je beschrijft waar geld vandaan komt, waar het naartoe gaat en welke verplichting of bezitting daarbij ontstaat.",
+          "objectiveIds": [
+            "1a.1",
+            "1a.2",
+            "1b.7",
+            "1b.10"
+          ],
+          "sourceIds": [
+            "cdfd-terms-2026"
+          ],
+          "explain": "<h3>Vier handelingen, vier verschillende gevolgen</h3>\n<p>Sam ontvangt salaris. Het deel van zijn inkomen dat hij niet aan consumptie uitgeeft, kan hij <strong>sparen</strong>. Gebruikt hij eerder opgebouwd spaargeld om een opleiding te betalen, dan <strong>ontspaart</strong> hij. Bij <strong>lenen</strong> ontvangt hij geld met een verplichting tot terugbetaling; meestal betaalt hij daarvoor rente. Geld op een rekening zien staan is dus niet voldoende om te weten of Sam rijker is geworden.</p>\n<p>Bij <strong>beleggen</strong> zet iemand geld in bijvoorbeeld aandelen, obligaties of een fonds met het doel financieel rendement te behalen. Dat rendement is niet zeker en de waarde kan dalen. <strong>Investeren</strong> betekent in de economische context van deze les dat een onderneming productiemiddelen aanschaft, zoals een oven voor een bakkerij. In het dagelijks taalgebruik worden investeren en beleggen soms door elkaar gebruikt. Let in een examenvraag op de beschreven handeling en context.</p>\n<h3>De eenvoudige economische kringloop</h3>\n<p>Huishoudens leveren arbeid aan ondernemingen en ontvangen daarvoor inkomen. Ondernemingen leveren goederen en diensten; huishoudens betalen daarvoor. In deze eenvoudige kringloop lopen de geldstroom en de bijbehorende stroom van arbeid, goederen of diensten in tegengestelde richting. Sams salaris is voor hem een ontvangst en voor zijn werkgever een uitgave. De betaling bij de supermarkt loopt juist van Sam naar een onderneming.</p>\n<p>Banken verbinden partijen met geldmiddelen en partijen met financieringsbehoeften. Zij trekken onder meer spaargeld aan als financieringsbron en verstrekken onder voorwaarden kredieten. Een bank verdient niet simpelweg “alle betaalde rente”: financieringskosten, bedrijfsuitgaven, risico's en wettelijke eisen spelen mee. De bank moet bovendien aan opnames en andere verplichtingen kunnen voldoen. Deze eenvoudige schets is geen volledige uitleg van geldschepping of bankbalansen.</p>\n<h3>Kijk ook naar wat verandert</h3>\n<p>Verplaatst Sam €300 van zijn betaalrekening naar zijn spaarrekening, dan verandert de verdeling van zijn geld, maar niet zijn totale vermogen. Leent hij €2.000 en blijft dat volledig op zijn rekening staan, dan nemen zowel zijn geldbezit als zijn schuld met €2.000 toe. Zijn nettovermogen groeit daardoor niet. Koopt hij een dienst die direct wordt verbruikt, dan ontstaat geen blijvend bezit in zijn vermogensoverzicht.</p>\n<p>Een levensfase verandert vaak meerdere stromen tegelijk: bij uit huis gaan komen woonlasten erbij; bij minder werken kan inkomen dalen; een gezin kan andere uitgaven en bufferbehoeften hebben. Beschrijf de gevolgen op basis van gegevens, niet alleen op basis van iemands leeftijd.</p><div class=\"kblock\" data-k=\"wft-money-sort\"></div>\n<div class=\"kblock\" data-k=\"m02-l1-q1-block\"></div>\n<div class=\"kblock\" data-k=\"m02-l1-q2-block\"></div>\n<div class=\"kblock\" data-k=\"m02-l1-q3-block\"></div>",
+          "examples": [
+            {
+              "note": "<p><strong>Een lening is geen verdiend inkomen:</strong> Sam heeft €1.000 op zijn rekening en geen schuld. Hij leent €2.000 en geeft nog niets uit. Zijn geldbezit wordt €3.000, zijn schuld €2.000 en zijn nettovermogen blijft €1.000.</p>"
+            },
+            {
+              "note": "<p><strong>Hetzelfde geld in een ander vak:</strong> €300 van betaal- naar spaarrekening maakt de spaarpot groter en de betaalrekening kleiner. Tel die overboeking niet nog eens als inkomen van het huishouden.</p>"
+            }
+          ],
+          "mistakes": [
+            {
+              "text": "<p>Een lening als spaargeld zonder tegenpost beschouwen. De terugbetalingsverplichting hoort bij het vermogensbeeld.</p>"
+            },
+            {
+              "text": "<p>Een interne overboeking meetellen als nieuw inkomen. Je verplaatst eigen geld; je ontvangt niets van buiten het huishouden.</p>"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "m02-l1-reflect",
+              "prompt": "<p>Teken op papier twee overzichten voor Sam: vóór en na een lening van €1.500 die nog volledig op de rekening staat. Hij begon met €600 geld en geen schulden. Leg daarna het verschil uit tussen €100 sparen en €100 van de betaalrekening naar een bestaande spaarrekening overboeken.</p>",
+              "check": "manual",
+              "level": "Toepassen",
+              "solution": "Vóór: geld €600, schuld €0, nettovermogen €600. Na: geld €2.100, schuld €1.500, nettovermogen €600. Sparen in economische zin betekent inkomen niet consumeren. Een interne overboeking kan dat spaardoel zichtbaar maken, maar creëert op zichzelf geen nieuw inkomen of vermogen."
+            }
+          ],
+          "recap": [
+            "Sparen bewaart middelen; ontsparen gebruikt eerder opgebouwd vermogen.",
+            "Bij lenen horen een geldontvangst én een terugbetalingsplicht.",
+            "Geld en de bijbehorende prestatie lopen in een eenvoudige kringloop tegengesteld.",
+            "Een interne overboeking verandert de verdeling, niet het totale vermogen."
+          ],
+          "docs": [
+            {
+              "label": "CDFD — Eindtermen en toetstermen Basis vanaf 1 april 2026",
+              "url": "https://cdfd.nl/wp-content/uploads/2026/01/Toetstermen-Basis-260401-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "m02-l2",
+          "num": "2.2",
+          "title": "Je maandruimte en buffer",
+          "minutes": 25,
+          "goal": "Je zet verschillende betaalperioden om naar één maandbegroting en onderscheidt maandruimte van nettovermogen.",
+          "objectiveIds": [
+            "1a.3",
+            "2a.1",
+            "2b.2",
+            "3b.3"
+          ],
+          "sourceIds": [
+            "cdfd-terms-2026"
+          ],
+          "explain": "<h3>Een foto en een film van dezelfde huishouding</h3>\n<p>Een <strong>vermogensoverzicht</strong> laat op één datum de bezittingen en schulden zien. Nettovermogen = bezittingen − schulden. Een <strong>begroting</strong> gaat over inkomsten en uitgaven in een periode. Een huishouden kan veel vermogen hebben en toch maandelijks tekortkomen. Denk aan een waardevolle woning terwijl er weinig vrij beschikbaar geld is.</p>\n<p>Begin een begroting met betrouwbare bedragen, bijvoorbeeld rekeningoverzichten en loonstroken. Maak onderscheid tussen terugkerende vaste lasten, dagelijkse uitgaven en bedragen die onregelmatig terugkomen. Neem verwachte veranderingen mee. Een schatting mag, zolang je laat zien dat het een schatting is en die later controleert.</p>\n<h3>Maak de perioden vergelijkbaar</h3>\n<p>Reken een jaarbedrag om naar een maandbedrag door te delen door 12, en een kwartaalbedrag door te delen door 3. Een weekbedrag reken je voor een gemiddelde maand om met × 52 ÷ 12; vier weken zijn geen gemiddelde kalendermaand. Zet alle posten eerst op dezelfde periode voordat je optelt of aftrekt.</p>\n<p>Sam ontvangt €2.400 netto per maand. Zijn vaste lasten zijn €1.400, zijn dagelijkse uitgaven €500 en jaarlijks betaalt hij €1.200 aan overige voorspelbare kosten. Hij reserveert hiervoor €100 per maand. Zijn berekende maandruimte is €2.400 − €1.400 − €500 − €100 = <strong>€400</strong>. Het ontbreken van een jaarrekening deze maand maakt die kosten niet nul.</p>\n<h3>Reserve, buffer en doel</h3>\n<p>Een <strong>reservering</strong> voor een bekende jaarrekening heeft al een bestemming. Een <strong>buffer</strong> helpt onverwachte noodzakelijke uitgaven opvangen, bijvoorbeeld een kapot apparaat. Een afzonderlijk spaardoel kan een vakantie of opleiding zijn. Geef hetzelfde geld niet tegelijk drie bestemmingen. Hoe groot een passende buffer is, hangt af van onder meer bezittingen, huishouden, inkomenszekerheid en risico's; deze les gebruikt geen vast universeel normbedrag.</p>\n<p>Een berekende ruimte is bovendien geen garantie. Controleer of alle lasten zijn meegenomen en of het inkomen stabiel is. Bij samenwonen, werkloosheid, gezinsuitbreiding of pensionering veranderen meerdere posten. Maak dan een nieuw overzicht en bespreek welke informatie nog ontbreekt. De kredietwaardigheidsbeoordeling en specialistische toekomstplanning komen later; een positief maandbedrag alleen is geen kredietadvies.</p><div class=\"kblock\" data-k=\"wft-budget-sort\"></div>\n<div class=\"kblock\" data-k=\"m02-l2-q1-block\"></div>\n<div class=\"kblock\" data-k=\"m02-l2-q2-block\"></div>\n<div class=\"kblock\" data-k=\"m02-l2-q3-block\"></div>",
+          "examples": [
+            {
+              "note": "<p><strong>Maandruimte met kwartaalnota:</strong> inkomen €2.100, gewone maanduitgaven €1.550, kwartaalrekening €360 en jaarrekening €240. De gereserveerde maandkosten zijn €120 en €20. Er resteert €2.100 − €1.550 − €120 − €20 = <strong>€410</strong>.</p>"
+            },
+            {
+              "note": "<p><strong>Vermogen:</strong> spaargeld €5.000 + autowaarde €6.000 − lening €4.000 = <strong>€7.000</strong> nettovermogen. Dat betekent niet dat €7.000 direct opneembaar is: een deel zit in de auto.</p>"
+            }
+          ],
+          "mistakes": [
+            {
+              "text": "<p>Een jaarrekening één keer aftrekken van maandinkomen, of helemaal vergeten omdat hij deze maand niet wordt betaald. Gebruik een vergelijkbare periode.</p>"
+            },
+            {
+              "text": "<p>Een bedrag dat tussen eigen rekeningen wordt overgeboekt dubbel als uitgave tellen. Voor de bestemming mag je reserveren; de overboeking zelf is geen nieuwe consumptie-uitgave.</p>"
+            },
+            {
+              "text": "<p>Een auto of woning optellen bij “beschikbaar geld”. Een bezitting kan waarde hebben zonder direct bruikbaar betaalmiddel te zijn.</p>"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "m02-l2-reflect",
+              "prompt": "<p>Maak voor een fictief huishouden met €2.800 maandinkomen, €2.000 maandlasten en €1.800 jaarkosten een maandbegroting. Bereken daarna het nieuwe saldo als het inkomen €250 daalt en de maandlasten €100 stijgen. Welke aanname moet je nog controleren?</p>",
+              "check": "manual",
+              "level": "Toepassen",
+              "solution": "Jaarkosten per maand: €1.800 ÷ 12 = €150. Eerst resteert €2.800 − €2.000 − €150 = €650. Na verandering: €2.550 − €2.100 − €150 = €300. Controleer onder meer of de bedragen netto zijn, alle uitgaven bevatten en structureel gelden. Het positieve saldo op zichzelf bewijst geen passende buffer of leencapaciteit."
+            }
+          ],
+          "recap": [
+            "Vermogen is een stand op een datum; inkomen en uitgaven zijn stromen over een periode.",
+            "Zet bedragen eerst om naar dezelfde periode.",
+            "Houd voorzienbare rekeningen, onverwachte uitgaven en spaardoelen uit elkaar.",
+            "Controleer wijzigingen en ontbrekende posten voordat je conclusies trekt."
+          ],
+          "docs": [
+            {
+              "label": "CDFD — Eindtermen en toetstermen Basis vanaf 1 april 2026",
+              "url": "https://cdfd.nl/wp-content/uploads/2026/01/Toetstermen-Basis-260401-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "m02-l3",
+          "num": "2.3",
+          "title": "Betaalrekening en veilig betalen",
+          "minutes": 25,
+          "goal": "Je onderscheidt rekeninghouders, bevoegdheden en betaalvormen, en controleert waarvoor een partij toegang vraagt.",
+          "objectiveIds": [
+            "1b.1",
+            "1b.2",
+            "1b.4",
+            "1b.5",
+            "2b.1"
+          ],
+          "sourceIds": [
+            "cdfd-terms-2026",
+            "dnb-psd2",
+            "betaal-acceptgiro"
+          ],
+          "explain": "<h3>Van wie is de rekening, wie mag handelen?</h3>\n<p>Een betaalrekening kan op één naam of op meerdere namen staan. Bij een <strong>en/of-rekening</strong> kunnen rekeninghouders in de regel ieder zelfstandig handelen binnen de afgesproken voorwaarden. Bij een <strong>en/en-rekening</strong> is gezamenlijke medewerking nodig voor de handelingen waarvoor dat is afgesproken. Lees altijd de voorwaarden: toegang tot een rekening bewijst niet automatisch wie civielrechtelijk eigenaar is van ieder bedrag.</p>\n<p>Een <strong>gemachtigde</strong> mag namens de rekeninghouder bepaalde handelingen verrichten. Een machtiging maakt de gemachtigde niet vanzelf mede-rekeninghouder of eigenaar. Wat de gemachtigde mag en wat bij wijziging of beëindiging gebeurt, volgt uit de machtiging en toepasselijke voorwaarden.</p>\n<p>Bij het openen van een rekening stelt de bank vast wie de klant is en controleert zij identiteit en relevante bevoegdheid. De bank onderzoekt de relatie volgens de geldende regels en haar procedures en legt afspraken en voorwaarden vast. Een naam invullen in een formulier is dus nog niet hetzelfde als een geaccepteerde rekening openen. De precieze legitimatiemiddelen, registers en regels rond minderjarigheid of bewind behandelen we in de kredietmodule uitgebreider.</p>\n<h3>Een betaalmiddel kiezen is een proces begrijpen</h3>\n<p>Met contant geld betaal je in munten en bankbiljetten. Bij pinnen, ook contactloos of met een gekoppelde telefoon, loopt de betaling via het rekening- en kaartstelsel. Bij een creditcard worden betalingen doorgaans later verrekend; voorwaarden bepalen of een saldo volledig wordt afgeschreven of dat krediet ontstaat. Een kaartnaam alleen vertelt niet welke kosten en limieten gelden.</p>\n<p>Bij een <strong>overboeking</strong> geeft de betaler de opdracht. Een <strong>periodieke opdracht</strong> herhaalt een ingestelde betaling. Bij een <strong>incasso</strong> initieert de ontvanger een afschrijving op basis van een machtiging. Terugboeken en terugbetaling kennen voorwaarden die per incassovorm kunnen verschillen; verwar een technische terugboeking niet met het vervallen van een onderliggende betalingsplicht.</p>\n<p>Een IBAN identificeert een bankrekening. SEPA ondersteunt geharmoniseerde eurobetalingen binnen het deelnemende gebied. Controleer bedrag, ontvanger en rekeningnummer vóór bevestiging. De Acceptgiro staat nog als begrip in de toetstermen: dit was een voorgedrukt papieren betaalformulier dat de betaler kon ondertekenen. Deze dienst is sinds 2023 beëindigd en is hier dus historische kennis.</p>\n<h3>Digitale toegang vraagt bewuste toestemming</h3>\n<p>PSD2 maakt onder voorwaarden rekeninginformatiediensten en betaalinitiatiediensten mogelijk. Een derde partij krijgt niet zomaar toegang: de klant moet toestemming geven en de aanbieder moet de vereiste toelating hebben. Controleer waarvoor toegang wordt gevraagd en via welke betrouwbare route je dat bevestigt. Deel geen geheime inlog- of beveiligingscodes met iemand die ongevraagd belt. Toestemming voor rekeninginformatie is geen onbeperkte toestemming om ieder gewenst doel met de gegevens te dienen.</p><div class=\"kblock\" data-k=\"wft-payment-sort\"></div>\n<div class=\"kblock\" data-k=\"m02-l3-q1-block\"></div>\n<div class=\"kblock\" data-k=\"m02-l3-q2-block\"></div>\n<div class=\"kblock\" data-k=\"m02-l3-q3-block\"></div>",
+          "examples": [
+            {
+              "note": "<p><strong>Regelmatig is niet altijd incasso:</strong> Noor stelt zelf een maandelijkse overboeking van €500 in. De sportschool schrijft met haar machtiging maandelijks €35 af. De eerste is een periodieke opdracht; de tweede een incasso.</p>"
+            },
+            {
+              "note": "<p><strong>Machtiging is geen eigendom:</strong> Iris mag betalingen doen voor haar vader. Daardoor wordt het saldo niet automatisch haar vermogen. Controleer steeds de rekeninghouder en de reikwijdte van de machtiging.</p>"
+            }
+          ],
+          "mistakes": [
+            {
+              "text": "<p>Alle automatische afschrijvingen een incasso noemen. Een door de betaler ingestelde periodieke opdracht heeft een andere initiatiefnemer.</p>"
+            },
+            {
+              "text": "<p>Aannemen dat een gemachtigde mede-eigenaar is, of dat een en/of-rekening altijd een definitieve 50/50-eigendomsverhouding bewijst.</p>"
+            },
+            {
+              "text": "<p>Een onbekende toegangsvraag vertrouwen omdat het woord PSD2 wordt gebruikt. Controleer aanbieder, doel en route.</p>"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "m02-l3-reflect",
+              "prompt": "<p>Noor en Milan hebben een en/of-rekening. Iris is gemachtigd om namens Noor te handelen. Leg uit welke aanvullende informatie je nodig hebt voordat je zegt wie een bepaald bedrag mag overboeken en aan wie het saldo toebehoort. Geef ook één voorbeeld van een periodieke opdracht en één van incasso.</p>",
+              "check": "manual",
+              "level": "Toepassen",
+              "solution": "Controleer rekeninghouders, rekeningvoorwaarden, omvang van de machtiging en eventuele beperkingen; beschikkingsbevoegdheid en eigendom zijn niet hetzelfde. Een eigen ingestelde maandbetaling is een periodieke opdracht. Een door een leverancier geïnitieerde afschrijving met machtiging is incasso. Vermijd een automatische eigendomsconclusie op basis van alleen en/of."
+            }
+          ],
+          "recap": [
+            "Rekeninghouderschap, machtiging en eigendom zijn verschillende begrippen.",
+            "Bij overboeken initieert de betaler; bij incasso de ontvanger met machtiging.",
+            "Een regelmatig patroon zegt nog niet welke betaalvorm is gebruikt.",
+            "Controleer ontvanger, voorwaarden en doel van digitale toegang."
+          ],
+          "docs": [
+            {
+              "label": "CDFD — Eindtermen en toetstermen Basis vanaf 1 april 2026",
+              "url": "https://cdfd.nl/wp-content/uploads/2026/01/Toetstermen-Basis-260401-1.pdf"
+            },
+            {
+              "label": "DNB — Wat u moet weten over PSD2",
+              "url": "https://www.dnb.nl/innovatie-in-betalen-en-bankieren/veilig-betalen-en-innoveren-in-het-tijdperk-van-ai/wat-u-moet-weten-over-psd2/"
+            },
+            {
+              "label": "Betaalvereniging Nederland — Acceptgiro (historie)",
+              "url": "https://www.betaalvereniging.nl/kennisbank/ontvangen-van-betalingen/acceptgiro/"
+            }
+          ]
+        },
+        {
+          "id": "m02-l4",
+          "num": "2.4",
+          "title": "Sparen met een doel",
+          "minutes": 25,
+          "goal": "Je vergelijkt spaarvormen aan de hand van doel, looptijd, beschikbaarheid, rente en risico, inclusief de grenzen van fiscaal banksparen.",
+          "objectiveIds": [
+            "1b.6",
+            "1b.8",
+            "1b.9",
+            "1b.11",
+            "1b.12",
+            "1b.13",
+            "1b.14",
+            "1b.15"
+          ],
+          "sourceIds": [
+            "cdfd-terms-2026",
+            "belasting-lijfrente",
+            "belasting-lijfrente-2026",
+            "dnb-dgs"
+          ],
+          "explain": "<h3>Begin met waarom iemand spaart</h3>\n<p>Een buffer geeft financiële ruimte bij onverwachte uitgaven. Doelsparen richt zich op een bekende toekomstige besteding. Vermogensopbouw heeft vaak een langere horizon. Vraag ook wanneer het geld nodig is en welk deel beschikbaar moet blijven. Hetzelfde huishouden kan meerdere spaarpotten hebben met verschillende termijnen.</p>\n<h3>Vergelijk voorwaarden, niet alleen namen</h3>\n<table><thead><tr><th>Spaarvorm</th><th>Waar let je op?</th></tr></thead><tbody><tr><td>Vrij opneembare rekening</td><td>Geld doorgaans zonder vaste looptijd beschikbaar; rente kan variabel zijn. Controleer beperkingen en voorwaarden.</td></tr><tr><td>Deposito</td><td>Geld voor een afgesproken termijn vast; vaak afgesproken rente. Tussentijdse opname kan beperkt, uitgesloten of kostbaar zijn.</td></tr><tr><td>Rekening met opzegtermijn</td><td>Opname vooraf aankondigen; de aankondigingstermijn beïnvloedt beschikbaarheid.</td></tr><tr><td>Doel- of kinderspaarrekening</td><td>Controleer tenaamstelling, opnamebevoegdheid, leeftijdsvoorwaarden en eventuele beperkingen; de naam is geen uniforme garantie.</td></tr><tr><td>Internetspaarrekening</td><td>Bediening verloopt digitaal; kijk naar rente, tegenrekening, kosten en opnamevoorwaarden.</td></tr></tbody></table>\n<p>Geld storten of opnemen kan via een tegenrekening of andere door de bank toegestane route. Een spaarrekening heeft niet automatisch alle betaalfuncties van een betaalrekening. Bij vaste rente weet je binnen de afspraak welk percentage geldt; bij variabele rente kan het percentage veranderen. Een langere looptijd geeft niet in alle marktomstandigheden de hoogste rente. Vergelijk actuele voorwaarden zonder een universele rangorde te verzinnen.</p>\n<p>Opnamebeperkingen kunnen een bank stabielere financiering bieden en daardoor een hogere rente mogelijk maken. Digitale bediening kan kosten beperken. De werkelijke rente hangt daarnaast af van marktontwikkelingen, concurrentie en het beleid van de bank. “Internet” of “lang vast” is daarom geen automatische garantie op de hoogste vergoeding.</p>\n<h3>Beschikbaarheid, rendement en risico</h3>\n<p><strong>Liquiditeit</strong> is hoe gemakkelijk en tijdig middelen beschikbaar komen. <strong>Rendement</strong> is de opbrengst ten opzichte van de inleg; kosten en belasting kunnen het nettoresultaat verminderen. <strong>Risico</strong> gaat onder meer over mogelijke verliezen, een niet-beschikbare inleg of koopkrachtverlies. Sparen bij een bank kan onder depositogarantie vallen, maar die bescherming heeft voorwaarden en neemt inflatierisico niet weg.</p>\n<h3>Banksparen heeft een fiscale bestemming</h3>\n<p>Een fiscaal geblokkeerde lijfrenterekening is geen gewone vrij opneembare spaarpot. Onder voorwaarden kan iemand met een pensioentekort stortingen aftrekken binnen de toepasselijke jaar- of reserveringsruimte. Het opgebouwde bedrag heeft een toegestane latere uitkeringsbestemming; uitkeringen worden fiscaal behandeld volgens de lijfrenteregels. Afwijkend opnemen kan fiscale gevolgen hebben. “Sparen bij een bank” betekent dus niet automatisch fiscaal banksparen.</p>\n<p>Deze les introduceert de verschillen. Zij werkt niet alle fiscale producten, overgangsregelingen of aftrekberekeningen uit. Die onderdelen horen bij de geplande belastingmodule. Geef hier geen persoonlijke belastingconclusie op basis van alleen een productnaam of een gestort bedrag.</p><div class=\"kblock\" data-k=\"wft-saving-dilemma\"></div>\n<div class=\"kblock\" data-k=\"m02-l4-q1-block\"></div>\n<div class=\"kblock\" data-k=\"m02-l4-q2-block\"></div>\n<div class=\"kblock\" data-k=\"m02-l4-q3-block\"></div>",
+          "examples": [
+            {
+              "note": "<p><strong>Een buffer moet bereikbaar zijn:</strong> als een fictief deposito opname tijdens de looptijd uitsluit, kun je het saldo niet tegelijk als direct beschikbare noodbuffer behandelen. Lees de voorwaarde; “deposito” alleen is nog geen volledige beschrijving.</p>"
+            },
+            {
+              "note": "<p><strong>Een percentage is geen opbrengstbedrag:</strong> 3% per jaar op €2.000 is bij een vol jaar en enkelvoudige berekening €60. Een groter percentage op een kleinere inleg kan toch een lagere opbrengst in euro’s geven.</p>"
+            }
+          ],
+          "mistakes": [
+            {
+              "text": "<p>Automatisch kiezen voor de hoogste rente zonder te controleren of het geld op de benodigde datum beschikbaar is.</p>"
+            },
+            {
+              "text": "<p>Een deposito altijd tussentijds opneembaar noemen, of altijd volledig onopneembaar. De gegeven voorwaarden bepalen het antwoord.</p>"
+            },
+            {
+              "text": "<p>Alle stortingen op een lijfrenterekening automatisch aftrekbaar noemen. De fiscale voorwaarden en ruimte moeten worden vastgesteld.</p>"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "m02-l4-reflect",
+              "prompt": "<p>Een fictief huishouden heeft €3.000 nodig als direct beschikbare buffer en €5.000 voor een doel over drie jaar. Product A is vrij opneembaar met variabele rente. Product B staat drie jaar vast zonder tussentijdse opname. Leg uit welke vragen je moet stellen voordat de klant een keuze maakt. Geef geen merkadvies.</p>",
+              "check": "manual",
+              "level": "Toepassen",
+              "solution": "Controleer of de buffer en het doelbedrag afzonderlijk bestaan, hoe zeker het doelmoment is, welke andere middelen beschikbaar zijn en wat rente, kosten en bescherming betekenen. Product B sluit qua beschikbaarheid niet aan op geld dat direct als buffer nodig is. Voor het langere doel moet de klant de voorwaarden en risico’s begrijpen; dat is nog geen persoonlijke productaanbeveling."
+            }
+          ],
+          "recap": [
+            "Doel en benodigde opnamedatum sturen welke voorwaarden relevant zijn.",
+            "Vergelijk liquiditeit, rendement, kosten en risico samen.",
+            "Een productnaam is geen vervanging voor de voorwaarden.",
+            "Fiscaal banksparen kent een bestemming en voorwaarden; volledige fiscale uitwerking volgt later."
+          ],
+          "docs": [
+            {
+              "label": "CDFD — Eindtermen en toetstermen Basis vanaf 1 april 2026",
+              "url": "https://cdfd.nl/wp-content/uploads/2026/01/Toetstermen-Basis-260401-1.pdf"
+            },
+            {
+              "label": "Belastingdienst — Aftrekken lijfrentepremies",
+              "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/werk_en_inkomen/lijfrente/aftrekken-lijfrentepremies/aftrekken-lijfrentepremies"
+            },
+            {
+              "label": "Belastingdienst — Toelichting 2026, uitgaven voor inkomensvoorzieningen",
+              "url": "https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/uitgaven_voor_inkomensvoorzieningen"
+            }
+          ]
+        },
+        {
+          "id": "m02-l5",
+          "num": "2.5",
+          "title": "Rente en koopkracht",
+          "minutes": 25,
+          "goal": "Je kiest de juiste renteberekening, gebruikt dezelfde tijdseenheid en onderscheidt saldo van koopkracht.",
+          "objectiveIds": [
+            "2a.1",
+            "1b.14",
+            "1b.15"
+          ],
+          "sourceIds": [
+            "cdfd-terms-2026"
+          ],
+          "explain": "<h3>Lees eerst wat gevraagd wordt</h3>\n<p>Wil de vraag de <strong>renteopbrengst</strong>, het <strong>eindsaldo</strong> of een <strong>percentage</strong>? Schrijf de onbekende grootheid op voordat je rekent. Noteer daarna inleg, percentage, periode en bijschrijfwijze. De bedragen en percentages in deze les zijn fictieve oefengegevens. Er zijn geen stortingen, opnames, kosten of belastingen tenzij de vraag die noemt.</p>\n<h3>Enkelvoudige rente: steeds dezelfde grondslag</h3>\n<p>Bij enkelvoudige rente reken je rente over de oorspronkelijke hoofdsom. Met hoofdsom H, rentepercentage r als decimaal en tijd t in jaren is de rente <strong>H × r × t</strong>. Bij €1.000, 4% per jaar en twee jaar is dat €1.000 × 0,04 × 2 = €80. Het eindsaldo is dan €1.080 als de rente bij de inleg komt.</p>\n<p>Bij een jaarrente en een periode van zes maanden gebruik je t = 6/12. Dus €1.500 × 0,04 × 6/12 = €30. Een percentage van 4% schrijf je in de berekening als 0,04. Vraagstukken met dagen kunnen een bepaalde dagentelling voorschrijven; volg die afspraak en verzin geen eigen 360- of 365-dagenregel.</p>\n<h3>Samengestelde rente: de grondslag groeit mee</h3>\n<p>Bij samengestelde rente blijft bijgeschreven rente staan en gaat die mee verdienen. Bij n volledige jaarlijkse perioden en constante jaarrente r is het eindsaldo <strong>H × (1 + r)<sup>n</sup></strong>. €1.000 × 1,04² = €1.081,60. De totale rente is dan €81,60, niet €1.081,60. De extra €1,60 ontstaat door rente over de rente van het eerste jaar.</p>\n<p>De bijschrijffrequentie moet bij de gebruikte rente passen. Deel een effectief jaarpercentage niet automatisch door 12 om een exact effectief maandpercentage te krijgen. In deze les gebruiken we alleen expliciet beschreven eenvoudige perioden of jaarlijkse bijschrijving. Rond tussenstappen zo weinig mogelijk af en rond het gevraagde eindantwoord af zoals de vraag voorschrijft.</p>\n<h3>Meer euro’s kan toch minder koopkracht zijn</h3>\n<p>Inflatie betekent dat het algemene prijsniveau stijgt. Als je saldo 2% groeit terwijl hetzelfde mandje goederen 4% duurder wordt, kun je met dat saldo minder kopen. De exacte verhouding is 1,02 ÷ 1,04 = ongeveer 0,9808: een koopkrachtdaling van circa 1,92%. Het verschil 2% − 4% = −2% is hier een benadering, niet de exacte uitkomst. Depositogarantie beschermt niet tegen deze prijsstijging.</p><div class=\"kblock\" data-k=\"wft-interest-stepper\"></div>\n<div class=\"kblock\" data-k=\"m02-l5-q1-block\"></div>\n<div class=\"kblock\" data-k=\"m02-l5-q2-block\"></div>\n<div class=\"kblock\" data-k=\"m02-l5-q3-block\"></div>",
+          "examples": [
+            {
+              "note": "<p><strong>Opbrengst of eindbedrag?</strong> €2.000 groeit twee jaar tegen 3% samengestelde jaarrente: €2.000 × 1,03² = <strong>€2.121,80</strong> eindsaldo. De renteopbrengst is €121,80.</p>"
+            },
+            {
+              "note": "<p><strong>Maanden omzetten:</strong> €2.400 tegen 3% enkelvoudige jaarrente gedurende negen maanden geeft €2.400 × 0,03 × 9/12 = <strong>€54</strong> rente.</p>"
+            }
+          ],
+          "mistakes": [
+            {
+              "text": "<p>4 invoeren waar 0,04 nodig is. Vier procent is vier honderdsten.</p>"
+            },
+            {
+              "text": "<p>Een eindsaldo invullen terwijl alleen de verdiende rente wordt gevraagd. Trek dan de oorspronkelijke inleg af.</p>"
+            },
+            {
+              "text": "<p>Bij samengestelde rente ieder jaar over dezelfde oorspronkelijke inleg rekenen. Na bijschrijving verdient de eerdere rente mee.</p>"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "m02-l5-reflect",
+              "prompt": "<p>Leg aan Sam zonder vaktaal uit waarom €1.000 bij 4% rente na twee jaar €1.080 kan zijn in een enkelvoudig model, maar €1.081,60 bij jaarlijkse samenstelling. Bereken vervolgens de rente op €1.500 tegen 4% enkelvoudige jaarrente gedurende zes maanden.</p>",
+              "check": "manual",
+              "level": "Toepassen",
+              "solution": "Enkelvoudig levert elk jaar €40 over de oorspronkelijke €1.000 op. Bij samenstelling komt de eerste €40 bij het saldo en verdient in jaar twee ook rente: 4% van €1.040 = €41,60. De halfjaarberekening is €1.500 × 0,04 × 6/12 = €30 rente. De gebruikte modellen moeten in de vraag zijn gegeven."
+            }
+          ],
+          "recap": [
+            "Bepaal eerst of je rente, eindsaldo of een percentage zoekt.",
+            "Enkelvoudig: hoofdsom × decimale rente × tijd in dezelfde eenheid.",
+            "Samengesteld: hoofdsom × groeifactor tot de macht van het aantal perioden.",
+            "Rond volgens de vraag en houd nominale groei en koopkracht uit elkaar."
+          ],
+          "docs": [
+            {
+              "label": "CDFD — Eindtermen en toetstermen Basis vanaf 1 april 2026",
+              "url": "https://cdfd.nl/wp-content/uploads/2026/01/Toetstermen-Basis-260401-1.pdf"
+            }
+          ]
+        },
+        {
+          "id": "m02-l6",
+          "num": "2.6",
+          "title": "Depositogarantie: kijk achter het logo",
+          "minutes": 30,
+          "goal": "Je berekent dekking per rekeninghouder en bank en herkent wanneer productsoort, buitenlandse bescherming of een tijdelijk hoog saldo nadere controle vraagt.",
+          "objectiveIds": [
+            "1b.20",
+            "1b.21",
+            "2a.1"
+          ],
+          "sourceIds": [
+            "dnb-dgs",
+            "dnb-dgs-amount",
+            "dnb-dgs-2024",
+            "cdfd-terms-2026"
+          ],
+          "explain": "<h3>Begin met drie vragen</h3>\n<p>Depositogarantie beschermt in aanmerking komende banktegoeden wanneer een bank niet meer aan haar verplichtingen kan voldoen. Vraag: <strong>wie is de rekeninghouder, welk product is het en bij welke bank hoort het?</strong> De Nederlandse standaardbescherming is maximaal <strong>€100.000 per persoon per bank</strong>, niet per rekening en niet per handelsnaam.</p>\n<p>Tel de in aanmerking komende betaal- en spaartegoeden van dezelfde persoon bij dezelfde bank bij elkaar op. Een deposito kan daaronder vallen. Aandelen, obligaties, beleggingsfondsen, verzekeringen en crypto vallen niet als bankdeposito onder deze garantie. Ook niet als de klant ze via een bank heeft gekocht. Eventuele andere beschermingsregelingen zijn een afzonderlijk onderwerp.</p>\n<h3>Rekeninghouders en bankvergunningen</h3>\n<p>Meerdere merken kunnen dezelfde bankvergunning gebruiken. Heeft Iris €70.000 bij merk A en €50.000 bij merk B van dezelfde bank, dan is het totaal €120.000 en de standaardbescherming €100.000. De onbeschermde €20.000 is niet automatisch verloren, maar valt buiten deze standaardgarantie.</p>\n<p>Bij een gezamenlijke rekening telt het aandeel van iedere rekeninghouder mee bij diens overige tegoeden bij dezelfde bank. In de oefeningen is uitdrukkelijk gegeven dat ieder een gelijk aandeel heeft. Een gezamenlijke rekening met €120.000 telt dan voor €60.000 bij Noor en €60.000 bij Milan. Heeft Noor daarnaast €80.000 alleen bij die bank, dan is haar totaal €140.000; haar standaarddekking is €100.000 en die van Milan €60.000. Samen is dat €160.000.</p>\n<p>Ook een kind kan als eigen rekeninghouder een eigen aanspraak hebben. Bij een <strong>eenmanszaak</strong> tel je het zakelijke en privétegoed van de ondernemer bij dezelfde bank samen. Een <strong>bv</strong> is een afzonderlijke rekeninghouder. Sinds 1 april 2025 worden ook een <strong>vof, cv en maatschap</strong> voor deze regeling als afzonderlijke depositohouder behandeld: maximaal €100.000 per samenwerkingsverband per bank, apart van privétegoeden. Gebruik daarvoor niet de oudere verdeling over de vennoten.</p>\n<p>Onder meer financiële instellingen, verzekeraars, pensioenfondsen en overheden zijn uitgesloten; ook voor bepaalde niet-geïdentificeerde rekeninghouders en tegoeden met een witwasveroordeling gelden uitsluitingen. Controleer dus rekeninghouder én tegoed. Bij buitenlandse banken kan het garantiestelsel van het land van herkomst gelden. Raadpleeg bankvergunning en informatieblad; “in Nederland aangeboden” is niet automatisch “Nederlandse garantie”.</p>\n<h3>Tijdelijk extra bescherming</h3>\n<p>Een natuurlijk persoon kan bij bepaalde aantoonbare gebeurtenissen, zoals geld dat direct samenhangt met de aan- of verkoop van een eigen woning, tijdelijk aanvullende bescherming krijgen. Onder de regels die vanaf september 2024 gelden, kan die <strong>maximaal €500.000 extra</strong> zijn gedurende <strong>zes maanden</strong>. De reguliere €100.000 en deze aanvullende grens moeten uit elkaar worden gehouden. Niet ieder groot saldo of iedere overboeking kwalificeert; herkomst, gebeurtenis, moment en bewijs zijn van belang.</p>\n<p>Voor het examenprofiel in deze cursus geldt de wettelijke referentiedatum 1 januari 2026. De genoemde uitbreiding gold toen al. Gebruik bij een echte klantvraag de actuele bankinformatie en voorwaarden. Een garantie neemt een opnamebeperking of koopkrachtverlies door inflatie niet weg.</p><div class=\"kblock\" data-k=\"wft-bank-brand-sort\"></div>\n<div class=\"kblock\" data-k=\"m02-l6-q1-block\"></div>\n<div class=\"kblock\" data-k=\"m02-l6-q2-block\"></div>\n<div class=\"kblock\" data-k=\"m02-l6-q3-block\"></div>",
+          "examples": [
+            {
+              "note": "<p><strong>Merken delen een grens:</strong> €70.000 + €50.000 bij één bank = €120.000 in aanmerking komend tegoed. Standaarddekking: min(€120.000, €100.000) = <strong>€100.000</strong>. Resterend buiten die dekking: €20.000.</p>"
+            },
+            {
+              "note": "<p><strong>Gezamenlijk en privé:</strong> gezamenlijke rekening €120.000, ieder de helft. Noor heeft daarnaast €80.000 bij dezelfde bank; Milan niets. Noor: min(€60.000 + €80.000, €100.000) = €100.000. Milan: min(€60.000, €100.000) = €60.000. Totaal: <strong>€160.000</strong>.</p>"
+            },
+            {
+              "note": "<p><strong>Hoog saldo vraagt bewijs:</strong> Iris ontvangt geld uit de verkoop van haar eigen woning. Om aanvullende bescherming te beoordelen, moet je de kwalificerende gebeurtenis, directe samenhang en termijn vaststellen. Alleen “het is veel geld” is onvoldoende.</p>"
+            }
+          ],
+          "mistakes": [
+            {
+              "text": "<p>De standaardgrens vermenigvuldigen met het aantal rekeningen of logo’s. Eerst samenvoegen per persoon en bank.</p>"
+            },
+            {
+              "text": "<p>Een gezamenlijke rekening los beoordelen en iemands privérekening bij dezelfde bank vergeten.</p>"
+            },
+            {
+              "text": "<p>“Niet gedekt” gelijkstellen aan “zeker verloren”, of beleggingen een spaardeposito noemen omdat ze via de bank zijn gekocht.</p>"
+            },
+            {
+              "text": "<p>De tijdelijke extra €500.000 verwarren met een permanente standaardgarantie voor ieder saldo.</p>"
+            }
+          ],
+          "exercises": [
+            {
+              "id": "m02-l6-reflect",
+              "prompt": "<p>Een fictieve bank heeft twee merken. Noor heeft €55.000 bij het ene merk en €35.000 bij het andere. Bij dezelfde bank hebben Noor en Milan samen €60.000, ieder voor de helft. Milan heeft daarnaast €20.000 privé bij die bank. Bereken de standaarddekking per persoon en samen. Alle bedragen zijn in aanmerking komende deposito’s; er is geen tijdelijke extra bescherming.</p>",
+              "check": "manual",
+              "level": "Toepassen",
+              "solution": "Noor: €55.000 + €35.000 + €30.000 = €120.000, standaarddekking €100.000. Milan: €30.000 + €20.000 = €50.000, dekking €50.000. Samen €150.000 gedekt van €170.000 tegoed. Het bedrag van €20.000 buiten de standaarddekking is niet hetzelfde als een voorspelling van het uiteindelijke verlies."
+            }
+          ],
+          "recap": [
+            "Controleer rekeninghouder, product en bankvergunning.",
+            "De standaardgrens is €100.000 per persoon per bank.",
+            "Voeg iemands aandeel in gezamenlijke rekeningen samen met diens overige tegoeden bij die bank.",
+            "Extra bescherming van een tijdelijk hoog saldo vraagt een kwalificerende gebeurtenis, termijn en onderbouwing."
+          ],
+          "docs": [
+            {
+              "label": "DNB — Vragen over de Nederlandse Depositogarantie",
+              "url": "https://www.dnb.nl/betrouwbare-financiele-sector/nederlandse-depositogarantie/vragen-nederlandse-depositogarantie/"
+            },
+            {
+              "label": "DNB — Tot welk bedrag is mijn geld beschermd?",
+              "url": "https://www.dnb.nl/betrouwbare-financiele-sector/nederlandse-depositogarantie/tot-welk-bedrag-is-mijn-geld-beschermd"
+            },
+            {
+              "label": "DNB — Uitbreiding bescherming rekeninghouders per 1 september 2024",
+              "url": "https://www.dnb.nl/algemeen-nieuws/nieuws-2024/bescherming-van-rekeninghouders-door-de-nederlandse-depositogarantie-wordt-uitgebreid/"
+            }
+          ]
+        }
+      ],
+      "checkpoint": {
+        "intro": "<p><strong>Missie: Sams geldplan.</strong> Gebruik de feiten uit elke vraag. Wissel rekenen af met uitleggen. De zes vragen vormen gewone oefening; ze bootsen de officiële puntweging niet na. Het afsluitende dossier is een zelfvergelijking.</p>",
+        "quiz": [
+          {
+            "id": "m02-c1",
+            "type": "mc",
+            "text": "<p>Sam boekt €250 van zijn betaalrekening naar zijn eigen spaarrekening. Wat gebeurt direct met zijn totale vermogen?</p>",
+            "options": [
+              {
+                "text": "Dat stijgt met €250."
+              },
+              {
+                "text": "Dat daalt met €250."
+              },
+              {
+                "text": "Dat blijft gelijk.",
+                "correct": true
+              }
+            ],
+            "explain": "<p>Dit is een verplaatsing tussen eigen bezittingen. Er ontstaat geen nieuw inkomen, geen consumptie en geen schuld.</p>"
+          },
+          {
+            "id": "m02-c2",
+            "type": "mc",
+            "text": "<p>Een jaarrekening is €960. Welk bedrag reserveer je gemiddeld per maand?</p>",
+            "options": [
+              {
+                "text": "€80.",
+                "correct": true
+              },
+              {
+                "text": "€240."
+              },
+              {
+                "text": "€960."
+              }
+            ],
+            "explain": "<p>€960 ÷ 12 = €80. Delen door vier zou een kwartaalbedrag opleveren.</p>"
+          },
+          {
+            "id": "m02-c3",
+            "type": "mc",
+            "text": "<p>Een leverancier schrijft iedere maand af met een machtiging van de klant. Welke betaalvorm is dit?</p>",
+            "options": [
+              {
+                "text": "Een door de klant ingestelde periodieke overboeking."
+              },
+              {
+                "text": "Incasso.",
+                "correct": true
+              },
+              {
+                "text": "Contante betaling."
+              }
+            ],
+            "explain": "<p>De leverancier initieert de afschrijving op basis van een machtiging. Dat kenmerkt incasso.</p>"
+          },
+          {
+            "id": "m02-c4",
+            "type": "mc",
+            "text": "<p>€1.000 groeit twee volledige jaren tegen 5% samengestelde jaarrente. Wat is het eindsaldo zonder overige mutaties?</p>",
+            "options": [
+              {
+                "text": "€1.100."
+              },
+              {
+                "text": "€100."
+              },
+              {
+                "text": "€1.102,50.",
+                "correct": true
+              }
+            ],
+            "explain": "<p>€1.000 × 1,05 × 1,05 = €1.102,50. Het tweede jaar levert ook rente over de eerste €50 op.</p>"
+          },
+          {
+            "id": "m02-c5",
+            "type": "mc",
+            "text": "<p>Een persoon heeft €65.000 en €55.000 op twee rekeningen bij dezelfde bank. Er is geen tijdelijke extra bescherming. Hoeveel is standaard gedekt?</p>",
+            "options": [
+              {
+                "text": "€100.000.",
+                "correct": true
+              },
+              {
+                "text": "€120.000."
+              },
+              {
+                "text": "€200.000."
+              }
+            ],
+            "explain": "<p>Tel eerst samen per persoon en bank: €120.000. Pas daarna de standaardgrens van €100.000 toe.</p>"
+          },
+          {
+            "id": "m02-c6",
+            "type": "mc",
+            "text": "<p>Een deposito met hogere rente sluit opname drie jaar uit. De klant heeft het geld over vier maanden nodig. Welke conclusie is zorgvuldig?</p>",
+            "options": [
+              {
+                "text": "Het hogere percentage maakt de looptijd onbelangrijk."
+              },
+              {
+                "text": "De gegeven opnamevoorwaarde past niet bij het benodigde moment; leg dat knelpunt uit.",
+                "correct": true
+              },
+              {
+                "text": "Een mooie productnaam heft de opnamebeperking op."
+              }
+            ],
+            "explain": "<p>Beschikbaarheid op het doelmoment is een beslissend productkenmerk. Rente alleen is onvoldoende om de mogelijkheden uit te leggen.</p>"
+          }
+        ],
+        "practical": {
+          "id": "m02-practical",
+          "check": "manual",
+          "minutes": 20,
+          "prompt": "<p><strong>Dossier Sam:</strong> hij ontvangt €2.500 netto per maand, heeft €1.750 gewone maanduitgaven en €1.800 jaarkosten. Hij heeft €4.000 vrij beschikbaar spaargeld en geen schulden. Over acht maanden moet hij €3.000 opleidingsgeld betalen. Een fictief deposito biedt 4% per jaar, maar staat twee jaar vast zonder tussentijdse opname. Maak een maandbegroting, onderscheid zijn saldo van zijn maandruimte en leg het opnameknelpunt uit. Bereken ten slotte de enkelvoudige rente over €3.000 voor acht maanden bij 4% jaarrente als een aparte rekenoefening; veronderstel niet dat het genoemde deposito die opname toestaat.</p>",
+          "solution": "Jaarkosten per maand: €1.800 ÷ 12 = €150. Maandruimte: €2.500 − €1.750 − €150 = €600. De €4.000 is een bestaand saldo en geen extra maandinkomen. Controleer welke buffer daarvan nodig is en of alle uitgaven en doelen zijn meegenomen. Twee jaar vast zonder tussentijdse opname sluit niet aan op geld dat over acht maanden nodig is. De losse enkelvoudige rekenoefening geeft €3.000 × 0,04 × 8/12 = €80 rente. Dat rekenresultaat verandert de contractuele opnamevoorwaarde niet. Een goede uitleg maakt geen persoonlijke productaanbeveling zonder de vereiste bevoegdheid en volledige beoordeling."
+        }
+      },
+      "objectiveIds": [
+        "1a.1",
+        "1a.2",
+        "1a.3",
+        "1b.1",
+        "1b.2",
+        "1b.4",
+        "1b.5",
+        "1b.6",
+        "1b.7",
+        "1b.8",
+        "1b.9",
+        "1b.10",
+        "1b.11",
+        "1b.12",
+        "1b.13",
+        "1b.14",
+        "1b.15",
+        "1b.20",
+        "1b.21",
+        "2a.1",
+        "2b.1",
+        "2b.2",
+        "3b.3"
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "m01-l1-q1",
+      "lessonId": "m01-l1",
+      "conceptId": "m01-l1-core",
+      "objectiveIds": [
+        "4a.1",
+        "2c.1",
+        "3a.1"
+      ],
+      "familyId": "m01-l1-opening",
+      "kind": "single",
+      "role": "lesson",
+      "prompt": "<p>Sam vraagt om “de beste spaarrekening”. Je kent zijn doel nog niet. Welke eerste vraag helpt het meest?</p>",
+      "answer": 2,
+      "explanation": "<p>Het doel en de termijn bepalen welke kenmerken relevant zijn. De bank van vrienden en het product van de medewerker zeggen weinig over Sams eigen behoefte. “U wilt natuurlijk de hoogste rente” is suggestief en onderzoekt niet wanneer hij het geld nodig heeft.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026",
+        "afm-advice"
+      ],
+      "options": [
+        "“Bij welke bank zitten uw vrienden?”",
+        "“Wilt u het product dat ik zelf gebruik?”",
+        "“Waarvoor spaart u en wanneer verwacht u het geld nodig te hebben?”",
+        "“U wilt natuurlijk de hoogste rente, klopt dat?”"
+      ]
+    },
+    {
+      "id": "m01-l1-q2",
+      "lessonId": "m01-l1",
+      "conceptId": "m01-l1-core",
+      "objectiveIds": [
+        "4a.1",
+        "4a.4"
+      ],
+      "familyId": "m01-l1-fact-check",
+      "kind": "single",
+      "role": "lesson",
+      "prompt": "<p>Een klant zegt: “Mijn rekening is geblokkeerd omdat jullie mij niet vertrouwen.” Je ziet alleen dat een controle nog loopt. Welke samenvatting is zorgvuldig?</p>",
+      "answer": 0,
+      "explanation": "<p>De klant ervaart wantrouwen, maar de oorzaak is niet vastgesteld. De juiste reactie erkent zijn zorg en scheidt die van de feitelijke status. Een oorzaak of fout toeschrijven gaat verder dan wat je weet.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026",
+        "afm-advice"
+      ],
+      "options": [
+        "“U maakt zich zorgen over de blokkade. Ik zie een lopende controle en ga na wat de status en volgende stap zijn.”",
+        "“U wordt inderdaad niet vertrouwd.”",
+        "“Dat kan niet, onze controles zijn altijd foutloos.”",
+        "“Uw documenten zijn dus onjuist.”"
+      ]
+    },
+    {
+      "id": "m01-l1-q3",
+      "lessonId": "m01-l1",
+      "conceptId": "m01-l1-core",
+      "objectiveIds": [
+        "4a.1",
+        "4a.2"
+      ],
+      "familyId": "m01-l1-next-step",
+      "kind": "single",
+      "role": "lesson",
+      "prompt": "<p>Je moet een specialist raadplegen. De klant wil weten of het probleem vandaag is opgelost. Wat kun je het best afspreken?</p>",
+      "answer": 1,
+      "explanation": "<p>Je kunt een eigen terugkoppelmoment bewaken, ook als de inhoudelijke uitkomst nog onzeker is. Een oplossing garanderen zonder de zaak te kennen is onzorgvuldig. Alleen “u hoort nog wel” laat onduidelijk wie verantwoordelijk is.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026",
+        "afm-advice"
+      ],
+      "options": [
+        "“Het is vandaag zeker geregeld.”",
+        "“Ik leg het voor en laat u vandaag vóór 16.00 uur weten wat de status en vervolgstap zijn.”",
+        "“U hoort van iemand zodra het klaar is.”",
+        "“Bel zelf de specialist; dan is mijn deel afgerond.”"
+      ]
+    },
+    {
+      "id": "m01-l1-r1",
+      "lessonId": "m01-l1",
+      "conceptId": "m01-l1-core",
+      "objectiveIds": [
+        "4a.1",
+        "4a.4",
+        "2c.1"
+      ],
+      "familyId": "m01-l1-handover-audit",
+      "kind": "multi",
+      "role": "review",
+      "prompt": "<p>Je neemt een dossier over. Welke <strong>twee</strong> notities helpen de klantvraag verantwoord verder te behandelen?</p>",
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "<p>Het concrete verzoek en de controleerbare vervolgafspraak zijn bruikbaar. “Lastige klant” is een oordeel, geen inhoudelijke vastlegging. Een verwachte vergoeding die nog niet is onderzocht, is geen vaststaand recht.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026",
+        "afm-advice"
+      ],
+      "options": [
+        "“Lastige klant; wil altijd gelijk krijgen.”",
+        "“Klant vraagt uitleg van de afschrijving van 14 mei en betwist het bedrag.”",
+        "“Vergoeding zal waarschijnlijk wel mogen; al toegezegd.”",
+        "“Lisa controleert de afschrijving en koppelt morgen vóór 12.00 uur terug.”"
+      ]
+    },
+    {
+      "id": "m01-l1-r2",
+      "lessonId": "m01-l1",
+      "conceptId": "m01-l1-core",
+      "objectiveIds": [
+        "4a.1",
+        "2c.1",
+        "3b.1"
+      ],
+      "familyId": "m01-l1-understanding",
+      "kind": "single",
+      "role": "review",
+      "prompt": "<p>Na jouw uitleg knikt de klant, maar zegt daarna iets dat niet klopt met de afspraak. Welke actie past het best?</p>",
+      "answer": 3,
+      "explanation": "<p>Een begripscontrole gaat over jouw uitleg, niet over een examen voor de klant. Laat hem in eigen woorden aangeven wat hij verwacht en verduidelijk het verschil. Alleen herhalen of een handtekening vragen bewijst niet dat de uitleg is begrepen.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026",
+        "afm-advice"
+      ],
+      "options": [
+        "De uitleg sneller opnieuw geven.",
+        "De klant laten tekenen dat alles duidelijk is.",
+        "Aannemen dat knikken voldoende is.",
+        "Vragen welke vervolgstap hij verwacht, het verschil verduidelijken en de afspraak opnieuw controleren."
+      ]
+    },
+    {
+      "id": "m01-l2-q1",
+      "lessonId": "m01-l2",
+      "conceptId": "m01-l2-core",
+      "objectiveIds": [
+        "4a.2",
+        "1f.19"
+      ],
+      "familyId": "m01-l2-boundary",
+      "kind": "single",
+      "role": "lesson",
+      "prompt": "<p>Welke uitspraak bevat een persoonlijke productaanbeveling?</p>",
+      "answer": 1,
+      "explanation": "<p>Een specifiek product, een bepaalde aanbieder en een aanbeveling voor deze klant komen samen in het tweede antwoord. De andere antwoorden geven kenmerken of regelen een deskundig vervolg zonder een persoonlijke productkeuze.</p>",
+      "sourceIds": [
+        "afm-advice"
+      ],
+      "options": [
+        "“Een deposito heeft een afgesproken looptijd.”",
+        "“Met uw situatie raad ik verzekering Zeker X van aanbieder Y aan.”",
+        "“De premie in deze offerte bedraagt €24 per maand.”",
+        "“Voor de productkeuze plan ik een gesprek met de adviseur.”"
+      ]
+    },
+    {
+      "id": "m01-l2-q2",
+      "lessonId": "m01-l2",
+      "conceptId": "m01-l2-core",
+      "objectiveIds": [
+        "4a.2",
+        "4a.4"
+      ],
+      "familyId": "m01-l2-referral-components",
+      "kind": "multi",
+      "role": "lesson",
+      "prompt": "<p>Je krijgt een vraag buiten je deskundigheid. Welke <strong>twee</strong> handelingen passen bij een zorgvuldige doorverwijzing?</p>",
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "<p>Een begrijpelijke grens en een concrete overdracht helpen de klant verder. Zelf een waarschijnlijke uitkomst invullen kan onjuist advies opleveren. Ongevraagd een heel dossier naar een privé-adres sturen is geen zorgvuldige gegevensoverdracht.</p>",
+      "sourceIds": [
+        "afm-advice",
+        "afm-competence",
+        "basis-qualification-2019",
+        "cdfd-terms-2026"
+      ],
+      "options": [
+        "Uitleggen welke vraag de specialist moet beoordelen.",
+        "Alvast de waarschijnlijk beste polis noemen zodat de klant kan beslissen.",
+        "Afspreken wie de specialist benadert en wanneer de klant terugkoppeling krijgt.",
+        "Het volledige dossier naar het privé-e-mailadres van een kennis sturen."
+      ]
+    },
+    {
+      "id": "m01-l2-q3",
+      "lessonId": "m01-l2",
+      "conceptId": "m01-l2-core",
+      "objectiveIds": [
+        "4a.2",
+        "1f.25"
+      ],
+      "familyId": "m01-l2-qualification",
+      "kind": "single",
+      "role": "lesson",
+      "prompt": "<p>Een collega heeft alleen de module Wft Basis behaald. Welke conclusie is juist?</p>",
+      "answer": 3,
+      "explanation": "<p>Basis is een onderdeel van verschillende beroepskwalificaties. Voor persoonlijk adviseren gelden aanvullende eisen die bij de werkzaamheden passen. Ook informatie geven vereist actuele vakbekwaamheid; alleen een certificaat of een manager die toestemming geeft heft andere eisen niet op.</p>",
+      "sourceIds": [
+        "afm-competence",
+        "basis-qualification-2019"
+      ],
+      "options": [
+        "Hij mag nu over ieder financieel product persoonlijk adviseren.",
+        "Hij hoeft bij informatieverstrekking niet meer actueel vakbekwaam te blijven.",
+        "Een interne functietitel vervangt de benodigde beroepskwalificatie.",
+        "Zijn toegestane werkzaamheden hangen ook af van kwalificaties, vergunning, deskundigheid en interne bevoegdheden."
+      ]
+    },
+    {
+      "id": "m01-l2-r1",
+      "lessonId": "m01-l2",
+      "conceptId": "m01-l2-core",
+      "objectiveIds": [
+        "4a.2",
+        "1f.19"
+      ],
+      "familyId": "m01-l2-disclaimer-test",
+      "kind": "single",
+      "role": "review",
+      "prompt": "<p>Een medewerker schrijft aan één klant: “Geen advies hoor, maar in uw geval moet u hypotheek H van bank K kiezen.” Wat is het belangrijkste probleem?</p>",
+      "answer": 0,
+      "explanation": "<p>De inhoud is een persoonlijke aanbeveling van een specifiek product van een bepaalde aanbieder. De woorden “geen advies” veranderen die inhoud niet. Of het gesprek geld kost of digitaal plaatsvindt, bepaalt deze grens niet.</p>",
+      "sourceIds": [
+        "afm-advice"
+      ],
+      "options": [
+        "De inhoud is een persoonlijke productaanbeveling ondanks het etiket.",
+        "Alleen betaalde gesprekken kunnen advies zijn.",
+        "Een e-mail kan nooit een advies bevatten.",
+        "De zin wordt informatie zodra de klant er zelf om vraagt."
+      ]
+    },
+    {
+      "id": "m01-l2-r2",
+      "lessonId": "m01-l2",
+      "conceptId": "m01-l2-core",
+      "objectiveIds": [
+        "4a.2",
+        "4a.4",
+        "1f.25"
+      ],
+      "familyId": "m01-l2-role-audit",
+      "kind": "multi",
+      "role": "review",
+      "prompt": "<p>Je controleert een werkinstructie voor de informatiebalie. Welke <strong>twee</strong> regels zijn zorgvuldig?</p>",
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "<p>De juiste rol en een transparant vervolg zijn bepalend. Een product kennen vervangt niet de vereiste bevoegdheden. Financiële informatie verandert, dus een oude notitie zonder controle is geen betrouwbare basis voor een stellig antwoord.</p>",
+      "sourceIds": [
+        "afm-advice",
+        "afm-competence",
+        "basis-qualification-2019",
+        "cdfd-terms-2026"
+      ],
+      "options": [
+        "Wie een productbrochure kent, mag dat product aan iedere klant aanraden.",
+        "Controleer bij twijfel zowel de inhoudelijke kennis als de bevoegdheid voor de handeling.",
+        "Gebruik altijd het antwoord uit het oudste dossier; dat houdt de uitleg gelijk.",
+        "Leg bij doorverwijzing uit wat de klant kan verwachten en welke kosten bekend zijn."
+      ]
+    },
+    {
+      "id": "m01-l3-q1",
+      "lessonId": "m01-l3",
+      "conceptId": "m01-l3-core",
+      "objectiveIds": [
+        "4a.3",
+        "2d.1"
+      ],
+      "familyId": "m01-l3-document-mismatch",
+      "kind": "single",
+      "role": "lesson",
+      "prompt": "<p>Twee documenten noemen verschillende werkgevers. Wat is de beste eerste aanpak?</p>",
+      "answer": 2,
+      "explanation": "<p>Een verschil kan verklaarbaar zijn, bijvoorbeeld door een baanwissel. Eerst de perioden en onderbouwing controleren levert relevante feiten op. Blind doorzetten, zelf aanpassen of publiek beschuldigen doet dat niet.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026",
+        "avg"
+      ],
+      "options": [
+        "De aanvraag toch afronden omdat verschillen vaak voorkomen.",
+        "Eén document aanpassen zodat beide overeenkomen.",
+        "De afwijking feitelijk vastleggen en volgens procedure de periode en verklaring controleren.",
+        "De klant direct in een groepsmail als fraudeur aanduiden."
+      ]
+    },
+    {
+      "id": "m01-l3-q2",
+      "lessonId": "m01-l3",
+      "conceptId": "m01-l3-core",
+      "objectiveIds": [
+        "4a.3",
+        "4a.4"
+      ],
+      "familyId": "m01-l3-sales-pressure",
+      "kind": "single",
+      "role": "lesson",
+      "prompt": "<p>Je leidinggevende zegt: “Deze bekende klant hoeft de verplichte controle niet; anders missen we de deadline.” Welke reactie past?</p>",
+      "answer": 0,
+      "explanation": "<p>Een commerciële deadline neemt een geldende controleplicht niet weg. Bespreek de grens en gebruik de bevoegde escalatieroute. Mondelinge toestemming of achteraf controleren rechtvaardigt het bewust overslaan niet.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026",
+        "avg"
+      ],
+      "options": [
+        "De controle niet overslaan, de druk bespreekbaar maken en zo nodig de bevoegde interne route volgen.",
+        "De controle overslaan als de klant al lang bekend is.",
+        "Alleen mondeling noteren dat de manager akkoord is en doorgaan.",
+        "Zelf fictieve controlegegevens invullen om tijd te winnen."
+      ]
+    },
+    {
+      "id": "m01-l3-q3",
+      "lessonId": "m01-l3",
+      "conceptId": "m01-l3-core",
+      "objectiveIds": [
+        "4a.3",
+        "2d.1"
+      ],
+      "familyId": "m01-l3-recording",
+      "kind": "multi",
+      "role": "lesson",
+      "prompt": "<p>Welke <strong>twee</strong> onderdelen horen in een feitelijke notitie over een integriteitssignaal?</p>",
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "<p>Het concrete verschil en de uitgevoerde controle zijn toetsbaar. Een intuïtief oordeel of een onbewezen beschuldiging is geen vastgesteld feit. Leg alleen relevante gegevens vast en bescherm de toegang.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026",
+        "avg"
+      ],
+      "options": [
+        "Welke gegevens uit welke documenten niet overeenkomen.",
+        "Dat de klant “er niet eerlijk uitziet”.",
+        "Dat fraude vaststaat omdat de klant nerveus was.",
+        "Welke controle is gestart en aan welke bevoegde collega het signaal is voorgelegd."
+      ]
+    },
+    {
+      "id": "m01-l3-r1",
+      "lessonId": "m01-l3",
+      "conceptId": "m01-l3-core",
+      "objectiveIds": [
+        "4a.3",
+        "2d.1"
+      ],
+      "familyId": "m01-l3-explanation-evidence",
+      "kind": "single",
+      "role": "review",
+      "prompt": "<p>Een klant verklaart een verschil in inkomen met een nabetaling van de werkgever. De verklaring klinkt logisch. Wat doe je?</p>",
+      "answer": 1,
+      "explanation": "<p>Een plausibele verklaring kan een verschil oplossen, maar moet via de toepasselijke procedure worden gecontroleerd. Je registreert de verklaring, passende onderbouwing en conclusie. Logisch klinken is niet hetzelfde als geverifieerd zijn.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026",
+        "avg"
+      ],
+      "options": [
+        "Het verschil zonder vastlegging verwijderen.",
+        "De verklaring en passende stukken controleren volgens de procedure en de uitkomst vastleggen.",
+        "De klant afwijzen omdat elk verschil verboden is.",
+        "Alleen collega’s laten stemmen of ze de klant geloven."
+      ]
+    },
+    {
+      "id": "m01-l3-r2",
+      "lessonId": "m01-l3",
+      "conceptId": "m01-l3-core",
+      "objectiveIds": [
+        "4a.3",
+        "4a.5"
+      ],
+      "familyId": "m01-l3-unsafe-shortcuts",
+      "kind": "multi",
+      "role": "review",
+      "prompt": "<p>Welke <strong>twee</strong> werkwijzen moet je afwijzen bij een mogelijk onjuist document?</p>",
+      "answer": [
+        1,
+        2
+      ],
+      "explanation": "<p>Zelf een bewijsstuk passend maken en onnodig verspreiden zijn onzorgvuldig. De relevante behandeling begrenzen en het signaal feitelijk via de bevoegde route bespreken zijn juist passende stappen. Een onderzoek moet gebaseerd blijven op originele, controleerbare gegevens.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026",
+        "avg"
+      ],
+      "options": [
+        "De betwiste verwerking onderbreken totdat de bevoegde controle duidelijkheid geeft.",
+        "Een bedrag in het bewijsstuk wijzigen zodat de aanvraag aan de norm voldoet.",
+        "De stukken buiten de toegestane omgeving verspreiden om snel meningen te verzamelen.",
+        "Een feitelijke notitie maken voor de bevoegde interne behandelaar."
+      ]
+    },
+    {
+      "id": "m01-l4-q1",
+      "lessonId": "m01-l4",
+      "conceptId": "m01-l4-core",
+      "objectiveIds": [
+        "1f.40"
+      ],
+      "familyId": "m01-l4-data-categories",
+      "kind": "multi",
+      "role": "lesson",
+      "prompt": "<p>Welke <strong>twee</strong> voorbeelden zijn bijzondere persoonsgegevens in de AVG?</p>",
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "<p>Gezondheid en religieuze overtuiging behoren tot bijzondere categorieën. Een adres en rekeningnummer zijn ook persoonsgegevens, maar niet om die reden bijzonder in de betekenis van artikel 9 AVG. Daarvoor gelden wel de algemene beschermingsregels.</p>",
+      "sourceIds": [
+        "avg",
+        "ap-handbook"
+      ],
+      "options": [
+        "Het woonadres van de klant.",
+        "Een medische diagnose.",
+        "Het persoonlijke rekeningnummer.",
+        "De religieuze overtuiging van de klant."
+      ]
+    },
+    {
+      "id": "m01-l4-q2",
+      "lessonId": "m01-l4",
+      "conceptId": "m01-l4-core",
+      "objectiveIds": [
+        "1f.39",
+        "1f.40"
+      ],
+      "familyId": "m01-l4-ground",
+      "kind": "single",
+      "role": "lesson",
+      "prompt": "<p>Een toepasselijke wet verplicht een instelling bepaalde gegevens te bewaren. Welke uitspraak is juist?</p>",
+      "answer": 2,
+      "explanation": "<p>De wettelijke verplichting kan de grondslag zijn voor de noodzakelijke verwerking. Voor dezelfde bewaring is dan niet automatisch toestemming nodig. Doelbinding, beveiliging en de toepasselijke bewaartermijn blijven gelden.</p>",
+      "sourceIds": [
+        "avg"
+      ],
+      "options": [
+        "Zonder aparte toestemming moet de instelling die gegevens onmiddellijk wissen.",
+        "Een wettelijke plicht betekent dat de instelling alle mogelijke gegevens onbeperkt mag bewaren.",
+        "Noodzakelijke bewaring kan berusten op de wettelijke verplichting; toestemming is niet altijd de grondslag.",
+        "De klant kan iedere wettelijke bewaarplicht opheffen door bezwaar te maken."
+      ]
+    },
+    {
+      "id": "m01-l4-q3",
+      "lessonId": "m01-l4",
+      "conceptId": "m01-l4-core",
+      "objectiveIds": [
+        "4a.5",
+        "2d.1"
+      ],
+      "familyId": "m01-l4-incident-response",
+      "kind": "single",
+      "role": "lesson",
+      "prompt": "<p>Je ontdekt dat je een dossier naar een verkeerde ontvanger hebt gestuurd. Wat is de beste directe actie?</p>",
+      "answer": 0,
+      "explanation": "<p>Een snelle interne melding maakt beoordeling en beperking mogelijk. Niet ieder incident moet automatisch extern worden gemeld, maar de bevoegde organisatie moet dat tijdig beoordelen. Verbergen of afwachten blokkeert die beoordeling.</p>",
+      "sourceIds": [
+        "avg",
+        "ap-handbook"
+      ],
+      "options": [
+        "Verdere verspreiding waar mogelijk beperken en direct de interne incidentprocedure volgen.",
+        "Afwachten of de klant een klacht indient.",
+        "Het verzonden bericht uit je eigen mailbox verwijderen en niets melden.",
+        "Zelf op sociale media waarschuwen met naam en dossier van de klant."
+      ]
+    },
+    {
+      "id": "m01-l4-r1",
+      "lessonId": "m01-l4",
+      "conceptId": "m01-l4-core",
+      "objectiveIds": [
+        "1f.39",
+        "4a.5"
+      ],
+      "familyId": "m01-l4-rights-request",
+      "kind": "multi",
+      "role": "review",
+      "prompt": "<p>Een klant vraagt om inzage en onmiddellijke verwijdering van zijn hele dossier. Welke <strong>twee</strong> acties zijn zorgvuldig?</p>",
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "<p>Een passend gecontroleerd en geregistreerd verzoek kan correct worden beoordeeld. Inzage en verwijdering hebben voorwaarden; noodzakelijke wettelijke bewaring of rechten van anderen kunnen grenzen stellen. Een rechtenverzoek is geen reden om het dossier zonder controle naar een willekeurig adres te sturen.</p>",
+      "sourceIds": [
+        "avg",
+        "ap-handbook"
+      ],
+      "options": [
+        "De identiteit passend controleren en het verzoek volgens de procedure registreren.",
+        "Direct het hele dossier wissen, inclusief wettelijk verplicht te bewaren gegevens.",
+        "De juiste behandelaar laten beoordelen welke rechten, voorwaarden en bewaarplichten van toepassing zijn.",
+        "Alle dossiergegevens zonder controle naar het nieuwe e-mailadres uit het bericht sturen."
+      ]
+    },
+    {
+      "id": "m01-l4-r2",
+      "lessonId": "m01-l4",
+      "conceptId": "m01-l4-core",
+      "objectiveIds": [
+        "1f.40",
+        "4a.5"
+      ],
+      "familyId": "m01-l4-purpose-change",
+      "kind": "single",
+      "role": "review",
+      "prompt": "<p>Een collega wil oude klantdossiers met medische informatie gebruiken voor een nieuwe verkoopcampagne: “Ze hebben ooit toestemming voor hun aanvraag gegeven.” Wat is de juiste beoordeling?</p>",
+      "answer": 3,
+      "explanation": "<p>Een eerdere toestemming geldt voor het omschreven doel, niet automatisch voor iedere latere campagne. Doel, grondslag, noodzakelijkheid en de extra regels voor gezondheidsgegevens moeten afzonderlijk worden beoordeeld. Technische toegang is geen toestemming om de gegevens voor een nieuw doel te gebruiken.</p>",
+      "sourceIds": [
+        "avg",
+        "ap-handbook"
+      ],
+      "options": [
+        "Dat mag altijd zolang de dossiers al in het systeem staan.",
+        "Dat mag zodra alleen medewerkers de campagne voorbereiden.",
+        "Gezondheidsgegevens zijn gewone klantgegevens zodra ze oud zijn.",
+        "De eerdere toestemming is geen automatische basis voor dit nieuwe doel; extra beoordeling is nodig."
+      ]
+    },
+    {
+      "id": "m02-l1-q1",
+      "lessonId": "m02-l1",
+      "conceptId": "m02-l1-core",
+      "objectiveIds": [
+        "1a.1"
+      ],
+      "familyId": "m02-l1-classification",
+      "kind": "single",
+      "role": "lesson",
+      "prompt": "<p>Sam betaalt een cursus uit geld dat hij vorig jaar apart heeft gezet. Welke handeling beschrijft dit?</p>",
+      "answer": 1,
+      "explanation": "<p>Hij gebruikt eerder opgebouwd spaargeld en ontspaart dus. Er is geen nieuwe terugbetalingsplicht, geen nieuwe besparing uit het huidige inkomen en in deze casus geen aankoop van een financieel beleggingsproduct.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026"
+      ],
+      "options": [
+        "Lenen.",
+        "Ontsparen.",
+        "Nieuw sparen.",
+        "Een obligatie kopen."
+      ]
+    },
+    {
+      "id": "m02-l1-q2",
+      "lessonId": "m02-l1",
+      "conceptId": "m02-l1-core",
+      "objectiveIds": [
+        "1a.2"
+      ],
+      "familyId": "m02-l1-circular-flow",
+      "kind": "single",
+      "role": "lesson",
+      "prompt": "<p>Een huishouden verricht arbeid voor een onderneming. Welke geldstroom hoort daarbij in de eenvoudige economische kringloop?</p>",
+      "answer": 3,
+      "explanation": "<p>De onderneming betaalt inkomen aan het huishouden voor de geleverde arbeid. De betaling voor boodschappen is een andere geldstroom: die loopt van het huishouden naar een onderneming.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026"
+      ],
+      "options": [
+        "Het huishouden betaalt loon aan de onderneming.",
+        "Arbeid en loon lopen beide van huishouden naar onderneming.",
+        "Er hoort geen geldstroom bij arbeid.",
+        "De onderneming betaalt loon aan het huishouden."
+      ]
+    },
+    {
+      "id": "m02-l1-q3",
+      "lessonId": "m02-l1",
+      "conceptId": "m02-l1-core",
+      "objectiveIds": [
+        "1a.1"
+      ],
+      "familyId": "m02-l1-loan-balance",
+      "kind": "multi",
+      "role": "lesson",
+      "prompt": "<p>Sam leent €2.000 en heeft het bedrag nog volledig op zijn rekening. Welke <strong>twee</strong> gevolgen zijn direct juist? Laat rente en kosten buiten beschouwing.</p>",
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "<p>Geldbezit en schuld stijgen allebei met €2.000. Het verschil tussen beide, zijn nettovermogen, verandert daardoor niet. De ontvangst is geen loon of ander verdiend inkomen.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026"
+      ],
+      "options": [
+        "Zijn geldbezit neemt met €2.000 toe.",
+        "Zijn nettovermogen neemt met €2.000 toe.",
+        "Zijn schuld neemt met €2.000 toe.",
+        "Hij heeft €2.000 extra loon verdiend."
+      ]
+    },
+    {
+      "id": "m02-l1-r1",
+      "lessonId": "m02-l1",
+      "conceptId": "m02-l1-core",
+      "objectiveIds": [
+        "1b.10"
+      ],
+      "familyId": "m02-l1-production-vs-asset",
+      "kind": "single",
+      "role": "review",
+      "prompt": "<p>Een bakker koopt een extra oven om meer brood te produceren. Hoe heet deze handeling in de economische betekenis die deze cursus gebruikt?</p>",
+      "answer": 2,
+      "explanation": "<p>De bakker schaft een productiemiddel aan: een investering. Aandelen kopen voor rendement is een belegging. Of de oven met een lening of met eigen geld wordt betaald, is een afzonderlijke financieringsvraag.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026"
+      ],
+      "options": [
+        "Sparen, omdat een oven waarde heeft.",
+        "Een financiële belegging in aandelen.",
+        "Investeren in een productiemiddel.",
+        "Altijd lenen, ongeacht de betaling."
+      ]
+    },
+    {
+      "id": "m02-l1-r2",
+      "lessonId": "m02-l1",
+      "conceptId": "m02-l1-core",
+      "objectiveIds": [
+        "1b.7"
+      ],
+      "familyId": "m02-l1-bank-funding",
+      "kind": "single",
+      "role": "review",
+      "prompt": "<p>Waarom trekt een bank onder meer spaargeld aan?</p>",
+      "answer": 0,
+      "explanation": "<p>Spaargeld is een financieringsbron voor bankactiviteiten, waaronder kredietverlening. De bank heeft verplichtingen aan spaarders en moet met liquiditeit, kosten en risico rekening houden. Spaargeld is geen kosteloos eigendom van de bank.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026"
+      ],
+      "options": [
+        "Als financieringsbron voor haar activiteiten, met verplichtingen tegenover de spaarders.",
+        "Omdat opgenomen spaargeld nooit hoeft te worden terugbetaald.",
+        "Omdat de bank het bedrag zonder risico als winst kan boeken.",
+        "Omdat kredietverlening zonder enige kosten plaatsvindt."
+      ]
+    },
+    {
+      "id": "m02-l2-q1",
+      "lessonId": "m02-l2",
+      "conceptId": "m02-l2-core",
+      "objectiveIds": [
+        "2a.1",
+        "2b.2"
+      ],
+      "familyId": "m02-l2-annual-normalisation",
+      "kind": "number",
+      "role": "lesson",
+      "prompt": "<p>Sam ontvangt €2.400 netto per maand. Zijn maandlasten zijn €1.400 en dagelijkse uitgaven €500 per maand. Daarnaast moet hij €1.200 per jaar reserveren. Hoeveel maandruimte blijft over? Rond af op hele euro’s.</p>",
+      "answer": 400,
+      "explanation": "<p>Jaarreservering: €1.200 ÷ 12 = €100 per maand. Maandruimte: €2.400 − €1.400 − €500 − €100 = <strong>€400</strong>. Alleen de maandelijkse afschrijvingen tellen zou de ruimte met €100 overschatten.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026"
+      ],
+      "unit": "euro per maand",
+      "tolerance": 0,
+      "hint": "Zet eerst de jaarrekening om naar een maandbedrag."
+    },
+    {
+      "id": "m02-l2-q2",
+      "lessonId": "m02-l2",
+      "conceptId": "m02-l2-core",
+      "objectiveIds": [
+        "2a.1",
+        "2b.2"
+      ],
+      "familyId": "m02-l2-net-wealth",
+      "kind": "number",
+      "role": "lesson",
+      "prompt": "<p>Op 1 januari heeft Iris €5.000 spaargeld, een auto ter waarde van €6.000 en een schuld van €4.000. Er zijn geen andere bezittingen of schulden. Wat is haar nettovermogen?</p>",
+      "answer": 7000,
+      "explanation": "<p>Bezittingen €5.000 + €6.000 = €11.000. Nettovermogen: €11.000 − €4.000 = <strong>€7.000</strong>. De auto telt mee als bezit, maar niet als direct beschikbaar geld.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026"
+      ],
+      "unit": "euro",
+      "tolerance": 0
+    },
+    {
+      "id": "m02-l2-q3",
+      "lessonId": "m02-l2",
+      "conceptId": "m02-l2-core",
+      "objectiveIds": [
+        "1a.3",
+        "2b.2",
+        "3b.3"
+      ],
+      "familyId": "m02-l2-liquidity-vs-wealth",
+      "kind": "single",
+      "role": "lesson",
+      "prompt": "<p>Een huishouden heeft positief nettovermogen, maar de maandelijkse uitgaven zijn hoger dan het inkomen. Welke conclusie klopt?</p>",
+      "answer": 1,
+      "explanation": "<p>Vermogen en maandruimte beantwoorden verschillende vragen. Bezittingen kunnen groter zijn dan schulden terwijl er maandelijks een tekort is. Dat tekort kan het vermogen aantasten of tot extra schulden leiden.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026"
+      ],
+      "options": [
+        "Een positief nettovermogen maakt een maandtekort onmogelijk.",
+        "Het huishouden kan vermogend zijn en toch maandelijks geld tekortkomen.",
+        "Alle bezittingen zijn onmiddellijk bruikbaar om rekeningen te betalen.",
+        "De begroting kan worden overgeslagen als de auto veel waard is."
+      ]
+    },
+    {
+      "id": "m02-l2-r1",
+      "lessonId": "m02-l2",
+      "conceptId": "m02-l2-core",
+      "objectiveIds": [
+        "2a.1",
+        "2b.2"
+      ],
+      "familyId": "m02-l2-quarter-and-year",
+      "kind": "number",
+      "role": "review",
+      "prompt": "<p>Een huishouden ontvangt €2.100 per maand. Gewone maanduitgaven zijn €1.550. Daarnaast betaalt het €360 per kwartaal en €240 per jaar. Hoeveel blijft gemiddeld per maand over? De posten overlappen niet.</p>",
+      "answer": 410,
+      "explanation": "<p>€360 ÷ 3 = €120 en €240 ÷ 12 = €20 per maand. Over: €2.100 − €1.550 − €120 − €20 = <strong>€410</strong>. Het kwartaalbedrag delen door 12 zou de kosten te laag maken.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026"
+      ],
+      "unit": "euro per maand",
+      "tolerance": 0
+    },
+    {
+      "id": "m02-l2-r2",
+      "lessonId": "m02-l2",
+      "conceptId": "m02-l2-core",
+      "objectiveIds": [
+        "1a.3",
+        "2a.1",
+        "3b.3"
+      ],
+      "familyId": "m02-l2-life-change",
+      "kind": "single",
+      "role": "review",
+      "prompt": "<p>Noor gaat minder werken. Haar netto-inkomen daalt met €200 per maand en haar reiskosten dalen met €60 per maand. Alle andere posten blijven gelijk. Wat gebeurt met haar maandruimte?</p>",
+      "answer": 2,
+      "explanation": "<p>Het inkomen daalt €200, maar de uitgaven dalen ook €60. Het netto-effect is −€200 + €60 = <strong>−€140</strong>. Je moet beide geldstromen meenemen.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026"
+      ],
+      "options": [
+        "Die stijgt met €60.",
+        "Die daalt met €260.",
+        "Die daalt met €140.",
+        "Die blijft gelijk."
+      ]
+    },
+    {
+      "id": "m02-l3-q1",
+      "lessonId": "m02-l3",
+      "conceptId": "m02-l3-core",
+      "objectiveIds": [
+        "1b.1"
+      ],
+      "familyId": "m02-l3-mandate-vs-holder",
+      "kind": "single",
+      "role": "lesson",
+      "prompt": "<p>Iris is alleen gemachtigd op de betaalrekening van haar vader. Wat volgt daaruit?</p>",
+      "answer": 3,
+      "explanation": "<p>Een machtiging kan handelingsbevoegdheid geven binnen de afgesproken reikwijdte. Zij maakt Iris niet automatisch rekeninghouder of eigenaar. De voorwaarden en eventuele beperkingen moeten worden gecontroleerd.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026",
+        "dnb-psd2",
+        "betaal-acceptgiro"
+      ],
+      "options": [
+        "Iris is automatisch eigenaar van de helft van het saldo.",
+        "De rekening staat nu ook op naam van Iris.",
+        "Iris mag zonder voorwaarden iedere financiële handeling doen.",
+        "Iris kan binnen de machtiging handelen; zij wordt daardoor niet automatisch rekeninghouder."
+      ]
+    },
+    {
+      "id": "m02-l3-q2",
+      "lessonId": "m02-l3",
+      "conceptId": "m02-l3-core",
+      "objectiveIds": [
+        "1b.5"
+      ],
+      "familyId": "m02-l3-payment-initiation",
+      "kind": "multi",
+      "role": "lesson",
+      "prompt": "<p>Welke <strong>twee</strong> voorbeelden zijn door de betaler gegeven overboekingsopdrachten, dus geen door de ontvanger geïnitieerde incasso?</p>",
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "<p>Bij de losse overboeking en zelf ingestelde periodieke opdracht geeft de betaler de bank de opdracht. Bij de andere voorbeelden initieert de ontvanger de afschrijving op basis van een machtiging.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026",
+        "dnb-psd2",
+        "betaal-acceptgiro"
+      ],
+      "options": [
+        "Sam bevestigt een losse overboeking naar een vriend.",
+        "De verzekeraar incasseert premie op basis van een machtiging.",
+        "Noor stelt zelf een maandelijkse vaste overboeking naar de verhuurder in.",
+        "De sportschool incasseert de contributie met een machtiging."
+      ]
+    },
+    {
+      "id": "m02-l3-q3",
+      "lessonId": "m02-l3",
+      "conceptId": "m02-l3-core",
+      "objectiveIds": [
+        "1b.2",
+        "1b.5"
+      ],
+      "familyId": "m02-l3-psd2-access",
+      "kind": "single",
+      "role": "lesson",
+      "prompt": "<p>Een nieuwe app vraagt toegang tot je betaalrekening om een budgetoverzicht te maken. Welke reactie past bij zorgvuldig gebruik?</p>",
+      "answer": 1,
+      "explanation": "<p>Controleer de partij, de vereiste toelating en het specifieke doel van de toestemming. PSD2 betekent niet dat iedere app zonder toestemming toegang heeft. Een verzoek via een onbetrouwbare link verdient geen automatische bevestiging.</p>",
+      "sourceIds": [
+        "dnb-psd2"
+      ],
+      "options": [
+        "Toegang is altijd verplicht omdat de app PSD2 noemt.",
+        "Controleer de aanbieder en het doel en geef alleen bewust toestemming via een betrouwbare route.",
+        "Stuur je geheime beveiligingscodes naar de helpdesk van de app.",
+        "Ga ervan uit dat toestemming voor inzage ook toestemming voor ieder marketingdoel is."
+      ]
+    },
+    {
+      "id": "m02-l3-r1",
+      "lessonId": "m02-l3",
+      "conceptId": "m02-l3-core",
+      "objectiveIds": [
+        "1b.1"
+      ],
+      "familyId": "m02-l3-shared-account",
+      "kind": "single",
+      "role": "review",
+      "prompt": "<p>Noor en Milan zijn rekeninghouders van een en/of-rekening. Welke uitspraak is zorgvuldig?</p>",
+      "answer": 0,
+      "explanation": "<p>Een en/of-rekening geeft doorgaans ieder zelfstandig beschikkingsmogelijkheden binnen de voorwaarden. Dat regelt de bevoegdheid tegenover de bank, maar bewijst niet zonder meer de onderlinge eigendom van elk bedrag.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026",
+        "dnb-psd2",
+        "betaal-acceptgiro"
+      ],
+      "options": [
+        "Ieder kan doorgaans zelfstandig handelen volgens de voorwaarden; de eigendom van het saldo vraagt zo nodig afzonderlijke beoordeling.",
+        "Voor elke betaling moeten altijd beiden tekenen.",
+        "Elk bijgeschreven bedrag is zonder uitzondering juridisch voor precies de helft van ieder.",
+        "Eén rekeninghouder kan geen enkele handeling verrichten."
+      ]
+    },
+    {
+      "id": "m02-l3-r2",
+      "lessonId": "m02-l3",
+      "conceptId": "m02-l3-core",
+      "objectiveIds": [
+        "1b.1",
+        "1b.5",
+        "2b.1"
+      ],
+      "familyId": "m02-l3-payment-checklist",
+      "kind": "multi",
+      "role": "review",
+      "prompt": "<p>Welke <strong>twee</strong> controles zijn passend voordat je een betaalvraag afhandelt?</p>",
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "<p>Wie mag handelen en welke opdracht/ontvanger bedoeld zijn, zijn wezenlijke controles. Regelmaat bewijst geen incasso, en een terugboeking heft niet vanzelf de onderliggende schuld aan een leverancier op.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026",
+        "dnb-psd2",
+        "betaal-acceptgiro"
+      ],
+      "options": [
+        "Ieder maandelijks bedrag zonder verder onderzoek als incasso aanmerken.",
+        "Vaststellen wie rekeninghouder is en welke bevoegdheid een gemachtigde heeft.",
+        "Beloven dat terugboeken automatisch betekent dat de rekening niet meer betaald hoeft te worden.",
+        "De bedoelde ontvanger, het rekeningnummer en het bedrag controleren."
+      ]
+    },
+    {
+      "id": "m02-l4-q1",
+      "lessonId": "m02-l4",
+      "conceptId": "m02-l4-core",
+      "objectiveIds": [
+        "1b.6",
+        "1b.9",
+        "1b.15"
+      ],
+      "familyId": "m02-l4-term-mismatch",
+      "kind": "single",
+      "role": "lesson",
+      "prompt": "<p>Sam heeft over vijf maanden opleidingsgeld nodig. Een gegeven deposito staat twee jaar vast zonder tussentijdse opname. Welk punt is doorslaggevend in je uitleg?</p>",
+      "answer": 2,
+      "explanation": "<p>De voorwaarden sluiten toegang op het benodigde moment uit. Alleen een hoger percentage bekijken mist dit knelpunt. Een marketingnaam of een toezegging dat het vast wel lukt verandert de gegeven opnamevoorwaarde niet.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026",
+        "belasting-lijfrente",
+        "belasting-lijfrente-2026",
+        "dnb-dgs"
+      ],
+      "options": [
+        "De naam van het deposito.",
+        "Alleen het aangeboden rentepercentage.",
+        "Het verschil tussen het moment waarop Sam geld nodig heeft en de vaste looptijd.",
+        "De veronderstelling dat de bank altijd een uitzondering maakt."
+      ]
+    },
+    {
+      "id": "m02-l4-q2",
+      "lessonId": "m02-l4",
+      "conceptId": "m02-l4-core",
+      "objectiveIds": [
+        "1b.14"
+      ],
+      "familyId": "m02-l4-rate-type",
+      "kind": "single",
+      "role": "lesson",
+      "prompt": "<p>Een rekening heeft volgens de voorwaarden een variabele rente. Wat betekent dat?</p>",
+      "answer": 0,
+      "explanation": "<p>Het toepasselijke percentage kan veranderen volgens de voorwaarden. Variabel zegt niet dat de rente dagelijks stijgt, dat er geen rente is of dat de inleg automatisch een belegging wordt.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026",
+        "belasting-lijfrente",
+        "belasting-lijfrente-2026",
+        "dnb-dgs"
+      ],
+      "options": [
+        "Het rentepercentage kan volgens de voorwaarden wijzigen.",
+        "Het rentepercentage staat voor altijd vast.",
+        "De rente stijgt verplicht ieder jaar.",
+        "De bank mag nooit rente uitkeren."
+      ]
+    },
+    {
+      "id": "m02-l4-q3",
+      "lessonId": "m02-l4",
+      "conceptId": "m02-l4-core",
+      "objectiveIds": [
+        "1b.12",
+        "1b.13"
+      ],
+      "familyId": "m02-l4-fiscal-savings",
+      "kind": "multi",
+      "role": "lesson",
+      "prompt": "<p>Welke <strong>twee</strong> uitspraken over een fiscaal geblokkeerde lijfrenterekening zijn juist?</p>",
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "<p>Fiscale aftrek vraagt voorwaarden en voldoende toepasselijke ruimte; alleen storten is onvoldoende. Het geld heeft een fiscale bestemming en is geen gewone vrij besteedbare buffer. Deze introductie bepaalt nog niet iemands persoonlijke aftrekbedrag.</p>",
+      "sourceIds": [
+        "belasting-lijfrente",
+        "belasting-lijfrente-2026"
+      ],
+      "options": [
+        "Ieder gestort bedrag is bij iedereen volledig aftrekbaar.",
+        "De fiscale voorwaarden en beschikbare jaar- of reserveringsruimte zijn relevant voor aftrek.",
+        "Het geld is altijd zonder fiscale gevolgen voor ieder doel opneembaar.",
+        "De rekening is door haar fiscale bestemming niet gelijk aan een gewone vrij opneembare spaarrekening."
+      ]
+    },
+    {
+      "id": "m02-l4-r1",
+      "lessonId": "m02-l4",
+      "conceptId": "m02-l4-core",
+      "objectiveIds": [
+        "1b.8",
+        "1b.9",
+        "1b.11",
+        "1b.15"
+      ],
+      "familyId": "m02-l4-savings-marketing",
+      "kind": "single",
+      "role": "review",
+      "prompt": "<p>Een product heet “Flexibel Toekomstsparen”. De klant denkt daarom dat opname altijd onmiddellijk gratis is. Wat doe je?</p>",
+      "answer": 3,
+      "explanation": "<p>De contractvoorwaarden geven de opnamebeperkingen, kosten en termijnen. Een marketingnaam bewijst deze eigenschappen niet. Vraag wanneer de klant het geld nodig heeft en leg de relevante voorwaarden uit.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026",
+        "belasting-lijfrente",
+        "belasting-lijfrente-2026",
+        "dnb-dgs"
+      ],
+      "options": [
+        "Bevestigen dat het woord flexibel een wettelijke garantie is.",
+        "Aannemen dat alle spaarproducten identieke voorwaarden hebben.",
+        "Alleen naar het logo van de bank kijken.",
+        "De daadwerkelijke opnamevoorwaarden, kosten en termijn controleren en toelichten."
+      ]
+    },
+    {
+      "id": "m02-l4-r2",
+      "lessonId": "m02-l4",
+      "conceptId": "m02-l4-core",
+      "objectiveIds": [
+        "1b.15"
+      ],
+      "familyId": "m02-l4-risk-meaning",
+      "kind": "single",
+      "role": "review",
+      "prompt": "<p>Een spaartegoed valt volledig onder de toepasselijke depositogarantie. Welke uitspraak blijft mogelijk?</p>",
+      "answer": 1,
+      "explanation": "<p>Depositogarantie gaat over vergoeding van in aanmerking komende deposito’s bij bankfalen binnen voorwaarden en grenzen. Zij compenseert geen algemene prijsstijgingen. Als prijzen harder stijgen dan het saldo, kan de koopkracht dalen.</p>",
+      "sourceIds": [
+        "dnb-dgs",
+        "cdfd-terms-2026"
+      ],
+      "options": [
+        "De koopkracht kan daardoor nooit dalen.",
+        "Het saldo kan door inflatie toch minder koopkracht krijgen.",
+        "De spaarrente wordt automatisch even hoog als de inflatie.",
+        "Iedere fiscale heffing wordt door depositogarantie vergoed."
+      ]
+    },
+    {
+      "id": "m02-l5-q1",
+      "lessonId": "m02-l5",
+      "conceptId": "m02-l5-core",
+      "objectiveIds": [
+        "2a.1"
+      ],
+      "familyId": "m02-l5-simple-interest",
+      "kind": "number",
+      "role": "lesson",
+      "prompt": "<p>Je zet €1.500 weg tegen 4% enkelvoudige rente per jaar gedurende zes maanden. Hoeveel <strong>rente</strong> ontvang je? Geen kosten of belasting. Geef euro’s met maximaal twee decimalen.</p>",
+      "answer": 30,
+      "explanation": "<p>€1.500 × 0,04 × 6/12 = <strong>€30</strong> rente. €60 is de rente over een heel jaar; €1.530 is het eindsaldo en niet het gevraagde rentebedrag.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026"
+      ],
+      "unit": "euro rente",
+      "tolerance": 0.005,
+      "hint": "De rente is per jaar; zes maanden is een half jaar."
+    },
+    {
+      "id": "m02-l5-q2",
+      "lessonId": "m02-l5",
+      "conceptId": "m02-l5-core",
+      "objectiveIds": [
+        "2a.1"
+      ],
+      "familyId": "m02-l5-compound-end-balance",
+      "kind": "number",
+      "role": "lesson",
+      "prompt": "<p>€1.000 blijft twee volle jaren staan tegen 4% samengestelde jaarrente. De rente wordt jaarlijks bijgeschreven en blijft staan. Wat is het <strong>eindsaldo</strong>? Rond af op twee decimalen.</p>",
+      "answer": 1081.6,
+      "explanation": "<p>Na jaar 1: €1.000 × 1,04 = €1.040. Na jaar 2: €1.040 × 1,04 = <strong>€1.081,60</strong>. €1.080 negeert de rente over de rente; €81,60 is alleen de opbrengst.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026"
+      ],
+      "unit": "euro eindsaldo",
+      "tolerance": 0.005
+    },
+    {
+      "id": "m02-l5-q3",
+      "lessonId": "m02-l5",
+      "conceptId": "m02-l5-core",
+      "objectiveIds": [
+        "1b.15",
+        "2a.1"
+      ],
+      "familyId": "m02-l5-inflation-direction",
+      "kind": "single",
+      "role": "lesson",
+      "prompt": "<p>Je spaarsaldo stijgt in een jaar met 2%. Hetzelfde goederenmandje wordt 4% duurder. Wat gebeurt met de koopkracht van dat saldo?</p>",
+      "answer": 1,
+      "explanation": "<p>Het saldo groeit minder hard dan de prijs. De verhouding 1,02 ÷ 1,04 is kleiner dan 1, dus je kunt minder van hetzelfde mandje kopen. Meer euro’s is niet automatisch meer koopkracht.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026"
+      ],
+      "options": [
+        "Die stijgt, omdat het bedrag in euro’s stijgt.",
+        "Die daalt, omdat het prijsniveau sneller stijgt dan het saldo.",
+        "Die blijft exact gelijk.",
+        "Dat wordt volledig gecompenseerd door depositogarantie."
+      ]
+    },
+    {
+      "id": "m02-l5-r1",
+      "lessonId": "m02-l5",
+      "conceptId": "m02-l5-core",
+      "objectiveIds": [
+        "2a.1"
+      ],
+      "familyId": "m02-l5-find-interest-from-growth",
+      "kind": "number",
+      "role": "review",
+      "prompt": "<p>Een fictief deposito bevat €2.000 en groeit twee volle jaren met 3% samengestelde jaarrente. Rente blijft staan; er zijn geen andere mutaties. Hoeveel <strong>rente in totaal</strong> is verdiend? Rond af op twee decimalen.</p>",
+      "answer": 121.8,
+      "explanation": "<p>Eindsaldo: €2.000 × 1,03 × 1,03 = €2.121,80. Gevraagd is de rente: €2.121,80 − €2.000 = <strong>€121,80</strong>. Alleen €60 per jaar optellen zou rente over rente missen.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026"
+      ],
+      "unit": "euro rente",
+      "tolerance": 0.005
+    },
+    {
+      "id": "m02-l5-r2",
+      "lessonId": "m02-l5",
+      "conceptId": "m02-l5-core",
+      "objectiveIds": [
+        "2a.1"
+      ],
+      "familyId": "m02-l5-recover-principal",
+      "kind": "number",
+      "role": "review",
+      "prompt": "<p>Een klant ontving €54 enkelvoudige rente over negen maanden. De jaarrente was 3%; er waren geen andere mutaties, kosten of belastingen. Wat was de oorspronkelijke inleg? Gebruik 9/12 jaar en rond af op hele euro’s.</p>",
+      "answer": 2400,
+      "explanation": "<p>Over negen maanden is de rentefactor 0,03 × 9/12 = 0,0225. Je zoekt de grondslag: €54 ÷ 0,0225 = <strong>€2.400</strong>. Controle: €2.400 × 0,03 × 9/12 = €54. Vermenigvuldigen met de factor zou de renteberekening nogmaals toepassen in plaats van terugrekenen.</p>",
+      "sourceIds": [
+        "cdfd-terms-2026"
+      ],
+      "unit": "euro oorspronkelijke inleg",
+      "tolerance": 0
+    },
+    {
+      "id": "m02-l6-q1",
+      "lessonId": "m02-l6",
+      "conceptId": "m02-l6-core",
+      "objectiveIds": [
+        "1b.21",
+        "2a.1"
+      ],
+      "familyId": "m02-l6-brand-aggregation",
+      "kind": "number",
+      "role": "lesson",
+      "prompt": "<p>Iris heeft €70.000 bij merk A en €50.000 bij merk B. Beide merken horen bij dezelfde bankvergunning. Alle tegoeden zijn in aanmerking komende deposito’s; er is geen tijdelijke extra bescherming. Hoeveel valt onder de <strong>standaarddepositogarantie</strong>?</p>",
+      "answer": 100000,
+      "explanation": "<p>Beide tegoeden horen bij dezelfde persoon en bank: €70.000 + €50.000 = €120.000. De standaardgrens is €100.000, dus <strong>€100.000</strong> is gedekt. De twee merken verdubbelen de grens niet.</p>",
+      "sourceIds": [
+        "dnb-dgs-amount"
+      ],
+      "unit": "euro gedekt",
+      "tolerance": 0
+    },
+    {
+      "id": "m02-l6-q2",
+      "lessonId": "m02-l6",
+      "conceptId": "m02-l6-core",
+      "objectiveIds": [
+        "1b.20",
+        "1b.21"
+      ],
+      "familyId": "m02-l6-product-scope",
+      "kind": "multi",
+      "role": "lesson",
+      "prompt": "<p>Welke <strong>twee</strong> tegoeden kunnen onder de depositogarantie vallen, als rekeninghouder en bank aan de voorwaarden voldoen?</p>",
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "<p>Betaal- en spaardeposito’s kunnen binnen de regeling vallen. Aandelen en beleggingsfondsen zijn geen bankdeposito’s. Dat een bank het product aanbiedt of bewaart, verandert die productsoort niet.</p>",
+      "sourceIds": [
+        "dnb-dgs"
+      ],
+      "options": [
+        "Een positief saldo op een betaalrekening.",
+        "Aandelen die via de bank zijn gekocht.",
+        "Een spaardeposito bij de bank.",
+        "Participaties in een beleggingsfonds."
+      ]
+    },
+    {
+      "id": "m02-l6-q3",
+      "lessonId": "m02-l6",
+      "conceptId": "m02-l6-core",
+      "objectiveIds": [
+        "1b.21"
+      ],
+      "familyId": "m02-l6-temporary-high-balance",
+      "kind": "single",
+      "role": "lesson",
+      "prompt": "<p>Welke omschrijving van tijdelijke aanvullende bescherming past bij de regels op 1 januari 2026?</p>",
+      "answer": 2,
+      "explanation": "<p>De tijdelijke bescherming kan voor natuurlijke personen bij kwalificerende gebeurtenissen maximaal €500.000 aanvullend zijn gedurende zes maanden. Herkomst en voorwaarden moeten worden aangetoond. Het is geen permanente verhoging voor elk hoog saldo.</p>",
+      "sourceIds": [
+        "dnb-dgs-2024",
+        "dnb-dgs"
+      ],
+      "options": [
+        "Iedere rekening heeft altijd een standaardgarantie van €600.000.",
+        "Een extra banklogo geeft automatisch zes maanden dubbele dekking.",
+        "Bij bepaalde aantoonbare gebeurtenissen kan maximaal €500.000 extra bescherming gelden gedurende zes maanden.",
+        "Een gewone overboeking tussen eigen rekeningen maakt elk saldo tijdelijk volledig gegarandeerd."
+      ]
+    },
+    {
+      "id": "m02-l6-r1",
+      "lessonId": "m02-l6",
+      "conceptId": "m02-l6-core",
+      "objectiveIds": [
+        "1b.20",
+        "1b.21",
+        "2a.1"
+      ],
+      "familyId": "m02-l6-joint-plus-private",
+      "kind": "number",
+      "role": "review",
+      "prompt": "<p>Noor en Milan hebben €120.000 op een gezamenlijke rekening bij één bank, ieder voor de helft. Noor heeft daarnaast €80.000 alleen bij dezelfde bank; Milan heeft geen andere tegoeden daar. Alles kwalificeert als deposito en er is geen tijdelijke extra bescherming. Hoeveel is voor hen <strong>samen standaard gedekt</strong>?</p>",
+      "answer": 160000,
+      "explanation": "<p>Noor: €60.000 + €80.000 = €140.000, waarvan €100.000 gedekt. Milan: €60.000, volledig gedekt. Samen <strong>€160.000</strong>. De gezamenlijke rekening heeft geen afzonderlijke extra pot boven hun persoonlijke grenzen.</p>",
+      "sourceIds": [
+        "dnb-dgs-amount"
+      ],
+      "unit": "euro samen gedekt",
+      "tolerance": 0
+    },
+    {
+      "id": "m02-l6-r2",
+      "lessonId": "m02-l6",
+      "conceptId": "m02-l6-core",
+      "objectiveIds": [
+        "1b.20",
+        "1b.21"
+      ],
+      "familyId": "m02-l6-cross-border-check",
+      "kind": "single",
+      "role": "review",
+      "prompt": "<p>Een bank biedt vanuit een ander EU-land online sparen aan Nederlandse klanten aan. Wat moet je controleren voordat je de bescherming uitlegt?</p>",
+      "answer": 1,
+      "explanation": "<p>De vestigings- en vergunningstructuur bepaalt welk garantiestelsel van toepassing is. Een Nederlandstalige website of Nederlands klantadres bewijst geen Nederlandse depositogarantie. Raadpleeg de bankinformatie en het toepasselijke stelsel.</p>",
+      "sourceIds": [
+        "dnb-dgs"
+      ],
+      "options": [
+        "Alleen of de website Nederlandstalig is.",
+        "De bankvergunning, het toepasselijke garantiestelsel en het informatieblad voor deposanten.",
+        "Alleen of de spaarrente hoger is dan bij een Nederlandse bank.",
+        "Of de merknaam het woord veilig bevat."
+      ]
+    }
+  ],
+  "sources": {
+    "cdfd-terms-2026": {
+      "title": "CDFD — Eindtermen en toetstermen Basis vanaf 1 april 2026",
+      "url": "https://cdfd.nl/wp-content/uploads/2026/01/Toetstermen-Basis-260401-1.pdf",
+      "section": "Officiële toetstermen, inclusief 4a.1–4a.5 en 1f.39–1f.40",
+      "referenceDate": "2026-01-01",
+      "checkedAt": "2026-12-08"
+    },
+    "cdfd-exam-2026": {
+      "title": "CDFD — Initieel examen Basis",
+      "url": "https://cdfd.nl/initieel-examen-basis/",
+      "section": "Samenstelling, duur en cesuur van het examen",
+      "referenceDate": "2026-01-01",
+      "checkedAt": "2026-12-08"
+    },
+    "cdfd-profile-2026": {
+      "title": "CDFD — Samenstelling initiële Wft-examens vanaf 1 april 2026",
+      "url": "https://cdfd.nl/wp-content/uploads/2026/03/Samenstelling-initiele-Wft-examens-vanaf-1-april-2026.pdf",
+      "section": "Profiel vanaf 1 april 2026; wettelijke referentie 1 januari 2026",
+      "referenceDate": "2026-01-01",
+      "checkedAt": "2026-12-08"
+    },
+    "afm-advice": {
+      "title": "AFM — Het verschil tussen adviseren en bemiddelen",
+      "url": "https://www.afm.nl/nl-nl/sector/adviseurs-bemiddelaars-en-gevolmachtigde-agenten/vergunning-nodig/het-verschil-tussen-adviseren-en-bemiddelen",
+      "section": "Persoonlijke productaanbevelingen, bemiddeling en dienstverlening",
+      "referenceDate": "2026-01-01",
+      "checkedAt": "2026-12-08"
+    },
+    "afm-competence": {
+      "title": "AFM — Vakbekwaamheidseisen",
+      "url": "https://www.afm.nl/nl-nl/sector/adviseurs-bemiddelaars-en-gevolmachtigde-agenten/themas/vakbekwaamheidseisen",
+      "section": "Inhoudelijk klantcontact, diplomaplicht en product-dienstcombinaties",
+      "referenceDate": "2026-01-01",
+      "checkedAt": "2026-12-08"
+    },
+    "basis-qualification-2019": {
+      "title": "Staatsblad 2019, 62 — Wijziging vakbekwaamheidsbouwwerk",
+      "url": "https://zoek.officielebekendmakingen.nl/stb-2019-62.html",
+      "section": "Toelichting C en D: module Basis is geen zelfstandige adviesbevoegdheid",
+      "referenceDate": "2026-01-01",
+      "checkedAt": "2026-12-08"
+    },
+    "avg": {
+      "title": "EUR-Lex — Algemene verordening gegevensbescherming",
+      "url": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32016R0679",
+      "section": "Artikelen 4–6, 9–10, 12–22 en 32–34",
+      "referenceDate": "2026-01-01",
+      "checkedAt": "2026-12-08"
+    },
+    "ap-handbook": {
+      "title": "Autoriteit Persoonsgegevens — Handleiding AVG",
+      "url": "https://www.autoriteitpersoonsgegevens.nl/uploads/imported/handleiding_avg.pdf",
+      "section": "Verwerkingsgrondslagen, rechten en verplichtingen",
+      "referenceDate": "2026-01-01",
+      "checkedAt": "2026-12-08"
+    },
+    "dnb-psd2": {
+      "title": "DNB — Wat u moet weten over PSD2",
+      "url": "https://www.dnb.nl/innovatie-in-betalen-en-bankieren/veilig-betalen-en-innoveren-in-het-tijdperk-van-ai/wat-u-moet-weten-over-psd2/",
+      "section": "Toestemming, rekeninginformatie, betaalinitiatie en vergunningcontrole; geen toestemmingsduur overgenomen",
+      "referenceDate": "2026-01-01",
+      "checkedAt": "2026-12-08"
+    },
+    "betaal-acceptgiro": {
+      "title": "Betaalvereniging Nederland — Acceptgiro (historie)",
+      "url": "https://www.betaalvereniging.nl/kennisbank/ontvangen-van-betalingen/acceptgiro/",
+      "section": "Werking en beëindiging van de Acceptgiro in 2023",
+      "referenceDate": "2026-01-01",
+      "checkedAt": "2026-12-08"
+    },
+    "belasting-lijfrente": {
+      "title": "Belastingdienst — Aftrekken lijfrentepremies",
+      "url": "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/werk_en_inkomen/lijfrente/aftrekken-lijfrentepremies/aftrekken-lijfrentepremies",
+      "section": "Pensioentekort, jaar- en reserveringsruimte; geen jaarlijkse grensbedragen overgenomen",
+      "referenceDate": "2026-01-01",
+      "checkedAt": "2026-12-08"
+    },
+    "belasting-lijfrente-2026": {
+      "title": "Belastingdienst — Toelichting 2026, uitgaven voor inkomensvoorzieningen",
+      "url": "https://www.belastingdienst.nl/wps/wcm/connect/fisin/fisin2026/uitgaven_voor_inkomensvoorzieningen",
+      "section": "Lijfrenterekeningen en voorwaardelijke aftrek; fiscale introductie",
+      "referenceDate": "2026-01-01",
+      "checkedAt": "2026-12-08"
+    },
+    "dnb-dgs": {
+      "title": "DNB — Vragen over de Nederlandse Depositogarantie",
+      "url": "https://www.dnb.nl/betrouwbare-financiele-sector/nederlandse-depositogarantie/vragen-nederlandse-depositogarantie/",
+      "section": "Rekeninghouders, producten, bankvergunningen en buitenlandse stelsels",
+      "referenceDate": "2026-01-01",
+      "checkedAt": "2026-12-08"
+    },
+    "dnb-dgs-amount": {
+      "title": "DNB — Tot welk bedrag is mijn geld beschermd?",
+      "url": "https://www.dnb.nl/betrouwbare-financiele-sector/nederlandse-depositogarantie/tot-welk-bedrag-is-mijn-geld-beschermd",
+      "section": "€100.000 per persoon per bank, gezamenlijke rekeningen en merken",
+      "referenceDate": "2026-01-01",
+      "checkedAt": "2026-12-08"
+    },
+    "dnb-dgs-2024": {
+      "title": "DNB — Uitbreiding bescherming rekeninghouders per 1 september 2024",
+      "url": "https://www.dnb.nl/algemeen-nieuws/nieuws-2024/bescherming-van-rekeninghouders-door-de-nederlandse-depositogarantie-wordt-uitgebreid/",
+      "section": "Tijdelijk hoog saldo: aanvullende €500.000, zes maanden, kwalificerende gebeurtenissen",
+      "referenceDate": "2026-01-01",
+      "checkedAt": "2026-12-08"
+    }
+  },
+  "study": {
+    "stage": "pilot",
+    "plannedModules": 12,
+    "weeks": 8,
+    "dailyMinutes": 60,
+    "exam": {
+      "profile": "Wft Basis 2026–2027",
+      "validFrom": "2026-04-01",
+      "lawReferenceDate": "2026-01-01",
+      "questions": 42,
+      "points": 63,
+      "minutes": 120,
+      "passPercent": 68
+    },
+    "roadmap": [
+      {
+        "num": "01",
+        "title": "De klant en professioneel handelen",
+        "summary": "Luisteren, je grenzen herkennen, zorgvuldig doorverwijzen, fraudesignalen onderzoeken en persoonsgegevens beschermen.",
+        "status": "available",
+        "moduleId": "m01"
+      },
+      {
+        "num": "02",
+        "title": "Geld, betalen en sparen",
+        "summary": "Geldstromen, een huishoudbudget, betaalmiddelen, spaarvormen, rente en depositogarantie toepassen.",
+        "status": "available",
+        "moduleId": "m02"
+      },
+      {
+        "num": "03",
+        "title": "Beleggen en risico begrijpen",
+        "summary": "Beleggingsvormen, spreiding, koersrisico, horizon en vormen van effectendienstverlening.",
+        "status": "planned"
+      },
+      {
+        "num": "04",
+        "title": "Verantwoord lenen",
+        "summary": "Identificatie, kredietregistraties, leencapaciteit, kredietvormen en hulp bij schulden.",
+        "status": "planned"
+      },
+      {
+        "num": "05",
+        "title": "Een woning financieren",
+        "summary": "Hypotheekrechten, aflossen, financieringsgrenzen en de rol van NHG.",
+        "status": "planned"
+      },
+      {
+        "num": "06",
+        "title": "Schade, bezit en aansprakelijkheid",
+        "summary": "Risico, preventie, schadeverzekeringen, aansprakelijkheid en de werking van verzekeraars.",
+        "status": "planned"
+      },
+      {
+        "num": "07",
+        "title": "Gezondheid, inkomen en later",
+        "summary": "Zorg, arbeidsongeschiktheid, sociale zekerheid, overlijden en pensioen.",
+        "status": "planned"
+      },
+      {
+        "num": "08",
+        "title": "Van aanvraag tot schade-uitkering",
+        "summary": "Aanvraag, acceptatie, mededelingsplicht, dekking, premie, schade en beëindiging.",
+        "status": "planned"
+      },
+      {
+        "num": "09",
+        "title": "Samenleven, erven en schenken",
+        "summary": "Samenlevingsvormen, eigendom, partnerinstemming, nalatenschappen en schenkingen.",
+        "status": "planned"
+      },
+      {
+        "num": "10",
+        "title": "Belastingen in de praktijk",
+        "summary": "Boxen, heffingskortingen, aftrek en berekeningen met de juiste jaartabellen.",
+        "status": "planned"
+      },
+      {
+        "num": "11",
+        "title": "Toezicht, kosten en klachten",
+        "summary": "Toezicht, vergunningen, zorgplicht, beloning, klachten, dossiers en wijzigingen.",
+        "status": "planned"
+      },
+      {
+        "num": "12",
+        "title": "Examenmissies",
+        "summary": "Nieuwe gemengde dossiers en volledige oefenexamens nadat de leerstof is aangevuld en beoordeeld.",
+        "status": "planned"
+      }
+    ]
+  }
+}

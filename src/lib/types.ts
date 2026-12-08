@@ -1,5 +1,6 @@
 // Shapes of public/courses/sql/course.json as the course uses them. Lesson text fields are trusted HTML
 // authored in the course build, so they are rendered as HTML, not escaped.
+import type { PracticeQuestion } from './study';
 
 export type CheckMode = 'unordered' | 'ordered' | 'rowcount' | 'manual' | 'js';
 
@@ -94,6 +95,8 @@ export interface Lesson {
   project?: string;
   recap: string[];
   docs: { label: string; url: string }[];
+  objectiveIds?: string[];
+  sourceIds?: string[];
 }
 
 export interface Module {
@@ -110,6 +113,39 @@ export interface Module {
   intro?: string;
   lessons: Lesson[];
   checkpoint?: Checkpoint;
+  objectiveIds?: string[];
+}
+
+export interface CourseSource {
+  title: string;
+  url: string;
+  referenceDate?: string;
+  checkedAt?: string;
+  section?: string;
+}
+
+/** A transparent initial release: available lessons and the full planned route are distinct. */
+export interface StudyPlan {
+  stage: 'pilot';
+  plannedModules: number;
+  weeks: number;
+  dailyMinutes: number;
+  exam: {
+    profile: string;
+    validFrom: string;
+    lawReferenceDate: string;
+    questions: number;
+    points: number;
+    minutes: number;
+    passPercent: number;
+  };
+  roadmap: {
+    num: string;
+    title: string;
+    summary: string;
+    status: 'available' | 'planned';
+    moduleId?: string;
+  }[];
 }
 
 export interface Course {
@@ -120,4 +156,8 @@ export interface Course {
   files: Record<string, string>;
   kit: Record<string, { type: string; id: string; [k: string]: unknown }>;
   modules: Module[];
+  language?: 'en' | 'nl';
+  practice?: PracticeQuestion[];
+  sources?: Record<string, CourseSource>;
+  study?: StudyPlan;
 }

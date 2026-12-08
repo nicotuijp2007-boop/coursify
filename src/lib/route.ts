@@ -8,12 +8,14 @@ export type Route =
   | { kind: 'lesson'; hash: string; mod: Module; idx: number }
   | { kind: 'checkpoint'; hash: string; mod: Module }
   | { kind: 'exam'; hash: string }
-  | { kind: 'certificate'; hash: string };
+  | { kind: 'certificate'; hash: string }
+  | { kind: 'review' | 'roadmap' | 'sources'; hash: string };
 
 export function parseRoute(course: Course, rawHash: string): Route {
   const hash = rawHash.replace(/^#/, '') || 'home';
   const byId = (id: string) => course.modules.find(m => m.id === id);
   if (hash === 'home') return { kind: 'home', hash };
+  if (course.study && (hash === 'review' || hash === 'roadmap' || hash === 'sources')) return { kind: hash, hash };
   if (hash === 'exam' || hash === 'certificate') return { kind: hash, hash };
   const asMod = byId(hash);
   if (asMod) return { kind: 'module', hash, mod: asMod };

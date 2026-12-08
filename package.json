@@ -11,6 +11,7 @@
     "test:grading": "node tests/grade-all.mjs",
     "test:grading-engine": "GRADE_ALL=1 vitest run src/lib/grading-all.test.ts",
     "test:ui": "node tests/ui-check.mjs",
+    "test:wft-ui": "node tests/wft-ui-check.mjs",
     "course": "tsx builder/cli.ts"
   },
   "repository": {

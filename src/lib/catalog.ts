@@ -25,6 +25,9 @@ export interface CourseMeta {
   kind?: 'sql' | 'general';
   /** localStorage key of progress saved before accounts existed; imported once on first sign-in. */
   legacyStorageKey?: string;
+  language?: 'en' | 'nl';
+  stage?: 'pilot';
+  plannedModules?: number;
 }
 
 export interface Catalog { courses: CourseMeta[] }

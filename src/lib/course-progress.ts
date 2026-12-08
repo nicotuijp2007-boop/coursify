@@ -42,10 +42,22 @@ export function courseProgress(course: Course, P: Progress): Count {
 
 export type ModuleStatus = 'not-started' | 'in-progress' | 'completed';
 
-/** Completed = practical passed (as the original sidebar tick); in progress = anything touched. */
+/** Wft requires both checkpoint parts; SQL keeps its original practical-based tick. */
+export function checkpointCompleted(course: Course, P: Progress, m: Module): boolean {
+  if (!m.checkpoint) return false;
+  const practical = m.checkpoint.practical;
+  const reflection = practical ? !!P.practical[practical.id] : false;
+  if (!course.study) return reflection;
+  const quiz = !m.checkpoint.quiz.some(q => q.type === 'mc') || !!P.quizBest[m.id]?.passed;
+  return quiz && (!practical || reflection);
+}
+
+/** Activity completion is distinct from the independent evidence in study.ts. */
 export function moduleStatus(course: Course, P: Progress, m: Module): ModuleStatus {
-  const pr = m.checkpoint?.practical;
-  if (pr && P.practical[pr.id]) return 'completed';
+  if (course.study) {
+    const read = m.lessons.every(l => P.lessons[l.id]);
+    if (read && (!m.checkpoint || checkpointCompleted(course, P, m))) return 'completed';
+  } else if (checkpointCompleted(course, P, m)) return 'completed';
   const touched = m.lessons.some(L => P.lessons[L.id] || L.exercises.some(e => P.ex[e.id] || P.drafts[e.id + ':tried']));
   return touched || moduleProgress(course, P, m).done > 0 ? 'in-progress' : 'not-started';
 }

@@ -4,6 +4,21 @@ A course platform with learner accounts. The first course is the Harbourline SQL
 browser via PGlite against synthetic insurance data. Learners sign in with email and password (Supabase);
 their progress is saved to their account per course, so it follows them to every device.
 
+## Wft Basis course
+
+The Dutch **Wft Basis — Van klantvraag naar vakkennis** pilot is at `/?course=wft-basis`.
+It adds the first two modules of a planned twelve-module course: professional conduct and money,
+payments and saving. Lessons use fictional client cases, short activities, worked calculations,
+practice with explanations, and later review questions. The existing SQL course keeps its English UI.
+
+The Wft dashboard separates lessons read, independent correct answers and later retention. Progress
+uses the existing account save mechanism; this release needs no Supabase migration or model API key.
+The remaining modules and full weighted mock exams are visibly planned. The pilot does not issue a
+certificate or claim that completing it makes a learner ready for the official exam.
+
+See [implementation and continuation notes](docs/wft-basis/IMPLEMENTATION.md),
+[objective coverage](docs/wft-basis/COVERAGE.md), and [content sources](docs/wft-basis/SOURCES.md).
+
 ## Commands (npm, Node 20+)
 
 | Command | What it does |
@@ -16,6 +31,7 @@ their progress is saved to their account per course, so it follows them to every
 | `npm run test:grading-engine` | Every model answer through the TypeScript engine in Node (~80 s, no browser needed) |
 | `npm run test:grading` | Every model answer through the checker on the real page in Chromium (~5 min) |
 | `npm run test:ui` | Browser checks: sign-in, catalogue, account sync, saved progress, exercise flow, reset, keyboard, reduced motion, mobile drawer, blocks, failure states (~2 min) |
+| `npm run test:wft-ui` | Wft course browser checks with fake account data: Dutch learning flow, practice, review, persistence, mobile navigation and release boundaries |
 
 The browser checks need `npm run build && npm run preview` running and, once, `npx playwright install chromium`
 (or set `CHROMIUM_PATH` to an installed Chromium). They answer every Supabase request with a fake, signed-in
