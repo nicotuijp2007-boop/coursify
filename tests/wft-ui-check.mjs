@@ -1,4 +1,4 @@
-// Focused checks of the authored Wft pilot, using only a fake signed-in account.
+// Focused checks of the authored Wft course, using only a fake signed-in account.
 // Install Chromium with `npx playwright install chromium`, build and start `npm run preview`, then run:
 // node tests/wft-ui-check.mjs [baseUrl] [screenshotDir]
 // Optional: CHROMIUM_PATH may point to a compatible system browser executable.
@@ -98,7 +98,7 @@ try {
     await page.goto(base.href);
     const tile = page.locator('.catalog-card').filter({ has: page.getByRole('heading', { name: meta.title, exact: true }) });
     await tile.waitFor();
-    check('catalog: actual pilot card has a Dutch action and availability notice', await tile.getByRole('link', { name: 'Open de cursus', exact: true }).count() === 1 && (await tile.textContent()).includes('Eerste modules beschikbaar'));
+    check('catalog: actual course card has a Dutch action and accurate availability notice', await tile.getByRole('link', { name: 'Open de cursus', exact: true }).count() === 1 && (await tile.textContent()).includes(meta.stage === 'course' ? 'Alle modules beschikbaar' : 'Eerste modules beschikbaar'));
     await tile.getByRole('link', { name: 'Open de cursus', exact: true }).click();
     await page.locator('.study-hero').waitFor();
     check('course: Dutch document, dedicated home and no database controls', await page.locator('html').getAttribute('lang') === 'nl' && (await page.title()).includes(meta.shortTitle) && await page.locator('#engine').count() === 0);
@@ -269,7 +269,7 @@ try {
     await go(page, 'exam', 'Je Wft Basis-examen');
     const statistics = await page.locator('.study-exam-stats strong').allTextContents();
     const exam = course.study.exam;
-    check('exam: published metadata and incomplete mock-exam status are clear', JSON.stringify(statistics) === JSON.stringify([String(exam.questions), String(exam.minutes), String(exam.points), `${exam.passPercent}%`]) && await page.getByRole('heading', { name: 'Volledige proefexamens volgen later', exact: true }).count() === 1 && (await page.locator('.study-exam-planned').textContent()).includes('geen officieel Wft-certificaat'));
+    check('exam: published metadata and original practice-exam status are clear', JSON.stringify(statistics) === JSON.stringify([String(exam.questions), String(exam.minutes), String(exam.points), `${exam.passPercent}%`]) && await page.getByRole('heading', { name: course.mockExams?.length ? 'Oefen het volledige examenformat' : 'Volledige proefexamens volgen later', exact: true }).count() === 1 && (await page.locator('.study-exam-planned').textContent()).includes('geen officieel Wft-certificaat'));
     await page.goto(courseUrl('certificate'));
     await page.getByRole('heading', { name: 'Je Wft Basis-examen', exact: true }).waitFor();
     check('certificate: direct route is exam information, with no certificate action', await page.locator('#side a[href="#certificate"]').count() === 0 && await page.locator('main form').count() === 0 && await page.locator('.study-exam-planned').count() === 1);

@@ -13,6 +13,7 @@ import { CertificatePage } from '@/pages/Certificate';
 import { examReadiness } from '@/lib/exam';
 import { courseTranslator } from '@/lib/language';
 import { StudyHome, ReviewPage, StudyRoadmapPage, StudySourcesPage, StudyExamPage } from '@/pages/Study';
+import { MockExamPage } from '@/pages/MockExam';
 
 const subscribeHash = (cb: () => void) => { window.addEventListener('hashchange', cb); return () => window.removeEventListener('hashchange', cb); };
 const useHash = () => useSyncExternalStore(subscribeHash, () => location.hash);
@@ -134,6 +135,7 @@ function Sidebar({ route, open, onNavigate }: { route: Route; open: boolean; onN
         <div className="toc-group">{t('Finish', 'Je voorbereiding')}</div>
         <ol className="toc">
           {course.study && <li><a className="toc-link" href="#roadmap" aria-current={cur('roadmap')} onClick={onNavigate}><span className="toc-num"><ListChecks size={13} aria-hidden="true" /></span>Volledige leerroute</a></li>}
+          {!!course.study && !!course.mockExams?.length && <li><a className="toc-link" href="#mocks" aria-current={cur('mocks')} onClick={onNavigate}><span className="toc-num"><GraduationCap size={13} aria-hidden="true" /></span>Proefexamens</a></li>}
           <li><a className="toc-link" href="#exam" aria-current={cur('exam')} onClick={onNavigate}>
             <span className="toc-num">{course.study || examReadiness(course, P).ready ? <GraduationCap size={13} aria-hidden="true" /> : <Lock size={12} aria-hidden="true" />}</span>{course.study ? 'Over het examen' : t('Final exam', 'Eindtoets')}</a></li>
           {course.study ? <li><a className="toc-link" href="#sources" aria-current={cur('sources')} onClick={onNavigate}><span className="toc-num"><FileText size={13} aria-hidden="true" /></span>Bronnen en leerstof</a></li> : <li><a className="toc-link" href="#certificate" aria-current={cur('certificate')} onClick={onNavigate}>
@@ -231,6 +233,7 @@ export function App() {
             {route.kind === 'review' && <ReviewPage />}
             {route.kind === 'roadmap' && <StudyRoadmapPage />}
             {route.kind === 'sources' && <StudySourcesPage />}
+            {route.kind === 'mocks' && <MockExamPage />}
             {route.kind === 'exam' && (course.study ? <StudyExamPage /> : <ExamPage />)}
             {route.kind === 'certificate' && (course.study ? <StudyExamPage /> : <CertificatePage />)}
           </div>

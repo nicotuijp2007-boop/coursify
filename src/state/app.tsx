@@ -8,7 +8,7 @@ import { ProgressSaver, type CloudState, type Opened, type ProgressBackend } fro
 import type { CourseMeta } from '@/lib/catalog';
 import type { Course } from '@/lib/types';
 
-type MapKey = 'ex' | 'drafts' | 'quiz' | 'lessons' | 'practical' | 'kit' | 'proj' | 'quizBest' | 'revealed' | 'practice';
+type MapKey = 'ex' | 'drafts' | 'quiz' | 'lessons' | 'practical' | 'kit' | 'proj' | 'quizBest' | 'revealed' | 'practice' | 'mockAttempts';
 export type Tone = 'ok' | 'err' | 'info';
 interface Toast { id: number; text: string; tone: Tone }
 

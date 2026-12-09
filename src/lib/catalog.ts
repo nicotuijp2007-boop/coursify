@@ -26,7 +26,7 @@ export interface CourseMeta {
   /** localStorage key of progress saved before accounts existed; imported once on first sign-in. */
   legacyStorageKey?: string;
   language?: 'en' | 'nl';
-  stage?: 'pilot';
+  stage?: 'pilot' | 'course';
   plannedModules?: number;
 }
 

@@ -1,6 +1,7 @@
 // Shapes of public/courses/sql/course.json as the course uses them. Lesson text fields are trusted HTML
 // authored in the course build, so they are rendered as HTML, not escaped.
 import type { PracticeQuestion } from './study';
+import type { MockExam } from './mock-exam';
 
 export type CheckMode = 'unordered' | 'ordered' | 'rowcount' | 'manual' | 'js';
 
@@ -124,15 +125,16 @@ export interface CourseSource {
   section?: string;
 }
 
-/** A transparent initial release: available lessons and the full planned route are distinct. */
+/** Versioned study route and examination reference period. */
 export interface StudyPlan {
-  stage: 'pilot';
+  stage: 'pilot' | 'course';
   plannedModules: number;
   weeks: number;
   dailyMinutes: number;
   exam: {
     profile: string;
     validFrom: string;
+    validUntil?: string;
     lawReferenceDate: string;
     questions: number;
     points: number;
@@ -159,5 +161,6 @@ export interface Course {
   language?: 'en' | 'nl';
   practice?: PracticeQuestion[];
   sources?: Record<string, CourseSource>;
+  mockExams?: MockExam[];
   study?: StudyPlan;
 }

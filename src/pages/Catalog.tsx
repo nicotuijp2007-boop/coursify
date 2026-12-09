@@ -36,11 +36,12 @@ export function CatalogPage({ catalog, unknown }: { catalog: Catalog; unknown?: 
             <li key={c.id} className="catalog-card">
               <h2 id={`course-${c.id}`}>{c.title}</h2>
               {c.stage === 'pilot' && <span className="mp-chip catalog-chip" data-tone="muted">Eerste modules beschikbaar</span>}
-              {certified[c.id] !== undefined && c.stage !== 'pilot'
+              {c.stage === 'course' && <span className="mp-chip catalog-chip" data-tone="ok">Alle modules beschikbaar</span>}
+              {certified[c.id] !== undefined && !c.stage
                 ? <span className="mp-chip catalog-chip" data-tone="ok">Certified · {certified[c.id]}%</span>
                 : studied[c.id] && <span className="mp-chip catalog-chip">{courseText(c, 'Last studied', 'Laatst geleerd')} {date(studied[c.id])}</span>}
               <p className="catalog-summary">{c.summary}</p>
-              {c.modules ? <p className="catalog-count">{c.modules}{c.plannedModules ? ` van ${c.plannedModules}` : ''} modules{c.stage === 'pilot' ? ' beschikbaar' : ''}</p> : null}
+              {c.modules ? <p className="catalog-count">{c.modules}{c.plannedModules && c.modules < c.plannedModules ? ` van ${c.plannedModules}` : ''} modules{c.stage ? ' beschikbaar' : ''}</p> : null}
               <a className="btn-primary catalog-open" href={courseHref(c.id)} aria-describedby={`course-${c.id}`}>
                 {studied[c.id] ? courseText(c, 'Continue course', 'Verder leren') : courseText(c, 'Open course', 'Open de cursus')}
               </a>

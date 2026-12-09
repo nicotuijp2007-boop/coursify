@@ -9,13 +9,14 @@ export type Route =
   | { kind: 'checkpoint'; hash: string; mod: Module }
   | { kind: 'exam'; hash: string }
   | { kind: 'certificate'; hash: string }
-  | { kind: 'review' | 'roadmap' | 'sources'; hash: string };
+  | { kind: 'review' | 'roadmap' | 'sources' | 'mocks'; hash: string };
 
 export function parseRoute(course: Course, rawHash: string): Route {
   const hash = rawHash.replace(/^#/, '') || 'home';
   const byId = (id: string) => course.modules.find(m => m.id === id);
   if (hash === 'home') return { kind: 'home', hash };
   if (course.study && (hash === 'review' || hash === 'roadmap' || hash === 'sources')) return { kind: hash, hash };
+  if (course.study && course.mockExams?.length && hash === 'mocks') return { kind: 'mocks', hash };
   if (hash === 'exam' || hash === 'certificate') return { kind: hash, hash };
   const asMod = byId(hash);
   if (asMod) return { kind: 'module', hash, mod: asMod };

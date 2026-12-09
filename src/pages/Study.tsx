@@ -7,7 +7,7 @@ import { nextStudyActivity, moduleProgress } from '@/lib/course-progress';
 import { reviewQueue, studyConcepts, type PracticeAttempt, type PracticeQuestion } from '@/lib/study';
 import { useApp } from '@/state/app';
 
-const date = (value: string | number) => new Date(value).toLocaleDateString('nl-NL', { day: 'numeric', month: 'long', year: 'numeric' });
+const date = (value: string | number) => new Date(value).toLocaleDateString('nl-NL', { timeZone: 'Europe/Amsterdam', day: 'numeric', month: 'long', year: 'numeric' });
 const dueDate = (value: number) => {
   const day = new Intl.DateTimeFormat('nl-NL', { timeZone: 'Europe/Amsterdam', year: 'numeric', month: 'numeric', day: 'numeric' });
   return day.format(value) === day.format(Date.now())
@@ -39,6 +39,17 @@ function StudyHeading({ eyebrow, title, lead }: { eyebrow: string; title: string
       <p className="lead">{lead}</p>
     </header>
   );
+}
+
+function StudyAvailability() {
+  const { course } = useApp();
+  const plan = course.study!;
+  const remaining = plan.plannedModules - course.modules.length;
+  return <div className="study-release-note"><BookOpen size={19} aria-hidden="true" /><p>
+    <strong>{course.modules.length} van de {plan.plannedModules} modules zijn beschikbaar.</strong>{' '}
+    {remaining > 0 ? `De cursus is in opbouw. De overige ${remaining} modules staan op de leerroute.`
+      : <>Volg de lessen, oefen met nieuwe klantvragen en gebruik de {course.mockExams?.length ?? 0} volledige proefexamens om gericht te herhalen.</>}
+  </p></div>;
 }
 
 export function StudyHome() {
@@ -81,7 +92,7 @@ export function StudyHome() {
       </header>
 
       <Banners />
-      <div className="study-release-note"><BookOpen size={19} aria-hidden="true" /><p><strong>Je kunt nu {course.modules.length} van de {plan.plannedModules} modules volgen.</strong> De cursus is in opbouw. De overige {plan.plannedModules - course.modules.length} modules en volledige proefexamens staan op de leerroute.</p></div>
+      <StudyAvailability />
 
       <section className="study-today section" aria-labelledby="today-heading">
         <div className="study-section-title"><div><div className="mp-eyebrow">Een haalbare volgende stap</div><h2 id="today-heading">Vandaag aan de slag</h2></div><span className="mp-chip" data-tone="muted">Jouw tempo</span></div>
@@ -127,8 +138,9 @@ export function StudyHome() {
       </section>
 
       <section className="study-bottom-grid section" aria-label="Handige informatie">
+        {!!course.mockExams?.length && <a className="card study-info-link" href="#mocks"><ListChecks size={24} aria-hidden="true" /><div><h3>Breng alles samen</h3><p>Twee uur met de klok, of eerst oefenen in je eigen tempo. Bekijk daarna je uitleg en gerichte herhaallessen.</p></div><ArrowUpRight size={18} aria-hidden="true" /></a>}
         <a className="card study-info-link" href="#exam"><GraduationCap size={24} aria-hidden="true" /><div><h3>Wat vraagt het examen?</h3><p>De opbouw, puntentelling en de volgende stappen in je voorbereiding.</p></div><ArrowUpRight size={18} aria-hidden="true" /></a>
-        <a className="card study-info-link" href="#sources"><FileText size={24} aria-hidden="true" /><div><h3>Waar komt de uitleg vandaan?</h3><p>Bronnen, examenversie en wat deze eerste cursusversie al behandelt.</p></div><ArrowUpRight size={18} aria-hidden="true" /></a>
+        <a className="card study-info-link" href="#sources"><FileText size={24} aria-hidden="true" /><div><h3>Waar komt de uitleg vandaan?</h3><p>Bronnen, examenversie en de inhoud van deze cursus.</p></div><ArrowUpRight size={18} aria-hidden="true" /></a>
       </section>
     </>
   );
@@ -194,7 +206,15 @@ export function StudyRoadmapPage() {
   const plan = course.study!;
   return <>
     <StudyHeading eyebrow="Het hele programma" title="Jouw leerroute" lead={`Een startplanning van ${plan.weeks} weken, met ongeveer ${plan.dailyMinutes} minuten per dag. Je tempo en oefenresultaten bepalen hoeveel tijd je nodig hebt.`} />
-    <div className="study-release-note"><BookOpen size={19} aria-hidden="true" /><p><strong>{course.modules.length} van de {plan.plannedModules} modules zijn beschikbaar.</strong> De geplande modules zijn nog geen lessen. Je voortgang en herhalingen gaan uitsluitend over de beschikbare inhoud.</p></div>
+    <StudyAvailability />
+    {plan.stage === 'course' && <section className="section" aria-labelledby="study-phases"><h2 id="study-phases">Verdeel je voorbereiding</h2><div className="study-plan-grid">
+      {[
+        ['Week 1–3', 'De financiële basis', 'Modules 01–05', 'Klantgesprekken, geldzaken, beleggen, lenen en woningfinanciering. Herhaal eerdere onderwerpen terwijl je verdergaat.'],
+        ['Week 4–6', 'Risico en bescherming', 'Modules 06–08', 'Schade, gezondheid, inkomen en pensioen. Volg ook de stappen van aanvraag tot claim en controleer berekeningen.'],
+        ['Week 7–9', 'Levensloop en dienstverlening', 'Modules 09–11', 'Samenleven, erven, belasting en toezicht. Verbind de regels aan wat je de klant vertelt en vastlegt.'],
+        ['Week 10–12', 'Samenbrengen en terughalen', 'Module 12 + proefexamens', 'Maak nieuwe gemengde dossiers. Plan proefexamen A, herstel je fouten en probeer B op een latere dag. Gebruik de overige dagen voor gerichte herhaling.'],
+      ].map(([period, title, modules, description]) => <div className="card" key={period}><div className="mp-eyebrow">{period}</div><h3>{title}</h3><span className="mp-chip" data-tone="muted">{modules}</span><p>{description}</p></div>)}
+    </div><p className="small muted">Dit is een startindeling voor ongeveer {course.modules.reduce((n, m) => n + m.hours, 0).toLocaleString('nl-NL')} uur modulewerk, plus proefexamens en herhaling. Neem meer tijd voor een lastig onderwerp; een afgeronde kalenderweek bewijst geen beheersing.</p></section>}
     <ol className="study-roadmap">
       {plan.roadmap.map(item => <li key={item.num} className="card study-roadmap-item" data-state={item.status}>
         <span className="study-roadmap-number">{item.num.padStart(2, '0')}</span><div><span className="mp-chip" data-tone={item.status === 'available' ? 'ok' : 'muted'}>{item.status === 'available' ? 'Beschikbaar' : 'Gepland'}</span><h2>{item.title}</h2><p>{item.summary}</p></div>
@@ -203,7 +223,8 @@ export function StudyRoadmapPage() {
     </ol>
     <section className="section"><h2>Een uur dat voor je werkt</h2><div className="study-hour-grid">
       {[['10', 'Terughalen', 'Eerdere onderwerpen zonder spieken.'], ['20', 'Begrijpen', 'Nieuwe uitleg en uitgewerkte voorbeelden.'], ['20', 'Toepassen', 'Een klantvraag, berekening of keuze.'], ['10', 'Controleren', 'Vragen zonder hulp en fouten begrijpen.']].map(([minutes, title, description]) => <div className="card" key={title}><span className="study-hour-number">{minutes}<small> min</small></span><h3>{title}</h3><p>{description}</p></div>)}
-    </div><p className="muted small">Dit is een richtlijn. Een rekenles kan meer oefentijd vragen. Een volledig proefexamen vraagt later één ononderbroken blok van twee uur.</p></section>
+    </div><p className="muted small">Dit is een richtlijn. Een rekenles kan meer oefentijd vragen. Een volledig proefexamen met de klok vraagt één ononderbroken blok van twee uur; zonder klok kun je de sessie over meerdere dagen verdelen.</p></section>
+    {!!course.mockExams?.length && <section className="card study-session-intro"><GraduationCap size={30} aria-hidden="true" /><h2>De laatste stap: gemengde klantdossiers</h2><p>Maak eerst een proefexamen dat je nog niet hebt gezien. Werk de fouten per onderwerp uit, oefen met andere voorbeelden en gebruik het tweede examen op een latere dag. Een herhaalde set kan herkenning meten; kijk daarom ook naar je redenering.</p><a className="btn-primary" href="#mocks">Naar de proefexamens <ArrowRight size={16} aria-hidden="true" /></a></section>}
   </>;
 }
 
@@ -212,8 +233,8 @@ export function StudySourcesPage() {
   const plan = course.study!;
   return <>
     <StudyHeading eyebrow="Controleerbare uitleg" title="Bronnen en leerstof" lead="Bij iedere les en oefenvraag kun je terugvinden waarop de uitleg is gebaseerd. De situaties en vragen zijn voor deze cursus geschreven." />
-    <div className="card study-source-profile"><ShieldCheck size={25} aria-hidden="true" /><div><h2>Examenprofiel {plan.exam.profile}</h2><p>Uitgangspunt: examens vanaf {date(plan.exam.validFrom)}, met wet- en regelgeving op {date(plan.exam.lawReferenceDate)}. Bij een latere examenperiode moet de leerstof opnieuw worden gecontroleerd.</p></div></div>
-    <section className="section"><h2>Wat deze versie behandelt</h2><div className="prose"><p>Er zijn {course.modules.length} modules met {course.modules.reduce((n, m) => n + m.lessons.length, 0)} lessen beschikbaar:</p><ul>{course.modules.map(m => <li key={m.id}><a href={'#' + m.id}>{m.title}</a></li>)}</ul><p>Het ontbrekende hoofdstuk over professioneel gedrag en aanvullende doelen zijn uitgewerkt met officiële bronnen. Regels en bedragen zijn gecontroleerd voor de gekozen examenperiode.</p><p>De resterende modules en volledige proefexamens staan op de leerroute. De beschikbare lessen vormen nog geen volledige voorbereiding op Wft Basis.</p></div><a className="study-text-link" href="#roadmap">Bekijk de dekking per module <ArrowRight size={16} aria-hidden="true" /></a></section>
+    <div className="card study-source-profile"><ShieldCheck size={25} aria-hidden="true" /><div><h2>Examenprofiel {plan.exam.profile}</h2><p>Uitgangspunt: examens vanaf {date(plan.exam.validFrom)}{plan.exam.validUntil ? ` tot en met ${date(plan.exam.validUntil)}` : ''}, met wet- en regelgeving op {date(plan.exam.lawReferenceDate)}. Bij een latere examenperiode moet de leerstof opnieuw worden gecontroleerd.</p></div></div>
+    <section className="section"><h2>Wat deze versie behandelt</h2><div className="prose"><p>Er zijn {course.modules.length} modules met {course.modules.reduce((n, m) => n + m.lessons.length, 0)} lessen beschikbaar:</p><ul>{course.modules.map(m => <li key={m.id}><a href={'#' + m.id}>{m.title}</a></li>)}</ul><p>Het ontbrekende hoofdstuk over professioneel gedrag en aanvullende doelen zijn uitgewerkt met officiële bronnen. Regels en bedragen zijn gecontroleerd voor de gekozen examenperiode.</p><p>{plan.stage === 'course' ? 'De leerroute behandelt alle officiële toetstermen op basisniveau of met een beschreven praktijksimulatie. Schriftelijke klantdossiers oefenen je afwegingen; echte klantgesprekken, kascontroles en handelingen in banksystemen worden hier niet beoordeeld. De oefenresultaten zijn geen gevalideerde voorspelling van je examenuitslag.' : 'De resterende modules en volledige proefexamens staan op de leerroute. De beschikbare lessen vormen nog geen volledige voorbereiding op Wft Basis.'}</p></div><a className="study-text-link" href="#roadmap">Bekijk de leerroute per module <ArrowRight size={16} aria-hidden="true" /></a></section>
     <section className="section" aria-labelledby="sources-heading"><h2 id="sources-heading">Bronnen bij de lessen</h2><ul className="study-sources">
       {Object.entries(course.sources ?? {}).map(([id, source]) => <li className="card" key={id}><div><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title}<ArrowUpRight size={15} aria-hidden="true" /></a>{source.section && <p>{source.section}</p>}{source.checkedAt && <p className="small muted">Gecontroleerd op {date(source.checkedAt)}{source.referenceDate ? ` · referentie ${date(source.referenceDate)}` : ''}</p>}</div></li>)}
     </ul></section>
@@ -227,6 +248,13 @@ export function StudyExamPage() {
     <StudyHeading eyebrow="Weten waar je naartoe werkt" title="Je Wft Basis-examen" lead="Oefen kennis, berekeningen en professioneel handelen. Het officiële examen vraagt dat je ze zelfstandig kunt gebruiken." />
     <div className="study-exam-stats"><div className="card"><strong>{exam.questions}</strong><span>vragen</span></div><div className="card"><strong>{exam.minutes}</strong><span>minuten</span></div><div className="card"><strong>{exam.points}</strong><span>punten</span></div><div className="card"><strong>{exam.passPercent}%</strong><span>van de punten nodig</span></div></div>
     <section className="section"><h2>De punten zijn verschillend verdeeld</h2><div className="result"><table><caption className="sr-only">Examen Basis vanaf 1 april 2026</caption><thead><tr><th scope="col">Onderdeel</th><th scope="col">Vragen</th><th scope="col">Punten</th></tr></thead><tbody><tr><th scope="row">Kennis en begrip</th><td>21</td><td>21</td></tr><tr><th scope="row">Professioneel gedrag</th><td>2</td><td>4</td></tr><tr><th scope="row">Vaardigheden en competenties</th><td>19</td><td>38</td></tr></tbody></table></div><p className="muted">Een percentage goede antwoorden is niet hetzelfde als een percentage punten. Bij sommige vraagvormen is een deels goed antwoord ook punten waard.</p><a className="study-text-link" href="https://cdfd.nl/initieel-examen-basis/" target="_blank" rel="noopener noreferrer">Bekijk de officiële exameninformatie <ArrowUpRight size={16} aria-hidden="true" /></a></section>
-    <div className="card study-exam-planned"><GraduationCap size={30} aria-hidden="true" /><div><span className="mp-chip" data-tone="muted">Gepland</span><h2>Volledige proefexamens volgen later</h2><p>Je kunt nu {course.modules.length} modules, hun moduletoetsen en herhaalvragen gebruiken. De volledige leerstof en gewogen proefexamens zijn nog niet beschikbaar. Daarom geeft deze versie geen oordeel dat je klaar bent voor het examen.</p><p>Een Coursify-oefening of moduletoets levert geen officieel Wft-certificaat op. Daarvoor leg je het examen af bij een erkend exameninstituut.</p><a className="btn-secondary" href="#roadmap">Bekijk de leerroute <ListChecks size={16} aria-hidden="true" /></a></div></div>
+    <div className="card study-exam-planned"><GraduationCap size={30} aria-hidden="true" /><div>
+      <span className="mp-chip" data-tone={course.mockExams?.length ? 'ok' : 'muted'}>{course.mockExams?.length ? 'Beschikbaar' : 'Gepland'}</span>
+      <h2>{course.mockExams?.length ? 'Oefen het volledige examenformat' : 'Volledige proefexamens volgen later'}</h2>
+      <p>{course.mockExams?.length ? `${course.mockExams.length} oorspronkelijke oefensets met elk 42 vragen, 63 punten en vijf vraagvormen. Kies een ononderbroken blok van 120 minuten of oefen zonder klok. Je krijgt de uitleg en gerichte herhaallessen na het inleveren.` : `Je kunt nu ${course.modules.length} modules, hun moduletoetsen en herhaalvragen gebruiken. De volledige leerstof en gewogen proefexamens zijn nog niet beschikbaar.`}</p>
+      {!!course.mockExams?.length && <p>De oefengrens is 68% van 63 punten: 42,84 punten. Deelpunten tellen ongerond mee. De vragen zijn voor Coursify geschreven; het zijn geen officiële examenvragen of een gevalideerde voorspelling van je resultaat.</p>}
+      <p>Een Coursify-oefening of moduletoets levert geen officieel Wft-certificaat op. Daarvoor leg je het examen af bij een erkend exameninstituut.</p>
+      <a className="btn-secondary" href={course.mockExams?.length ? '#mocks' : '#roadmap'}>{course.mockExams?.length ? 'Kies een proefexamen' : 'Bekijk de leerroute'} <ListChecks size={16} aria-hidden="true" /></a>
+    </div></div>
   </>;
 }
