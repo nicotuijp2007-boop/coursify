@@ -13,6 +13,7 @@
     "test:ui": "node tests/ui-check.mjs",
     "test:wft-ui": "node tests/wft-ui-check.mjs",
     "test:wft-mocks-ui": "node tests/wft-mocks-ui-check.mjs",
+    "test:wft-question-quality": "node tests/audit-wft-questions.check.mjs && node scripts/audit-wft-questions.mjs --check",
     "course": "tsx builder/cli.ts"
   },
   "repository": {

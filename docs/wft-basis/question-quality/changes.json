@@ -1,0 +1,4559 @@
+{
+  "baselineCommit": "201008c8abcbe32366a615995261a22a4d2f2fd5",
+  "counts": {
+    "practice": 329,
+    "modules": 88,
+    "kit": 42,
+    "mockExams": 60,
+    "lessons": 1
+  },
+  "changedItems": 520,
+  "changes": [
+    {
+      "path": [
+        "practice",
+        0
+      ],
+      "id": "m01-l1-q1",
+      "rationale": "Begin bij het doel en het gebruiksmoment. Inleg, rentevorm en bankvoorkeur kunnen daarna relevant zijn, maar leggen nog niet vast waarvoor het geld beschikbaar moet zijn."
+    },
+    {
+      "path": [
+        "practice",
+        1
+      ],
+      "id": "m01-l1-q2",
+      "rationale": "Alleen de lopende controle staat vast. De andere reacties schrijven alvast een oorzaak of verwachte uitkomst toe. Je kunt de status en vervolgstap onderzoeken zonder ontbrekende documenten, twijfel of vrijgave te veronderstellen."
+    },
+    {
+      "path": [
+        "practice",
+        2
+      ],
+      "id": "m01-l1-q3",
+      "rationale": "Een afgesproken update kun je zelf bewaken. Een specialist om spoed vragen garandeert geen oplossing; een overdracht moet zijn bevestigd voordat je het contact aan die collega overlaat. Alleen bellen bij een uitkomst laat de klant zonder tussentijds bericht."
+    },
+    {
+      "path": [
+        "practice",
+        3
+      ],
+      "id": "m01-l1-r1",
+      "rationale": "Een betwisting is een klantvraag, nog geen vastgestelde onterechte afschrijving. Leg het verzoek en de controleafspraak vast. Zonder onderzoek en bevoegd besluit mag een gewenste terugbetaling niet als toegezegde oplossing worden opgenomen."
+    },
+    {
+      "path": [
+        "practice",
+        4
+      ],
+      "id": "m01-l1-r2",
+      "rationale": "Een uitleg in eigen woorden laat zien waar het begrip verschilt. Herhalen, schriftelijk bevestigen en een fout verbeteren kunnen helpen, maar geven zonder nieuwe begripscontrole nog geen zicht op wat de klant verwacht."
+    },
+    {
+      "path": [
+        "practice",
+        5
+      ],
+      "id": "m01-l2-q1",
+      "rationale": "Het oordeel dat dit specifieke product van deze aanbieder het beste bij de klant past, is een persoonlijke aanbeveling. Een dekking of premie uit een offerte noemen is feitelijke productinformatie; een adviesgesprek organiseren is een doorverwijzing."
+    },
+    {
+      "path": [
+        "practice",
+        6
+      ],
+      "id": "m01-l2-q2",
+      "rationale": "Een gerichte vraag en bewaakte overdracht helpen de specialist én de klant. Een voorlopige productkeuze kan al advies zijn. Een contactpagina noemen zonder opvolging is nog geen afgehandelde doorverwijzing."
+    },
+    {
+      "path": [
+        "practice",
+        7
+      ],
+      "id": "m01-l2-q3",
+      "rationale": "De kantoorvergunning, een bestaand dossier en een latere controle vervangen de vereiste beroepskwalificatie van de adviserend medewerker niet. Wft Basis alleen is geen volledige advieskwalificatie."
+    },
+    {
+      "path": [
+        "practice",
+        8
+      ],
+      "id": "m01-l2-r1",
+      "rationale": "Het persoonlijke productadvies zit in de aanbeveling zelf. Zelf beslissen, nog niet aanvragen of later bij de bank afsluiten verandert de aard van die aanbeveling niet. Ook het etiket “geen advies” doet dat niet."
+    },
+    {
+      "path": [
+        "practice",
+        9
+      ],
+      "id": "m01-l2-r2",
+      "rationale": "Deskundigheid en bevoegdheid moeten bij de handeling passen. Een training of handtekening van een senior vervangt dat niet. Een oud antwoord kan een aanknopingspunt zijn, maar vraagt controle van de actuele situatie. Een duidelijke vervolg- en kostenafspraak maakt de doorverwijzing bruikbaar."
+    },
+    {
+      "path": [
+        "practice",
+        10
+      ],
+      "id": "m01-l3-q1",
+      "rationale": "Een baanwissel of verschil in verslagperiode kan de afwijking verklaren. Onderzoek de brongegevens voordat je kiest welk document leidend is. Gelijkmaken of afwijzen loopt vooruit op die controle."
+    },
+    {
+      "path": [
+        "practice",
+        11
+      ],
+      "id": "m01-l3-q2",
+      "rationale": "De deadline vervangt de geldende controleplicht niet. Een bevoegde interne beoordeling kan bepalen hoe de aanvraag verder kan. Achteraf controleren, mondeling akkoord of ongecontroleerd hergebruik toont niet aan dat nu aan de plicht is voldaan."
+    },
+    {
+      "path": [
+        "practice",
+        12
+      ],
+      "id": "m01-l3-q3",
+      "rationale": "Brongegevens en controleacties zijn toetsbaar. Een ontbrekende verklaring bewijst geen fraude; een vermoedelijke typefout is evenmin een afgeronde verificatie. Bewaar aannames herkenbaar als onbevestigd en leg de latere uitkomst afzonderlijk vast."
+    },
+    {
+      "path": [
+        "practice",
+        13
+      ],
+      "id": "m01-l3-r1",
+      "rationale": "Een aannemelijke verklaring is een aanleiding voor gerichte verificatie. De toelichting zelf of instemming van een collega is geen bewijs van het bedrag. Een lager bedrag kiezen vervangt evenmin de vereiste controle van de gegevens."
+    },
+    {
+      "path": [
+        "practice",
+        14
+      ],
+      "id": "m01-l3-r2",
+      "rationale": "Maak een bewijsstuk niet zelf passend, ook niet als de uitleg aannemelijk is. Een algemene teamomgeving geeft medewerkers zonder taak onnodig toegang. Verwerking aanhouden en gericht feitelijk overdragen behouden de controleerbaarheid."
+    },
+    {
+      "path": [
+        "practice",
+        16
+      ],
+      "id": "m01-l4-q2",
+      "rationale": "De wettelijke verplichting biedt een zelfstandige grondslag voor de noodzakelijke bewaring. Intrekking van toestemming heft die plicht niet op. Welke gegevens en termijn nodig zijn volgt uit de toepasselijke wet, niet uit een nieuwe toestemming."
+    },
+    {
+      "path": [
+        "practice",
+        17
+      ],
+      "id": "m01-l4-q3",
+      "rationale": "De interne procedure moet tijdig kunnen beoordelen wat is gelekt en welke maatregelen of meldingen nodig zijn. Een verwijderverzoek of belofte van de ontvanger sluit die beoordeling niet af. Externe melding is een taak volgens die procedure, geen automatische vervolgstap voor ieder incident."
+    },
+    {
+      "path": [
+        "practice",
+        18
+      ],
+      "id": "m01-l4-r1",
+      "rationale": "Identiteitscontrole voorkomt verstrekking aan de verkeerde persoon. Daarna moeten de verzoeken en mogelijke uitzonderingen inhoudelijk worden beoordeeld. Een lopende relatie sluit inzage niet uit; een bewaarplicht voor één gegeven rechtvaardigt niet zonder meer bewaring van het hele dossier."
+    },
+    {
+      "path": [
+        "practice",
+        19
+      ],
+      "id": "m01-l4-r2",
+      "rationale": "Dezelfde productsoort, intern gebruik of het uitblijven van intrekking breidt toestemming niet vanzelf uit. Voor de campagne moeten doel, grondslag, noodzakelijkheid en de extra regels voor gezondheidsgegevens opnieuw worden beoordeeld."
+    },
+    {
+      "path": [
+        "modules",
+        0,
+        "checkpoint",
+        "quiz",
+        0
+      ],
+      "id": "m01-c1",
+      "rationale": "De genoemde kosten kunnen bijvoorbeeld advieskosten, premie of een onduidelijke afschrijving zijn. Verhelder de vraag voordat je prijsvergelijking of overstappen als oplossing kiest."
+    },
+    {
+      "path": [
+        "modules",
+        0,
+        "checkpoint",
+        "quiz",
+        1
+      ],
+      "id": "m01-c2",
+      "rationale": "Een voorbehoud maakt een onbetrouwbaar inhoudelijk antwoord niet deskundig. Doorsturen zonder passende behandelaar of opvolging laat de vraag open. Maak je grens en het deskundige vervolg concreet."
+    },
+    {
+      "path": [
+        "modules",
+        0,
+        "checkpoint",
+        "quiz",
+        2
+      ],
+      "id": "m01-c3",
+      "rationale": "Een bestaande verplichting moet naar de werkelijke situatie worden verwerkt. Een plan voor latere aflossing is aanvullende informatie, geen bewijs dat de schuld al verdwenen is."
+    },
+    {
+      "path": [
+        "modules",
+        0,
+        "checkpoint",
+        "quiz",
+        3
+      ],
+      "id": "m01-c4",
+      "rationale": "De juiste notitie onderscheidt waarneming en openstaande controle. Een vermoedelijke verklaring of conservatief bedrag kiezen maakt de feiten nog niet geverifieerd."
+    },
+    {
+      "path": [
+        "modules",
+        0,
+        "checkpoint",
+        "quiz",
+        4
+      ],
+      "id": "m01-c5",
+      "rationale": "Toestemming is gericht op een omschreven verwerking. Zij is geen algemene machtiging voor verwante verkoopdoelen of onbeperkte bewaring. Noodzakelijkheid, beveiliging en bewaartermijnen blijven relevant."
+    },
+    {
+      "path": [
+        "modules",
+        0,
+        "checkpoint",
+        "quiz",
+        5
+      ],
+      "id": "m01-c6",
+      "rationale": "Een update kun je zelf bewaken. Ontvangst door de specialist bewijst nog geen tijdige oplossing. Wachten tot het onderzoek af is, geeft de klant geen concreet tussentijds contactmoment."
+    },
+    {
+      "path": [
+        "kit",
+        "wft-listening-choice"
+      ],
+      "id": "wft-listening-choice",
+      "rationale": "Volledige heraanlevering en een te vroege spoedoverdracht vervangen de karikaturale beschuldiging en ongefundeerde garantie."
+    },
+    {
+      "path": [
+        "kit",
+        "wft-signal-file"
+      ],
+      "id": "wft-signal-file",
+      "rationale": "Herkenbare dossierfouten: ontbreken van bewijs als fraudebewijs behandelen, zelf een broncorrectie maken en te breed intern delen."
+    },
+    {
+      "path": [
+        "practice",
+        20
+      ],
+      "id": "m02-l1-q1",
+      "rationale": "De betaling gebruikt eerder opgebouwde middelen: ontsparen. Uit lopend inkomen besteden en opnieuw geld opbouwen beschrijven andere geldstromen. Dat een opleiding later nuttig kan zijn, maakt de betaling in deze indeling geen financiële belegging."
+    },
+    {
+      "path": [
+        "practice",
+        21
+      ],
+      "id": "m02-l1-q2",
+      "rationale": "Bij de geleverde arbeid hoort loon van onderneming naar huishouden. Consumptie gaat in de tegengestelde geldrichting; een aankoop van goederen is een andere prestatie dan arbeid."
+    },
+    {
+      "path": [
+        "practice",
+        22
+      ],
+      "id": "m02-l1-q3",
+      "rationale": "De ontvangst en terugbetalingsplicht ontstaan beide bij het aangaan en ontvangen van de lening. Daardoor stijgen bezittingen en schulden evenveel en verandert het nettovermogen niet. De eerste betaaldatum is niet het ontstaansmoment van de schuld."
+    },
+    {
+      "path": [
+        "practice",
+        23
+      ],
+      "id": "m02-l1-r1",
+      "rationale": "De aankoop van de oven vergroot de productiecapaciteit en is een investering in een productiemiddel. Hoe de bakker de oven betaalt is de financiering; dat volgt niet uit het aanschaffen zelf. Een oven is ook geen financieel vermogensrecht zoals een aandeel."
+    },
+    {
+      "path": [
+        "practice",
+        24
+      ],
+      "id": "m02-l1-r2",
+      "rationale": "Spaargeld is financiering met een verplichting aan de spaarder, geen eigen vermogen of opbrengst. Banken moeten liquiditeit bewaken, maar hoeven niet elke inleg volledig afzonderlijk in kas te laten staan. Balansfinanciering, eigen vermogen en inkomsten zijn verschillende begrippen."
+    },
+    {
+      "path": [
+        "practice",
+        27
+      ],
+      "id": "m02-l2-q3",
+      "rationale": "De vermogensstand is een foto; de begroting beschrijft inkomsten en uitgaven. Positieve bezittingen minus schulden garanderen geen maandinkomen of direct beschikbaar geld. Een tekort is een stroom en niet zonder meer een bestaande schuld."
+    },
+    {
+      "path": [
+        "practice",
+        30
+      ],
+      "id": "m02-l3-q1",
+      "rationale": "Een machtiging regelt vertegenwoordigingsbevoegdheid. Zij maakt Iris niet zelf rekeninghouder of eigenaar van het geld en geeft geen bevoegdheid buiten de vastgelegde reikwijdte."
+    },
+    {
+      "path": [
+        "practice",
+        31
+      ],
+      "id": "m02-l3-q2",
+      "rationale": "Sam en Noor geven zelf de betalingsopdracht. Verzekeraar en sportschool starten de inning als ontvanger. Het terugkerende karakter maakt een zelf ingestelde overboeking nog geen incasso."
+    },
+    {
+      "path": [
+        "practice",
+        32
+      ],
+      "id": "m02-l3-q3",
+      "rationale": "Een appwinkel of banklogo bewijst de vereiste toelating en passende toegang niet. Controleer de aanbieder, het doel en de route vóór toestemming; achteraf instellingen lezen kan betekenen dat al toegang is verleend."
+    },
+    {
+      "path": [
+        "practice",
+        33
+      ],
+      "id": "m02-l3-r1",
+      "rationale": "Beschikken tegenover de bank en onderlinge eigendom zijn verschillende verhoudingen. Een en/of-rekening geeft doorgaans zelfstandige bevoegdheid volgens de voorwaarden; zij stelt niet voor iedere storting de civiele eigendom vast."
+    },
+    {
+      "path": [
+        "practice",
+        34
+      ],
+      "id": "m02-l3-r2",
+      "rationale": "Controleer de bevoegdheid én de inhoud van de opdracht. Een periodieke overboeking kan ook maandelijks terugkomen. Het terugdraaien van een betaling beantwoordt niet de afzonderlijke vraag of de leverancier nog recht op betaling heeft."
+    },
+    {
+      "path": [
+        "practice",
+        35
+      ],
+      "id": "m02-l4-q1",
+      "rationale": "Het geld is al na vijf maanden nodig, terwijl opname dan contractueel is uitgesloten. Eerst die beschikbaarheid toetsen voorkomt dat een opbrengstberekening een onuitvoerbare aansluiting op het doel verhult. Een vaste rente maakt het geld niet eerder opneembaar."
+    },
+    {
+      "path": [
+        "practice",
+        36
+      ],
+      "id": "m02-l4-q2",
+      "rationale": "Variabel heeft betrekking op het percentage, dat volgens de voorwaarden kan wijzigen. Het is niet alleen een wisselend rentebedrag door saldoverandering. Zonder zo’n expliciete afspraak volgt het percentage ook niet automatisch of direct de ECB-rente."
+    },
+    {
+      "path": [
+        "practice",
+        37
+      ],
+      "id": "m02-l4-q3",
+      "rationale": "De productvorm alleen geeft nog geen recht op aftrek; daarvoor zijn voorwaarden en fiscale ruimte relevant. De blokkering en fiscale bestemming gelden niet alleen voor de rente. Je kunt de inleg daarom niet behandelen als vrij beschikbare buffer."
+    },
+    {
+      "path": [
+        "practice",
+        38
+      ],
+      "id": "m02-l4-r1",
+      "rationale": "Controleer de concrete handeling die de klant wil uitvoeren. Een naam of vergelijkbaar product bewijst de voorwaarden niet. Beëindiging en gedeeltelijke opname kunnen bovendien verschillende regels hebben."
+    },
+    {
+      "path": [
+        "practice",
+        39
+      ],
+      "id": "m02-l4-r2",
+      "rationale": "Depositogarantie beschermt kwalificerende tegoeden bij bankfalen binnen voorwaarden en grenzen. Zij compenseert geen inflatie, stelt de rente niet vast en indexeert de hoofdsom niet. Nominale bescherming en koopkracht zijn verschillende vragen."
+    },
+    {
+      "path": [
+        "practice",
+        42
+      ],
+      "id": "m02-l5-q3",
+      "rationale": "Vergelijk de groei van het saldo met die van de prijzen: 1,02 ÷ 1,04 is ongeveer 0,9808. De koopkracht daalt dus ongeveer 1,92%. Alleen de rente of alleen de inflatie gebruiken mist de andere verandering."
+    },
+    {
+      "path": [
+        "practice",
+        47
+      ],
+      "id": "m02-l6-q3",
+      "rationale": "Op 1 januari 2026 kan de kwalificerende tijdelijke bescherming maximaal €500.000 aanvullend zijn gedurende zes maanden. Verwar aanvullend niet met de totale standaardgrens en reken niet per rekening. Herkomst en overige voorwaarden blijven relevant."
+    },
+    {
+      "path": [
+        "practice",
+        49
+      ],
+      "id": "m02-l6-r2",
+      "rationale": "Vergunningstructuur en informatieblad bepalen welke regeling geldt. Nederlandse dienstverlening, een IBAN of inlogmiddel bewijzen geen Nederlandse depositogarantie. Ook andere EU-stelsels hanteren de geharmoniseerde standaardgrens."
+    },
+    {
+      "path": [
+        "modules",
+        1,
+        "checkpoint",
+        "quiz",
+        2
+      ],
+      "id": "m02-c3",
+      "rationale": "De leverancier begint de afschrijving op basis van een machtiging. Bij een overboeking geeft de betaler zelf de betalingsopdracht, eenmalig of periodiek. Alleen de maandelijkse frequentie is niet beslissend."
+    },
+    {
+      "path": [
+        "modules",
+        1,
+        "checkpoint",
+        "quiz",
+        5
+      ],
+      "id": "m02-c6",
+      "rationale": "De contractuele blokkering past niet bij de opnamedatum. Een aantrekkelijke opbrengst of rekenen over een kortere periode verandert de opnamevoorwaarde niet. Eerst moet het beschikbaarheidsknelpunt duidelijk zijn."
+    },
+    {
+      "path": [
+        "kit",
+        "wft-saving-dilemma"
+      ],
+      "id": "wft-saving-dilemma",
+      "rationale": "Alle alternatieven gaan over financiering van hetzelfde opleidingsdoel; verkeerde prioritering van eindrendement en een nieuwe leenverplichting vervangen merknaam en kale rentefocus."
+    },
+    {
+      "path": [
+        "practice",
+        50
+      ],
+      "id": "m03-l1-q1",
+      "rationale": "Een obligatie geeft een vordering op de uitgever met de afgesproken rente en aflossing. Een preferent aandeel blijft een eigendomsbelang met aandeelhoudersrechten; een calloptie geeft een kooprecht. De betalingsafspraak neemt het risico van wanbetaling niet weg."
+    },
+    {
+      "path": [
+        "practice",
+        51
+      ],
+      "id": "m03-l1-q2",
+      "rationale": "De putkoper heeft een verkooprecht en de callschrijver kan bij toewijzing een leveringsplicht hebben. De callkoper heeft juist een recht, geen afnameplicht op verzoek van de schrijver. De premie is de prijs van het recht en wordt bij niet-gebruik niet terugbetaald."
+    },
+    {
+      "path": [
+        "practice",
+        52
+      ],
+      "id": "m03-l1-q3",
+      "rationale": "Het beschreven recht betreft een aangewezen zaak en de opbrengst daarvan, met beheer door een ander en aangeboden geldrendement. Dat past bij een beleggingsobject. Een fondsdeelname of aandeel geeft een ander contractueel recht; alleen verwacht rendement maakt het nog geen aandeel."
+    },
+    {
+      "path": [
+        "practice",
+        53
+      ],
+      "id": "m03-l1-r1",
+      "rationale": "Het contract geeft een vordering op de onderneming. Geld gebruiken voor vastgoed vestigt geen eigendoms- of zekerheidsrecht op dat vastgoed. De afbeelding en financieringsbestemming vervangen daarvoor benodigde rechten en afspraken niet."
+    },
+    {
+      "path": [
+        "practice",
+        54
+      ],
+      "id": "m03-l1-r2",
+      "rationale": "Een gekocht optierecht kan waardeloos eindigen: de koper verliest de premie en kosten. Bij de ongedekte call ontstaat juist risico door een sterke koersstijging: de schrijver moet mogelijk duur inkopen om tegen de uitoefenprijs te leveren. De ontvangen premie begrenst dat verlies niet."
+    },
+    {
+      "path": [
+        "practice",
+        55
+      ],
+      "id": "m03-l2-q1",
+      "rationale": "De feiten beschrijven toegang en overdracht binnen een afgesproken kring: een besloten deelnamevorm. Zij vertellen niet of het fonds participaties op verzoek inkoopt. Open-end en closed-end moeten daarom afzonderlijk aan de inkoopvoorwaarden worden getoetst."
+    },
+    {
+      "path": [
+        "practice",
+        56
+      ],
+      "id": "m03-l2-q2",
+      "rationale": "Beurshandel tussen beleggers en inkoop door het fonds zijn verschillende mechanismen. Open-end kan zonder beursnotering; closed-end kan juist mét beursnotering. De notering verandert de terugkoopstructuur niet."
+    },
+    {
+      "path": [
+        "practice",
+        58
+      ],
+      "id": "m03-l2-r1",
+      "rationale": "Het fonds koopt hier volgens zijn voorwaarden op verzoek in. Dat wijst op open-end zonder dat een beursnotering of dagelijkse beschikbaarheid vereist is. De belegger moet de vastgelegde inkoopmomenten en verwerking wel kennen."
+    },
+    {
+      "path": [
+        "practice",
+        60
+      ],
+      "id": "m03-l3-q1",
+      "rationale": "Onder de gegeven aannames staat beschermd spaargeld vooraan. Een kredietwaardige staatsobligatie kent nog koers- en kredietrisico. Een breed aandelenfonds spreidt ondernemingsrisico, maar houdt aandelenmarktrisico; spreiding plaatst het niet vanzelf onder deze kortlopende staatsobligatie."
+    },
+    {
+      "path": [
+        "practice",
+        61
+      ],
+      "id": "m03-l3-q2",
+      "rationale": "Verschillende ondernemingen verkleinen de afhankelijkheid van één bedrijf, maar algemene marktrisico’s blijven. Fondsen kunnen overlappen. Meer tijd kan helpen schommelingen op te vangen, maar bepaalt niet vooraf de waarde op één concrete einddatum."
+    },
+    {
+      "path": [
+        "practice",
+        62
+      ],
+      "id": "m03-l3-q3",
+      "rationale": "Bereid zijn verlies te nemen is niet hetzelfde als het financieel kunnen dragen. De verplichte betaling en het ontbreken van aanvulruimte moeten eerst worden besproken. Een risicoprofiel of ondertekende instemming maakt die betaling niet haalbaar."
+    },
+    {
+      "path": [
+        "practice",
+        63
+      ],
+      "id": "m03-l3-r1",
+      "rationale": "De directe beperking is dat Milan niet tijdig over geld kan beschikken: liquiditeitsrisico. Koersrisico kan daarnaast bestaan, maar een koersdaling is hier niet vastgesteld. De casus beschrijft ook geen gemiste contractuele aflossing."
+    },
+    {
+      "path": [
+        "practice",
+        64
+      ],
+      "id": "m03-l3-r2",
+      "rationale": "Vergunning en toezicht geven geen garantie voor projectbetaling of vergoeding bij verlies. Een vaste renteafspraak helpt alleen wanneer de geldvrager betaalt. Ook een betalend project kan moeilijk tussentijds verkoopbaar zijn."
+    },
+    {
+      "path": [
+        "practice",
+        65
+      ],
+      "id": "m03-l4-q1",
+      "rationale": "De vaste coupon beweegt niet mee. Bij hogere marktrente worden de bestaande vaste betalingen minder aantrekkelijk, waardoor de marktprijs onder de gegeven aannames daalt. De koers, niet de couponafspraak, verwerkt die verandering."
+    },
+    {
+      "path": [
+        "practice",
+        67
+      ],
+      "id": "m03-l4-q3",
+      "rationale": "Nieuwe financiering en herfinanciering kunnen duurder worden. Daarnaast kunnen rentealternatieven aantrekkelijker worden. Bestaande vaste rente verandert niet automatisch. Een hoger vereist rendement verlaagt juist de huidige waarde van dezelfde toekomstige geldstromen."
+    },
+    {
+      "path": [
+        "practice",
+        68
+      ],
+      "id": "m03-l4-r1",
+      "rationale": "Bij lagere marktrente zijn bestaande vaste betalingen aantrekkelijker. De langere reeks toekomstige betalingen reageert doorgaans sterker. Gelijke kredietkwaliteit maakt de rentegevoeligheid niet gelijk; onder meer kasstromen en duration spelen mee."
+    },
+    {
+      "path": [
+        "practice",
+        74
+      ],
+      "id": "m03-l5-r2",
+      "rationale": "De €1.080 eindwaarde bevat het dividend én de fondskosten al. Het resultaat is dus €80 op €1.000: 8%. Het dividend optellen telt dubbel; aftrekken haalt een deel van het werkelijke resultaat weer weg."
+    },
+    {
+      "path": [
+        "practice",
+        76
+      ],
+      "id": "m03-l6-q2",
+      "rationale": "De persoonlijke aanbeveling is beleggingsadvies. Dat Milan beslist of hij die volgt hoort bij deze dienst. Execution only mist de persoonlijke aanbeveling; bij vermogensbeheer beslist de beheerder binnen het mandaat."
+    },
+    {
+      "path": [
+        "practice",
+        77
+      ],
+      "id": "m03-l6-q3",
+      "rationale": "De grens is al vastgesteld en Sam vraagt persoonlijk advies. Regel daarom een gerichte overdracht. Een voorlopige fondsaanbeveling kan zelf al advies zijn. Een brochure is informatie, maar handelt zijn persoonlijke adviesvraag niet af."
+    },
+    {
+      "path": [
+        "practice",
+        78
+      ],
+      "id": "m03-l6-r1",
+      "rationale": "Een passendheidstoets ziet hier op kennis en ervaring. Zij is geen persoonlijk pensioenadvies en beoordeelt niet het volledige doel, financiële draagkracht en geschiktheid. Een positieve uitslag vervangt zo’n bredere beoordeling niet."
+    },
+    {
+      "path": [
+        "practice",
+        79
+      ],
+      "id": "m03-l6-r2",
+      "rationale": "Bij beheer moet de zelfstandige beslisruimte duidelijk zijn. Kosten en beleggingsrisico blijven eveneens relevant. Professionele uitvoering verplaatst het koersverlies niet vanzelf naar de beheerder. Advies is ook geen zelfstandig handelsmandaat."
+    },
+    {
+      "path": [
+        "modules",
+        2,
+        "checkpoint",
+        "quiz",
+        1
+      ],
+      "id": "m03-c2",
+      "rationale": "De terugkoopstructuur wijst op closed-end; daarnaast kan er beurshandel zijn. Beurshandel is geen terugkoop door het fonds. Besloten deelname en overdracht zijn weer een ander onderscheid."
+    },
+    {
+      "path": [
+        "modules",
+        2,
+        "checkpoint",
+        "quiz",
+        3
+      ],
+      "id": "m03-c4",
+      "rationale": "Dezelfde aandelen bewegen ook mee wanneer ze in verschillende fondsen zitten. Het aantal fondsen of beheerders vermenigvuldigt de onderliggende ondernemingen niet. Kijk naar de daadwerkelijke overlap."
+    },
+    {
+      "path": [
+        "modules",
+        2,
+        "checkpoint",
+        "quiz",
+        4
+      ],
+      "id": "m03-c5",
+      "rationale": "De vaste betalingen zijn bij lagere marktrente relatief aantrekkelijker. Daarom stijgt de prijs onder de gegeven aannames; de coupon wordt niet opnieuw vastgesteld."
+    },
+    {
+      "path": [
+        "modules",
+        2,
+        "checkpoint",
+        "quiz",
+        7
+      ],
+      "id": "m03-c8",
+      "rationale": "Een standaardportefeuille aan een individuele klant koppelen kan al een persoonlijke aanbeveling zijn. Een brochure geeft algemene informatie maar lost deze adviesvraag niet op. Regel de bevoegde beoordeling en bewaak het vervolg."
+    },
+    {
+      "path": [
+        "kit",
+        "m03-l3-activity"
+      ],
+      "id": "m03-l3-activity",
+      "rationale": "Afleiders toetsen het verwarren van risicobereidheid met draagkracht en een contractuele einddatum met zekerheid over beschikbaar doelgeld."
+    },
+    {
+      "path": [
+        "kit",
+        "m03-l5-activity"
+      ],
+      "id": "m03-l5-activity",
+      "rationale": "Professioneel klinkende rekenwerkwijzen vervangen de expliciete opdracht een verlies zonder minteken op te schrijven; signaal, kostenverwerking en periode blijven de drie inhoudelijke fouten."
+    },
+    {
+      "path": [
+        "kit",
+        "m03-l6-activity"
+      ],
+      "id": "m03-l6-activity",
+      "rationale": "Afleiders betreffen te vroeg adviseren met latere controle en algemene informatie verwarren met een afgehandelde persoonlijke vraag."
+    },
+    {
+      "path": [
+        "practice",
+        82
+      ],
+      "id": "m04-l1-q3",
+      "rationale": "Een EVA-verwijzing vraagt de bevoegde inhoudelijke beoordeling volgens het incidentenprotocol. Zij is op zichzelf geen bewezen fraude of afgeronde afwijzingsgrond. Alleen een klantverklaring sluit de controle niet af; brede verspreiding buiten de aangewezen behandelaars is evenmin nodig."
+    },
+    {
+      "path": [
+        "practice",
+        83
+      ],
+      "id": "m04-l1-r1",
+      "rationale": "VIS en persoonsvergelijking beantwoorden verschillende verificatievragen. UBO-onderzoek gaat over uiteindelijke eigendom of zeggenschap en bewijst geen tekenbevoegdheid. Verkregen gegevens mogen niet zonder relevant doel naar andere dossiers worden overgenomen."
+    },
+    {
+      "path": [
+        "practice",
+        84
+      ],
+      "id": "m04-l1-r2",
+      "rationale": "Ook buiten BKR kan een lening bestaan. Onderzoek zowel het schuldrestant als de betalingsafspraken. Familieband maakt terugbetaling niet vrijwillig; alleen de kasstroom opnemen laat het vermogensoverzicht onvolledig."
+    },
+    {
+      "path": [
+        "practice",
+        85
+      ],
+      "id": "m04-l2-q1",
+      "rationale": "Een gebruikelijke dagelijkse aankoop betekent niet dat toestemming voor langdurig krediet mag worden verondersteld. Eigen loon of achteraf informeren vervangt de beoordeling van toestemming en vertegenwoordiging niet. Ook productacceptatie blijft een afzonderlijke vraag."
+    },
+    {
+      "path": [
+        "practice",
+        86
+      ],
+      "id": "m04-l2-q2",
+      "rationale": "Curatele en beschermingsbewind hebben verschillende reikwijdten. Bij bewind onderzoek je de bevoegdheid voor de onder bewind gestelde goederen; het maakt iemand niet algemeen handelingsonbekwaam en verleent op zichzelf geen beslisrol over medische behandeling. Een contactpersoon is geen wettelijke vertegenwoordiger door alleen die registratie."
+    },
+    {
+      "path": [
+        "practice",
+        87
+      ],
+      "id": "m04-l2-q3",
+      "rationale": "Aandelenbelang en UBO-status bewijzen geen zelfstandige tekenbevoegdheid. Ook achteraf informeren vervangt de vereiste gezamenlijke vertegenwoordiging niet. De gecontroleerde bevoegdheidsregeling moet vóór afronding worden nageleefd."
+    },
+    {
+      "path": [
+        "practice",
+        88
+      ],
+      "id": "m04-l2-r1",
+      "rationale": "Toestemming, medeschuldenaarschap en een volmacht zijn verschillende rechtshandelingen. Leg vast wat de partner werkelijk heeft gedaan. Zijn vereiste toestemming moet controleerbaar blijven, ook wanneer hij niet zelf leent."
+    },
+    {
+      "path": [
+        "practice",
+        89
+      ],
+      "id": "m04-l2-r2",
+      "rationale": "De gegeven volmacht dekt deze handeling van €8.000 niet. Kunstmatig splitsen of een paraaf zonder aangetoonde bevoegdheid lost dat niet op. Je kunt informatie verzamelen terwijl de juiste vertegenwoordiging of aangepaste volmacht wordt geregeld."
+    },
+    {
+      "path": [
+        "practice",
+        91
+      ],
+      "id": "m04-l3-q2",
+      "rationale": "Een onverklaarde afwijking in aangeleverde gegevens vraagt controle van de betrouwbaarheid. De andere gegevens zijn relevant voor betaalcapaciteit of buffers, maar wijzen op zichzelf niet op onbetrouwbare informatie. Ook de afwijking is nog geen bewezen fraude."
+    },
+    {
+      "path": [
+        "practice",
+        92
+      ],
+      "id": "m04-l3-q3",
+      "rationale": "Variabele rente kan de rentelast veranderen en illiquide vermogen kan tijdige betaling verhinderen. Vaste rente zet inkomen en andere uitgaven niet vast. Bij een vreemdevalutalening kan de waarde in de inkomensvaluta veranderen, ook bij dezelfde buitenlandse hoofdsom."
+    },
+    {
+      "path": [
+        "practice",
+        94
+      ],
+      "id": "m04-l3-r2",
+      "rationale": "Rentevormen die verschillend aanpassen kunnen de rentemarge raken; direct opvraagbare financiering tegenover langlopende uitzettingen geeft liquiditeitsrisico. Valutarisico gaat over wisselkoersen. Kredietrisico betreft niet het renteverschil, maar onder meer het niet nakomen door de kredietnemer."
+    },
+    {
+      "path": [
+        "practice",
+        96
+      ],
+      "id": "m04-l4-q2",
+      "rationale": "De gegeven eigendomsvoorbehoudsafspraak past bij huurkoop. Noor kan de auto gebruiken terwijl de verkoper nog eigenaar is. Eigendom direct bij aflevering, alleen gebruik met teruggeven en een losse geldlening beschrijven andere constructies."
+    },
+    {
+      "path": [
+        "practice",
+        97
+      ],
+      "id": "m04-l4-q3",
+      "rationale": "Bemiddeling verplaatst de eigen verantwoordelijkheid van de kredietaanbieder niet naar de winkel. De plaats van ondertekening bepaalt evenmin wie juridisch kredietgever is. Maak de rollen en het servicecontact kenbaar."
+    },
+    {
+      "path": [
+        "practice",
+        98
+      ],
+      "id": "m04-l4-r1",
+      "rationale": "Aflossing verlaagt de schuld maar schept geen contractueel opnamerecht. Een gelijk doel of termijnbedrag verandert de gegeven kredietvorm niet. Voor een nieuw krediet zijn een eigen afspraak en beoordeling nodig."
+    },
+    {
+      "path": [
+        "practice",
+        99
+      ],
+      "id": "m04-l4-r2",
+      "rationale": "Een maandbedrag is slechts een onderdeel van de vergelijking. Eigendom of teruggave, slotbetaling en beperkingen bepalen wat de klant ontvangt en nog moet betalen. Dezelfde looptijd maakt die uitkomsten niet gelijk."
+    },
+    {
+      "path": [
+        "practice",
+        101
+      ],
+      "id": "m04-l5-q2",
+      "rationale": "Een lagere termijn kan samengaan met meer termijnen en hogere totale kosten. Gelijke hoofdsom maakt de prijs niet gelijk. Zonder de klantsituatie te beoordelen bewijst ook een lagere maandtermijn geen verantwoorde betaalbaarheid."
+    },
+    {
+      "path": [
+        "practice",
+        102
+      ],
+      "id": "m04-l5-q3",
+      "rationale": "Tijdige informatie, juiste partijen en correcte invoer moeten voor de definitieve vastlegging kloppen. Een ontbindingsrecht is een afzonderlijke bescherming en vervangt de precontractuele informatieplicht niet."
+    },
+    {
+      "path": [
+        "practice",
+        104
+      ],
+      "id": "m04-l5-r2",
+      "rationale": "Tijdige ontbinding vraagt afwikkeling volgens de wettelijke regeling: ontvangen hoofdsom en de daarbij verschuldigde rente terugbetalen. Het is geen rentevrije schenking, geen ongewijzigde voortzetting van het schema en geen betaling van alle toekomstige contractrente."
+    },
+    {
+      "path": [
+        "practice",
+        105
+      ],
+      "id": "m04-l6-q1",
+      "rationale": "Eerst is inzicht nodig in het tekort en de urgente verplichtingen. Herfinanciering of termijnverlaging kan niet zonder dat beeld als oplossing worden gekozen. Vooraf aanvullen als toegangseis kan de klant juist van noodzakelijke hulp afhouden."
+    },
+    {
+      "path": [
+        "practice",
+        106
+      ],
+      "id": "m04-l6-q2",
+      "rationale": "Opeising vraagt de toepasselijke voorwaarden en beslag de juiste executoriale titel en bevoegdheid. Een incassobrief is die titel niet. Bij dit reguliere consumentenkrediet mogen naast de toegestane vertragingsvergoeding niet apart administratie- of incassokosten worden gestapeld."
+    },
+    {
+      "path": [
+        "practice",
+        107
+      ],
+      "id": "m04-l6-q3",
+      "rationale": "Een breed moratorium vraagt een rechterlijke beslissing op verzoek van de gemeente en kent voorwaarden. De periode kan maximaal zes maanden duren. Schuld vervalt niet; lopende vaste lasten moeten worden betaald. Schuldhulpintake geeft de hulpverlener niet zelf de rechterlijke bevoegdheid."
+    },
+    {
+      "path": [
+        "practice",
+        108
+      ],
+      "id": "m04-l6-r1",
+      "rationale": "De Wsnp is een rechterlijk traject met toelatingsvoorwaarden en verplichtingen tijdens de uitvoering. De standaardduur is geen algemene verjaringstermijn of automatisme na gemeentelijke hulp. Een minnelijke regeling kent eigen afspraken en is niet dezelfde wettelijke schone lei."
+    },
+    {
+      "path": [
+        "practice",
+        109
+      ],
+      "id": "m04-l6-r2",
+      "rationale": "Een regeling vraagt duidelijke afspraken met de schuldeiser. Voor de ondernemer kan de rechterlijke surseanceroute bij tijdelijke problemen relevant zijn; die is niet dezelfde route voor een particulier zonder onderneming. Uitstel heft de hoofdsom niet op."
+    },
+    {
+      "path": [
+        "modules",
+        3,
+        "checkpoint",
+        "quiz",
+        0
+      ],
+      "id": "m04-c1",
+      "rationale": "De documentstatus zegt nog niet dat de aanwezige persoon de rechtmatige houder is. Ook een kopie bewaren is geen vervanging van die verificatie. De controles hebben elk een eigen doel."
+    },
+    {
+      "path": [
+        "modules",
+        3,
+        "checkpoint",
+        "quiz",
+        1
+      ],
+      "id": "m04-c2",
+      "rationale": "De gecontroleerde vertegenwoordigingsregel geldt voor deze handeling. Alleen informeren of aandeelhoudersinstemming bewijst nog niet de vereiste gezamenlijke bevoegdheid. Een passende geldige volmacht kan afzonderlijk worden onderzocht."
+    },
+    {
+      "path": [
+        "modules",
+        3,
+        "checkpoint",
+        "quiz",
+        2
+      ],
+      "id": "m04-c3",
+      "rationale": "€1.200 per jaar is €100 per maand. Na de nieuwe termijn resteert €3.000 − €2.500 − €100 − €350 = €50. €150 vergeet de jaaruitgaven; €400 vergeet de nieuwe krediettermijn. Deze begrotingsuitkomst is nog geen acceptatiebesluit."
+    },
+    {
+      "path": [
+        "modules",
+        3,
+        "checkpoint",
+        "quiz",
+        3
+      ],
+      "id": "m04-c4",
+      "rationale": "De bank verstrekt een geldsom. De klant koopt daarmee zelf de auto. Voor huurkoop of operational lease zouden andere contractkenmerken over termijnen, gebruik en eigendom nodig zijn; het bestedingsdoel bepaalt die vorm niet."
+    },
+    {
+      "path": [
+        "modules",
+        3,
+        "checkpoint",
+        "quiz",
+        5
+      ],
+      "id": "m04-c6",
+      "rationale": "Bij dit krediet mogen aparte administratie- of incassokosten niet boven op de toegestane vertragingsvergoeding worden gestapeld. De algemene incassotabel, factuurnaam of aantoonbaar verricht werk omzeilt dat bijzondere regime niet."
+    },
+    {
+      "path": [
+        "modules",
+        3,
+        "checkpoint",
+        "quiz",
+        6
+      ],
+      "id": "m04-c7",
+      "rationale": "Surseance vraagt een rechterlijke beslissing en de aanvraag verloopt via een advocaat. De gemeente of ondernemer kan niet zelf zo’n beschikking afgeven. Of de voorwaarden zijn vervuld moet inhoudelijk worden onderzocht."
+    },
+    {
+      "path": [
+        "kit",
+        "m04-bevoegdheid-dilemma"
+      ],
+      "id": "m04-bevoegdheid-dilemma",
+      "rationale": "Contactpersoon versus vertegenwoordiger en administratieve hulp versus eigen klantbeslissing zijn realistische rolverwarringen; de verzonnen leeftijdsgrens verdwijnt."
+    },
+    {
+      "path": [
+        "kit",
+        "m04-overeenkomst-audit"
+      ],
+      "id": "m04-overeenkomst-audit",
+      "rationale": "De foutieve systeeminvoer ontstaat nu door versiebeheer in plaats van bewust misleidend verlagen; ontbinding wordt plausibel maar onjuist als herstel van te late informatie gebruikt."
+    },
+    {
+      "path": [
+        "kit",
+        "m04-schuldhulp-dilemma"
+      ],
+      "id": "m04-schuldhulp-dilemma",
+      "rationale": "Nieuwe financiering als eerste reflex en volledige zelfaanlevering als toegangseis zijn geloofwaardige maar onzorgvuldige vervolgstappen bij schaamte en achterstanden."
+    },
+    {
+      "path": [
+        "practice",
+        95
+      ],
+      "id": "m04-l4-q1",
+      "rationale": "Alle opties zijn nu kredietvormen met een productnaam. Rekening-courant, doorlopend en revolverend kaartkrediet toetsen de verwarring tussen een verstrekte hoofdsom aflossen en een kredietruimte opnieuw benutten; de uitzonderlijk lange chargecardomschrijving is verwijderd."
+    },
+    {
+      "path": [
+        "modules",
+        1,
+        "checkpoint",
+        "quiz",
+        3
+      ],
+      "id": "m02-c4",
+      "rationale": "De bedragen en sleutel blijven gelijk. Alle opties tonen nu centen, zodat alleen het correcte antwoord geen afwijkende precisie verraadt; de afleiders blijven eenvoudige rente en rente verwarren met eindsaldo."
+    },
+    {
+      "path": [
+        "practice",
+        110
+      ],
+      "id": "m05-l1-q1",
+      "rationale": "Alle alternatieven combineren dezelfde twee juridische rollen; verwisseling van zekerheidsrecht en geldstroom vervangt de ongerelateerde notaris/eigendomsafleiders."
+    },
+    {
+      "path": [
+        "practice",
+        111
+      ],
+      "id": "m05-l1-q2",
+      "rationale": "Parallelle alternatieven over rechtsgevolg, document en moment; veelvoorkomende verwarring tussen contract en goederenrechtelijke levering blijft inhoudelijk toetsbaar."
+    },
+    {
+      "path": [
+        "practice",
+        112
+      ],
+      "id": "m05-l1-q3",
+      "rationale": "Afleiders betreffen juridische hypotheekbegrippen en onderscheiden kredietfunctie, gedekte vorderingen en rang; aflosvorm en ontbrekend zekerheidsrecht verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        116
+      ],
+      "id": "m05-l2-q2",
+      "rationale": "Alle antwoorden berekenen nu hetzelfde gevraagde waarde-effect; aannames over kredietacceptatie en onmiddellijke uitvoering verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        119
+      ],
+      "id": "m05-l2-r2",
+      "rationale": "Plausibele bewijs- en waarderingsfouten vervangen “hoogste bedrag kiezen”; alle opties zijn concrete dossierstappen."
+    },
+    {
+      "path": [
+        "practice",
+        121
+      ],
+      "id": "m05-l3-q2",
+      "rationale": "De keuzes verschillen in timing en methode van dezelfde inkomenstoets, niet in absurde ontkenningen van kredietregels."
+    },
+    {
+      "path": [
+        "practice",
+        122
+      ],
+      "id": "m05-l3-q3",
+      "rationale": "Alle opties geven even concrete toetsuitleg; netto/bruto, bedrag/lasten en register/declaratie zijn de misvattingen."
+    },
+    {
+      "path": [
+        "practice",
+        124
+      ],
+      "id": "m05-l3-r2",
+      "rationale": "Alle alternatieven zijn conclusies uit dezelfde twee grensbedragen; afleider A blijft als voldoende-voorwaarde fout door aangescherpte vraag."
+    },
+    {
+      "path": [
+        "practice",
+        126
+      ],
+      "id": "m05-l4-q2",
+      "rationale": "Homogene bedragen toetsen termijn versus rente versus aflossing; inhoudelijk plausibele halve-termijnfout vervangt “schuld blijft gelijk”."
+    },
+    {
+      "path": [
+        "practice",
+        127
+      ],
+      "id": "m05-l4-q3",
+      "rationale": "Absoluut “nooit aftrek” vervangen door verwarring tussen renteherziening en verlies van overgangsrecht; alle opties behandelen aflossing of fiscale gevolgen."
+    },
+    {
+      "path": [
+        "practice",
+        129
+      ],
+      "id": "m05-l4-r2",
+      "rationale": "Alle antwoorden gaan over dezelfde schuld, beleggingswaarde en timing; onrealistische zekerheidsgarantie naar concretere verwarring over huidige en eindwaarde."
+    },
+    {
+      "path": [
+        "practice",
+        131
+      ],
+      "id": "m05-l5-q2",
+      "rationale": "Dezelfde tarief-/zekerheidsafweging in alle opties; de gezamenlijke marktkwalificatie staat in de vraag zodat een voorbehoud de sleutel niet verraadt."
+    },
+    {
+      "path": [
+        "practice",
+        132
+      ],
+      "id": "m05-l5-q3",
+      "rationale": "Kleur/merk en gegarandeerde voorspelling vervangen door relevante maar verkeerd gebruikte financiële grootheden."
+    },
+    {
+      "path": [
+        "practice",
+        134
+      ],
+      "id": "m05-l5-r2",
+      "rationale": "Vier servicegerichte handelingen; fout zit in te vroeg aanbevelen of eigen adviesrol aannemen, niet in klant afwijzen."
+    },
+    {
+      "path": [
+        "practice",
+        136
+      ],
+      "id": "m05-l6-q2",
+      "rationale": "De afleiders verwarren ieder één relevant gegeven met een toereikende grond of een beslisbevoegde partij."
+    },
+    {
+      "path": [
+        "practice",
+        137
+      ],
+      "id": "m05-l6-q3",
+      "rationale": "Energie-bestedingsvoorwaarde en samenloop met inkomenstoets vervangen karikaturale vrijstellingen; grenzen zelf blijven ongewijzigd."
+    },
+    {
+      "path": [
+        "practice",
+        139
+      ],
+      "id": "m05-l6-r2",
+      "rationale": "Alle alternatieven gebruiken echte bedragen uit de casus met verschillende toetslogica; administratieve vervalsing verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        140
+      ],
+      "id": "m06-l1-q1",
+      "rationale": "Onderscheid tussen verzekerde onzekerheid over uitkeringsmoment/premieduur, koopkrachtrisico van een vaste som en insolventierisico van de verzekeraar."
+    },
+    {
+      "path": [
+        "practice",
+        141
+      ],
+      "id": "m06-l1-q2",
+      "rationale": "Alle koppelingen zijn vergelijkbaar geformuleerd; onjuiste financiële functie van rechtsbijstand blijft een concrete misvatting zonder “automatisch”."
+    },
+    {
+      "path": [
+        "practice",
+        143
+      ],
+      "id": "m06-l1-r1",
+      "rationale": "Afleiders gebruiken echte risicogrootheden maar verwarren verwachting met maximale last of zetten de beoordeling in de verkeerde volgorde."
+    },
+    {
+      "path": [
+        "practice",
+        144
+      ],
+      "id": "m06-l1-r2",
+      "rationale": "Parallelle kenmerken; de afleider toetst verwarring met individueel sparen in plaats van een absurde premieterugbetalingsplicht."
+    },
+    {
+      "path": [
+        "practice",
+        145
+      ],
+      "id": "m06-l2-q1",
+      "rationale": "Drie uitkomsten van dezelfde schadeberekening; ongerelateerde optelling van historische premies verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        146
+      ],
+      "id": "m06-l2-q2",
+      "rationale": "Alle alternatieven zijn waardedefinities; “markt minus grond” is een realistische verfijning van de foutieve gelijkstelling aan verkoopwaarde."
+    },
+    {
+      "path": [
+        "practice",
+        148
+      ],
+      "id": "m06-l2-r1",
+      "rationale": "Alle afleiders betreffen gevolgen van een echte voortaxatie, niet de onwaarschijnlijke stelling dat een willekeurig bedrag een deskundigentaxatie is."
+    },
+    {
+      "path": [
+        "practice",
+        149
+      ],
+      "id": "m06-l2-r2",
+      "rationale": "Ongelijke formulering “is juist/nuttige correctie” weggehaald; alle vier zijn inhoudelijke polisregels met natura- en waarderingsmisvattingen."
+    },
+    {
+      "path": [
+        "practice",
+        150
+      ],
+      "id": "m06-l3-q1",
+      "rationale": "Plausibele maar onvolledige inventarisaties tegenover een controle van de drie belangen; automatische dubbele verzekering verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        151
+      ],
+      "id": "m06-l3-q2",
+      "rationale": "Alle alternatieven zijn concrete beoordelingsvragen; de afleider maakt een specifieke allrisk/slijtagefout."
+    },
+    {
+      "path": [
+        "practice",
+        153
+      ],
+      "id": "m06-l3-r1",
+      "rationale": "Eigendoms-/bevestigingsheuristieken vervangen ongerelateerde afleiders; de juiste route blijft onderzoek van huurdersbelang."
+    },
+    {
+      "path": [
+        "practice",
+        154
+      ],
+      "id": "m06-l3-r2",
+      "rationale": "Werkelijke actualiseringsmethoden worden vergeleken; de fout betreft gebruik van index/marktwaarde voor gewijzigde verzekerde belangen."
+    },
+    {
+      "path": [
+        "practice",
+        155
+      ],
+      "id": "m06-l4-q1",
+      "rationale": "Drie nauw verwante voertuigdekkingkeuzes in plaats van AVP en annulering; onderscheid casco-omvang en WA-limiet."
+    },
+    {
+      "path": [
+        "practice",
+        156
+      ],
+      "id": "m06-l4-q2",
+      "rationale": "De caravan-afleider is een specifieke afbakeningsfout; alle alternatieven beschrijven vergelijkbare controlehandelingen."
+    },
+    {
+      "path": [
+        "practice",
+        158
+      ],
+      "id": "m06-l4-r1",
+      "rationale": "Drie relevante reisverzekeringsfuncties vervangen inboedel en veranderde reiszin."
+    },
+    {
+      "path": [
+        "practice",
+        159
+      ],
+      "id": "m06-l4-r2",
+      "rationale": "Geloofwaardige verwarring tussen rubrieken, hulp en vervanging vervangt wereldwijde onbeperkte dekking."
+    },
+    {
+      "path": [
+        "practice",
+        160
+      ],
+      "id": "m06-l5-q1",
+      "rationale": "Drie verwante aansprakelijkheidsvormen, alle op hetzelfde abstractieniveau."
+    },
+    {
+      "path": [
+        "practice",
+        161
+      ],
+      "id": "m06-l5-q2",
+      "rationale": "De onjuiste koppeling tussen claimafhandeling en juridische aansprakelijkheid is concreter dan elke ontvangen rekening als bewijs zien."
+    },
+    {
+      "path": [
+        "practice",
+        162
+      ],
+      "id": "m06-l5-q3",
+      "rationale": "Alle alternatieven verdelen aansprakelijkheid tussen dezelfde personen; leeftijdsgrens en schuld-/risicoaansprakelijkheid zijn de echte verwarringen."
+    },
+    {
+      "path": [
+        "practice",
+        163
+      ],
+      "id": "m06-l5-r1",
+      "rationale": "Drie zakelijke productfuncties met reële verwarringskans; privé-inboedel en WAM verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        164
+      ],
+      "id": "m06-l5-r2",
+      "rationale": "Leeftijdsregime, disculpatie en verzekeringsplicht zijn nu de concrete keuzen, in vergelijkbare formulering."
+    },
+    {
+      "path": [
+        "practice",
+        165
+      ],
+      "id": "m06-l6-q1",
+      "rationale": "Drie geloofwaardige ingangsdata voor dezelfde verplichting; geen algemeen vrijstellingspraatje."
+    },
+    {
+      "path": [
+        "practice",
+        166
+      ],
+      "id": "m06-l6-q2",
+      "rationale": "Alle uitspraken beschrijven reikwijdte van WAM en eigen schade; de onjuiste optie bevat geen “altijd volledig”-cue."
+    },
+    {
+      "path": [
+        "practice",
+        167
+      ],
+      "id": "m06-l6-q3",
+      "rationale": "Drie verschillende rechtsgevolgen van dezelfde naregeling; onbeperkte casco/pechhulp-afleider verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        168
+      ],
+      "id": "m06-l6-r1",
+      "rationale": "Alle opties betreffen onderbouwing van dezelfde claim; verkeerde bewijsfunctie vervangt fietsers en gegarandeerde krasdekking."
+    },
+    {
+      "path": [
+        "practice",
+        169
+      ],
+      "id": "m06-l6-r2",
+      "rationale": "De fout is het samenvoegen van twee juridische verhoudingen; geen absurde “iedere betaling altijd” formulering."
+    },
+    {
+      "path": [
+        "practice",
+        170
+      ],
+      "id": "m06-l7-q1",
+      "rationale": "Hoedanigheid en productfunctie vormen de afleiders; motorrijtuigenrecht verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        171
+      ],
+      "id": "m06-l7-q2",
+      "rationale": "Een concrete tijdlijnfout vervangt de irreële garantie dat iedere rechtszaak wordt gewonnen."
+    },
+    {
+      "path": [
+        "practice",
+        173
+      ],
+      "id": "m06-l7-r1",
+      "rationale": "Plausibele verkeerde hoedanigheid en onjuiste volgorde vervangen de betaling uit AVP."
+    },
+    {
+      "path": [
+        "practice",
+        174
+      ],
+      "id": "m06-l7-r2",
+      "rationale": "Vier opties behandelen dezelfde drempel/keuze-samenloop zonder het juiste antwoord met exclusieve caveats op te blazen."
+    },
+    {
+      "path": [
+        "practice",
+        176
+      ],
+      "id": "m06-l8-q2",
+      "rationale": "Verwarring tussen portefeuillegrootte, correlatie en individuele schade vervangt exacte jaargarantie en volledig onafhankelijke buurgebouwen."
+    },
+    {
+      "path": [
+        "practice",
+        177
+      ],
+      "id": "m06-l8-q3",
+      "rationale": "Drie inhoudelijk verwante balansfuncties in plaats van vrije winst en overbodige informatie."
+    },
+    {
+      "path": [
+        "practice",
+        178
+      ],
+      "id": "m06-l8-r1",
+      "rationale": "Alternatieven verwarren echt bestaande beschermingsinstrumenten en hun boekhoudkundige functie, zonder winstkarikatuur."
+    },
+    {
+      "path": [
+        "practice",
+        179
+      ],
+      "id": "m06-l8-r2",
+      "rationale": "Uitvoering van aanvullend pensioen onderscheiden van uitvoering van de wettelijke AOW door de SVB; administreren, beleggen en uitkeren als samenhangende fondstaken."
+    },
+    {
+      "path": [
+        "practice",
+        180
+      ],
+      "id": "m07-l1-q1",
+      "rationale": "Alle alternatieven behandelen voortzetting van dezelfde verzekering; nationaliteit en onmiddellijke AOW-uitkering vervangen door arbeids-/woonkringverwarring."
+    },
+    {
+      "path": [
+        "practice",
+        181
+      ],
+      "id": "m07-l1-q2",
+      "rationale": "Vier homogene stelselindelingen met herkenbare kring-/financieringsverwarring."
+    },
+    {
+      "path": [
+        "practice",
+        182
+      ],
+      "id": "m07-l1-q3",
+      "rationale": "Professioneel denkbare maar verkeerde instanties/volgordes vervangen de extreme volledige vrijstelling en WAM-beloften."
+    },
+    {
+      "path": [
+        "practice",
+        183
+      ],
+      "id": "m07-l1-r1",
+      "rationale": "Alle opties zijn werkelijke sociale verzekeringen; het onderscheid volks-/werknemersverzekering wordt inhoudelijk getoetst."
+    },
+    {
+      "path": [
+        "practice",
+        184
+      ],
+      "id": "m07-l1-r2",
+      "rationale": "Vier parallelle stelselclassificaties met financiering als verkeerde afleidingsregel."
+    },
+    {
+      "path": [
+        "practice",
+        185
+      ],
+      "id": "m07-l2-q1",
+      "rationale": "Vier echte zorgloketten vervangen UWV, pensioenfonds en AOW."
+    },
+    {
+      "path": [
+        "practice",
+        186
+      ],
+      "id": "m07-l2-q2",
+      "rationale": "Alle alternatieven zijn bevoegde zorginstanties met een andere taak; geen adviseur of werkgever als absurde beslisser."
+    },
+    {
+      "path": [
+        "practice",
+        187
+      ],
+      "id": "m07-l2-q3",
+      "rationale": "Werkelijke leeftijd-/locatieheuristieken vervangen de aanvullende-polisafleider en absolute Wlz-uitsluiting."
+    },
+    {
+      "path": [
+        "practice",
+        188
+      ],
+      "id": "m07-l2-r1",
+      "rationale": "Vier plausibele dossierconversieroutes; nieuwe AWBZ-polis en pensioenfonds verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        189
+      ],
+      "id": "m07-l2-r2",
+      "rationale": "Alle opties verklaren samenloop van dezelfde zorgvragen; ongerelateerde ziekenhuis/particuliere claims verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        190
+      ],
+      "id": "m07-l3-q1",
+      "rationale": "Vier combinaties van basis/aanvullende acceptatie zonder leeftijds- of overbodige-basispolisafleider."
+    },
+    {
+      "path": [
+        "practice",
+        192
+      ],
+      "id": "m07-l3-q3",
+      "rationale": "De financierings- en verwijzingsmisvattingen blijven concreet, zonder “precies hetzelfde bedrag” of “alle vervolgzorg”."
+    },
+    {
+      "path": [
+        "practice",
+        194
+      ],
+      "id": "m07-l3-r2",
+      "rationale": "Vier relevante dekkingscontroles met verkeerde beslisregels; afstand en ongevallenverzekering verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        196
+      ],
+      "id": "m07-l4-q2",
+      "rationale": "Vier werkelijke arbeidsongeschiktheidsregelingen; de duurzaamheid is in de casus expliciet gemaakt omdat een geringe herstelkans op zichzelf IVA niet uitsluit."
+    },
+    {
+      "path": [
+        "practice",
+        197
+      ],
+      "id": "m07-l4-q3",
+      "rationale": "Dekking van omzet en verloop van echte WW-percentages zijn de afleiders; geen 100%-loonbelofte."
+    },
+    {
+      "path": [
+        "practice",
+        199
+      ],
+      "id": "m07-l4-r2",
+      "rationale": "Vier geloofwaardige stelsels van aanvulling; nul loon, volledige betaling en zorgverzekeraar verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        200
+      ],
+      "id": "m07-l5-q1",
+      "rationale": "Vier inhoudelijk belangrijke AOV-kenmerken; digitale polis, incassodatum en merknaam verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        201
+      ],
+      "id": "m07-l5-q2",
+      "rationale": "Onderwerp versus uitkeringsgrondslag is in alle alternatieven het onderscheid; absoluut kapitaal ineens verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        203
+      ],
+      "id": "m07-l5-r1",
+      "rationale": "Vier nabije inkomens-/invaliditeitsdekkingen; zorg en inboedel vervangen door reële WIA-aanvullingen."
+    },
+    {
+      "path": [
+        "practice",
+        206
+      ],
+      "id": "m07-l6-q2",
+      "rationale": "Vier verklaringen van risicoverdeling bij een termijnuitkering; geen verdwijning van levensuitgaven."
+    },
+    {
+      "path": [
+        "practice",
+        207
+      ],
+      "id": "m07-l6-q3",
+      "rationale": "Productstatus versus persoonlijke fiscale ruimte en beheer versus risico-overdracht zijn de concrete afleiders."
+    },
+    {
+      "path": [
+        "practice",
+        209
+      ],
+      "id": "m07-l6-r2",
+      "rationale": "Vier mogelijke betalingsconstructies rond hetzelfde kapitaal; automatische verdubbeling en juridische onmogelijkheid verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        210
+      ],
+      "id": "m07-l7-q1",
+      "rationale": "Alle opties toetsen echte Anw-voorwaarden en hun samenhang; AOW en ORV-omzetting verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        212
+      ],
+      "id": "m07-l7-q3",
+      "rationale": "Risicodekking versus opbouw en uitvaartkosten versus inkomensgat vervangen onbeperkte automatische voortzetting."
+    },
+    {
+      "path": [
+        "practice",
+        213
+      ],
+      "id": "m07-l7-r1",
+      "rationale": "Vier verwarringen over duur, bedrag en afloopprestatie; onmogelijke einddatum en alle premie terug verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        214
+      ],
+      "id": "m07-l7-r2",
+      "rationale": "Alle vragen zijn financiële inventarisatievragen; het onderscheid is welke grootheid de genoemde inkomensbehoefte verheldert."
+    },
+    {
+      "path": [
+        "practice",
+        215
+      ],
+      "id": "m07-l8-q1",
+      "rationale": "Vier pensioengrondslagen vervangen ORV, bankspaarrekening en WAO."
+    },
+    {
+      "path": [
+        "practice",
+        217
+      ],
+      "id": "m07-l8-q3",
+      "rationale": "Vergelijkbare uitspraken over echte kenmerken; het juiste antwoord is niet het enige met een product- en risicovoorbehoud."
+    },
+    {
+      "path": [
+        "practice",
+        219
+      ],
+      "id": "m07-l8-r2",
+      "rationale": "Drie plausibele maar onjuiste omzettingsregels vervangen vervallen pensioen, 2040 en vrije opname."
+    },
+    {
+      "path": [
+        "practice",
+        220
+      ],
+      "id": "m07-l9-q1",
+      "rationale": "Vier pensioenfondstypen, in plaats van SVB en zorgverzekeraar."
+    },
+    {
+      "path": [
+        "practice",
+        221
+      ],
+      "id": "m07-l9-q2",
+      "rationale": "De onjuiste opties verwarren bestuurlijke/administratieve bundeling met vermogensgemeenschap; geen automatische verliesgarantie."
+    },
+    {
+      "path": [
+        "practice",
+        222
+      ],
+      "id": "m07-l9-q3",
+      "rationale": "Vier professionele uitvoeringsmodellen; vrij opneembare rekening en AOW-afleider verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        223
+      ],
+      "id": "m07-l9-r1",
+      "rationale": "Vergelijkbare toelatings-/vrijstellingsregels; “mailtje beëindigt verplichting” en één-onderneming-afleider verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        224
+      ],
+      "id": "m07-l9-r2",
+      "rationale": "Drie relevante garantie-/inflatiemishandelingen in plaats van leeftijd en algemene instemming."
+    },
+    {
+      "path": [
+        "practice",
+        225
+      ],
+      "id": "m08-l1-q1",
+      "rationale": "Parallelle rolcombinaties voor dezelfde personen; losse en evident onvolledige beschrijvingen verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        226
+      ],
+      "id": "m08-l1-q2",
+      "rationale": "Vijf parallelle documentfuncties; het onderscheid betreft afzender en rechtsgevolg, zonder garanties of “automatisch”."
+    },
+    {
+      "path": [
+        "practice",
+        227
+      ],
+      "id": "m08-l1-q3",
+      "rationale": "Alle opties zijn werkelijke dossiercontroles maar alleen één controleert instemming met het gewijzigde aanbod."
+    },
+    {
+      "path": [
+        "practice",
+        228
+      ],
+      "id": "m08-l1-r1",
+      "rationale": "Vier gevolgen voor de contractuele bevoegdheid; ongerelateerde wijziging van de verzekerde verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        229
+      ],
+      "id": "m08-l1-r2",
+      "rationale": "Alle antwoorden zijn vergelijkbare data; verklarende cues bij twee afleiders en de ongerelateerde schademeldingsdatum verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        230
+      ],
+      "id": "m08-l2-q1",
+      "rationale": "Alle alternatieven behandelen scope, periode en status van dezelfde voorlopige toezegging."
+    },
+    {
+      "path": [
+        "practice",
+        231
+      ],
+      "id": "m08-l2-q2",
+      "rationale": "Reële verwarring tussen bevoegdheden/documentstatus vervangt “iedere bemiddelaar elke verzekeraar” en online nooit uitstel."
+    },
+    {
+      "path": [
+        "practice",
+        232
+      ],
+      "id": "m08-l2-q3",
+      "rationale": "Vier professioneel gebruikelijke dossierstatussen; afwijzing en onbeperkte dekking vervangen."
+    },
+    {
+      "path": [
+        "practice",
+        233
+      ],
+      "id": "m08-l2-r1",
+      "rationale": "Plausibele dossier-/timingkeuzes met te vroege aanname of te late actie; vervalsing van ingangsdatum verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        234
+      ],
+      "id": "m08-l2-r2",
+      "rationale": "Alle opties lijken op gebruikelijke administratieve routes; fout zit in bevoegdheid en volgorde in plaats van vervalste stukken."
+    },
+    {
+      "path": [
+        "practice",
+        235
+      ],
+      "id": "m08-l3-q1",
+      "rationale": "Vier concrete interpretaties van de aanvraagvraag; open plek en verwijderen van verzekeraar vervangen."
+    },
+    {
+      "path": [
+        "practice",
+        237
+      ],
+      "id": "m08-l3-q3",
+      "rationale": "Alle opties betreffen taak of gevolg van registratie; de fout is bewijskracht of beslisbevoegdheid, niet bindende universele premie."
+    },
+    {
+      "path": [
+        "practice",
+        238
+      ],
+      "id": "m08-l3-r1",
+      "rationale": "Werkelijke gevolgen van mededelingsplichtschending worden onderscheiden; willekeurige 50% en alle-premies-als-schade-afleiders verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        239
+      ],
+      "id": "m08-l3-r2",
+      "rationale": "Het evidente privacyverzoek is naar gedeelde context verplaatst; de antwoorden toetsen nu de werkelijke correctieprocedure."
+    },
+    {
+      "path": [
+        "practice",
+        240
+      ],
+      "id": "m08-l4-q1",
+      "rationale": "Vier afbakeningsmethoden binnen hetzelfde causaal verband; irrelevante factuurdatum en absolute eigen-gebrekregel verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        241
+      ],
+      "id": "m08-l4-q2",
+      "rationale": "Alle alternatieven leggen een juridische maatstaf uit; onderzoek overslaan en iedere handeling-absolute vervangen door concrete kwalificatiefouten."
+    },
+    {
+      "path": [
+        "practice",
+        243
+      ],
+      "id": "m08-l4-r1",
+      "rationale": "Identiteit, strafrecht, aansprakelijkheid en eigen polis zijn nabije juridische routes; merkauto en aantal verzekeringen verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        244
+      ],
+      "id": "m08-l4-r2",
+      "rationale": "Vier serieuze causaliteitsmethoden; de fouten zijn temporeel verband, ouderdom als bewijs en ongefundeerde verdeling."
+    },
+    {
+      "path": [
+        "practice",
+        246
+      ],
+      "id": "m08-l5-q2",
+      "rationale": "Plausibele maar onjuiste verdeel-/volgorderegels vervangen verzwijgen voor dubbele betaling en vervallen van alle dekking."
+    },
+    {
+      "path": [
+        "practice",
+        247
+      ],
+      "id": "m08-l5-q3",
+      "rationale": "Vier rekenuitkomsten met som/schade en omgekeerde onderverzekeringslogica; winstbonus en volledige afwijzing verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        251
+      ],
+      "id": "m08-l6-q2",
+      "rationale": "Een plausibele fiscale-identificatiefout vervangt de medische voorgeschiedenis; de juiste gegevens zijn vergelijkbaar compact geformuleerd."
+    },
+    {
+      "path": [
+        "practice",
+        252
+      ],
+      "id": "m08-l6-q3",
+      "rationale": "Homogene bedragen toetsen het scheiden van risico, kosten en opbouw; belasting en verplichte opbouw bij alle polissen verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        255
+      ],
+      "id": "m08-l7-q1",
+      "rationale": "Vier nabijgelegen telmomenten; de absurde vaste 30-aprildatum is vervangen."
+    },
+    {
+      "path": [
+        "practice",
+        256
+      ],
+      "id": "m08-l7-q2",
+      "rationale": "De ene afleider is nu de veelvoorkomende verzending/ontvangstfout; alle controles zijn relevant en parallel."
+    },
+    {
+      "path": [
+        "practice",
+        257
+      ],
+      "id": "m08-l7-q3",
+      "rationale": "Vier reële ingangsmodellen; de verkeerde toepassing van vervolgpremieregels is de centrale afleider."
+    },
+    {
+      "path": [
+        "practice",
+        258
+      ],
+      "id": "m08-l7-r1",
+      "rationale": "Homogene termijnen toetsen juist het relevante kalender-/productverschil."
+    },
+    {
+      "path": [
+        "practice",
+        259
+      ],
+      "id": "m08-l7-r2",
+      "rationale": "Vier interpretaties van betaling en herstel; datumvervalsing en nooit-herleven verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        260
+      ],
+      "id": "m08-l8-q1",
+      "rationale": "Alle alternatieven zijn specifieke reacties op het gewijzigde risico; maandbetaling en eerste-ziekteverval verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        261
+      ],
+      "id": "m08-l8-q2",
+      "rationale": "De afleiders zijn concrete onjuiste conclusies uit een echte clausule of maandpremie, zonder zonder-reden/iedere-claim-absolute."
+    },
+    {
+      "path": [
+        "practice",
+        263
+      ],
+      "id": "m08-l8-r1",
+      "rationale": "Alle opties zijn korte juridische restitutiesituaties; de juiste antwoorden dragen niet als enige uitvoerige voorbehouden."
+    },
+    {
+      "path": [
+        "practice",
+        264
+      ],
+      "id": "m08-l8-r2",
+      "rationale": "Alle alternatieven beschrijven afbakening tussen dezelfde twee polissen; stoppen met premie betalen en universele directe opzegging verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        265
+      ],
+      "id": "m08-l9-q1",
+      "rationale": "Een plausibele maar te vroege uitkeringsindicatie vervangt een volledige ongecontroleerde uitkeringsbelofte."
+    },
+    {
+      "path": [
+        "practice",
+        267
+      ],
+      "id": "m08-l9-q3",
+      "rationale": "Een herleidbaar correctiespoor onderscheiden van overschrijven, een losse notitie zonder actuele status en verwijderen van de oorspronkelijke melding na beoordelaarsgoedkeuring."
+    },
+    {
+      "path": [
+        "practice",
+        268
+      ],
+      "id": "m08-l9-r1",
+      "rationale": "Vier herkenbare mutatie-/instemmingsroutes; willekeurige nieuwe naam en algemeen ongeldige verzekeringen verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        269
+      ],
+      "id": "m08-l9-r2",
+      "rationale": "Premiebetaler, erfgenaam en begunstigde zijn plausibele naburige rollen; eerste beller en alle rekeningen sluiten verwijderd."
+    },
+    {
+      "path": [
+        "modules",
+        4,
+        "checkpoint",
+        "quiz",
+        0
+      ],
+      "id": "m05-cp-q1",
+      "rationale": "Alle opties betreffen de verhouding tussen krediet en zekerheid; rente/eigendoms-onzin vervangen door heropname, royement en aanvullende inschrijving."
+    },
+    {
+      "path": [
+        "modules",
+        4,
+        "checkpoint",
+        "quiz",
+        1
+      ],
+      "id": "m05-cp-q2",
+      "rationale": "Vier echte transactiemomenten; allemaal plausibele verwarringen rond eigendomsoverdracht."
+    },
+    {
+      "path": [
+        "modules",
+        4,
+        "checkpoint",
+        "quiz",
+        2
+      ],
+      "id": "m05-cp-q3",
+      "rationale": "De nulafleider vervangen door een foutieve gewogen combinatie; alle antwoorden blijven realistische middelenverschillen."
+    },
+    {
+      "path": [
+        "modules",
+        4,
+        "checkpoint",
+        "quiz",
+        3
+      ],
+      "id": "m05-cp-q4",
+      "rationale": "Jaareenheid- en volgordefouten leveren plausibele maandbedragen op; extreme bedragen uit onvergelijkbare perioden verwijderd."
+    },
+    {
+      "path": [
+        "modules",
+        4,
+        "checkpoint",
+        "quiz",
+        4
+      ],
+      "id": "m05-cp-q5",
+      "rationale": "Alle opties beschrijven exact dezelfde twee componenten, met lineair/annuïtair en gelijke-termijnverwarring als afleiders."
+    },
+    {
+      "path": [
+        "modules",
+        4,
+        "checkpoint",
+        "quiz",
+        5
+      ],
+      "id": "m05-cp-q6",
+      "rationale": "Voorbehoud voor marktverschillen geldt vooraf voor alle opties; alternatieven verschillen in prijs, renterisico en looptijd."
+    },
+    {
+      "path": [
+        "modules",
+        4,
+        "checkpoint",
+        "quiz",
+        6
+      ],
+      "id": "m05-cp-q7",
+      "rationale": "Parallelle combinaties van grondslag, frequentie en grens vervangen ongerelateerde NHG-beloften."
+    },
+    {
+      "path": [
+        "modules",
+        4,
+        "checkpoint",
+        "quiz",
+        7
+      ],
+      "id": "m05-cp-q8",
+      "rationale": "Vier professioneel herkenbare vervolgstappen; toets gaat nu over volgorde en regie, niet over grove onzorgvuldigheid."
+    },
+    {
+      "path": [
+        "kit",
+        "m05-l2-waarde-fouten"
+      ],
+      "id": "m05-l2-waarde-fouten",
+      "rationale": "Onjuiste regels berusten op twee reële rekenfouten: kosten gelijkstellen aan waarde en doelgebonden verruiming gebruiken voor algemene aankoopkosten."
+    },
+    {
+      "path": [
+        "kit",
+        "m05-l3-inkomen-stappen"
+      ],
+      "id": "m05-l3-inkomen-stappen",
+      "rationale": "De voorgeschreven jaar-naar-maandroute is nu expliciet; een wiskundig gelijkwaardige alternatieve volgorde wordt niet onbedoeld als algemeen onjuist voorgesteld."
+    },
+    {
+      "path": [
+        "kit",
+        "m05-l5-rente-dilemma"
+      ],
+      "id": "m05-l5-rente-dilemma",
+      "rationale": "Alternatieven tonen begrijpelijke servicekeuzes met te vroege aanbeveling of onvoldoende overdracht; geen absurde “voor iedereen beter”-optie."
+    },
+    {
+      "path": [
+        "kit",
+        "m05-l6-nhg-dilemma"
+      ],
+      "id": "m05-l6-nhg-dilemma",
+      "rationale": "Afleiders zijn te vroege maatregelen in een herkenbare hulpverleningsroute, in plaats van onvoorwaardelijke uitkering of volledige ontkenning van NHG-hulp."
+    },
+    {
+      "path": [
+        "modules",
+        5,
+        "checkpoint",
+        "quiz",
+        0
+      ],
+      "id": "m06-c1",
+      "rationale": "Diensten/abonnement/onzeker risico zijn de relevante grenzen; onvoorwaardelijke schenking verwijderd."
+    },
+    {
+      "path": [
+        "modules",
+        5,
+        "checkpoint",
+        "quiz",
+        1
+      ],
+      "id": "m06-c2",
+      "rationale": "Schade, som en sparen als drie verwante financiële principes; terugstorten van premie verwijderd."
+    },
+    {
+      "path": [
+        "modules",
+        5,
+        "checkpoint",
+        "quiz",
+        2
+      ],
+      "id": "m06-c3",
+      "rationale": "Drie echte waarderingsredeneringen; de beste optie mist een antwoord-only uitweiding."
+    },
+    {
+      "path": [
+        "modules",
+        5,
+        "checkpoint",
+        "quiz",
+        3
+      ],
+      "id": "m06-c4",
+      "rationale": "Reële afbakeningen van dezelfde drie objecten vervangen alle-inboedel en grondwaarde."
+    },
+    {
+      "path": [
+        "modules",
+        5,
+        "checkpoint",
+        "quiz",
+        4
+      ],
+      "id": "m06-c5",
+      "rationale": "Homogene zakelijke productkeuze in plaats van privédekking en WAM."
+    },
+    {
+      "path": [
+        "modules",
+        5,
+        "checkpoint",
+        "quiz",
+        5
+      ],
+      "id": "m06-c6",
+      "rationale": "De afleiders verwarren juridische aanspraak, aansprakelijkheid en bewijs, op hetzelfde abstractieniveau."
+    },
+    {
+      "path": [
+        "modules",
+        5,
+        "checkpoint",
+        "quiz",
+        6
+      ],
+      "id": "m06-c7",
+      "rationale": "Dezelfde structuur in alle opties met één betekenisvolle fout per afleider; niet drie karikaturale omwisselingen tegelijk."
+    },
+    {
+      "path": [
+        "modules",
+        5,
+        "checkpoint",
+        "quiz",
+        7
+      ],
+      "id": "m06-c8",
+      "rationale": "Rekenfout en betekenisfout zijn afzonderlijk plausibel; geen enorme bedragen of gegarandeerde nulrisico-afleiders."
+    },
+    {
+      "path": [
+        "modules",
+        5,
+        "checkpoint",
+        "quiz",
+        8
+      ],
+      "id": "m06-c9",
+      "rationale": "Drie concrete portefeuilleredeneringen; absoluut onafhankelijke schades en vrije winst verwijderd."
+    },
+    {
+      "path": [
+        "modules",
+        5,
+        "checkpoint",
+        "quiz",
+        9
+      ],
+      "id": "m06-c10",
+      "rationale": "Alternatieven verwarren verschillende pensioenuitvoerders, zonder auto- of gegarandeerde-rendementsafleiders."
+    },
+    {
+      "path": [
+        "kit",
+        "m06-l3-activity"
+      ],
+      "id": "m06-l3-activity",
+      "rationale": "Alle opties lijken servicegericht; de fouten zitten in classificatie of de volgorde van inventariseren en productaanvraag."
+    },
+    {
+      "path": [
+        "kit",
+        "m06-l5-activity"
+      ],
+      "id": "m06-l5-activity",
+      "rationale": "Onjuiste regels gebruiken realistische uitzonderingsredeneringen; “automatisch alle betaalde werk” en algemene absolute ontkenning verwijderd."
+    },
+    {
+      "path": [
+        "kit",
+        "m06-l6-activity"
+      ],
+      "id": "m06-l6-activity",
+      "rationale": "Drie concrete polis-ingangsstrategieën; twee foutieve tijdsankers vervangen evidente stilstandvrijstelling en casco-belofte."
+    },
+    {
+      "path": [
+        "kit",
+        "m06-l7-activity"
+      ],
+      "id": "m06-l7-activity",
+      "rationale": "De beoordelingsroute wordt als voorgeschreven oefenroute benoemd; de onderlinge afhankelijkheid van feiten, poliscontrole en overdracht is expliciet."
+    },
+    {
+      "path": [
+        "modules",
+        6,
+        "checkpoint",
+        "quiz",
+        0
+      ],
+      "id": "m07-cp-q1",
+      "rationale": "Alle alternatieven gaan over reële vervolgmechanismen van ontheffing; geen algemene vrijwaring van alles."
+    },
+    {
+      "path": [
+        "modules",
+        6,
+        "checkpoint",
+        "quiz",
+        1
+      ],
+      "id": "m07-cp-q2",
+      "rationale": "Vier relevante zorginstanties in identieke grammaticale vorm."
+    },
+    {
+      "path": [
+        "modules",
+        6,
+        "checkpoint",
+        "quiz",
+        3
+      ],
+      "id": "m07-cp-q4",
+      "rationale": "Combinaties van percentage en regeling toetsen dezelfde berekening; geen zorgverzekeraar of automatische IVA enkel door tijd."
+    },
+    {
+      "path": [
+        "modules",
+        6,
+        "checkpoint",
+        "quiz",
+        4
+      ],
+      "id": "m07-cp-q5",
+      "rationale": "Afleiders betreffen schade-/somlogica en samenloop, niet aansprakelijke derden of terugbetaling door zorgverzekeraar."
+    },
+    {
+      "path": [
+        "modules",
+        6,
+        "checkpoint",
+        "quiz",
+        5
+      ],
+      "id": "m07-cp-q6",
+      "rationale": "Gelijke antwoordvorm; het uitlegzinnetje bij 100% is naar feedback verplaatst."
+    },
+    {
+      "path": [
+        "modules",
+        6,
+        "checkpoint",
+        "quiz",
+        6
+      ],
+      "id": "m07-cp-q7",
+      "rationale": "Drempel inclusief/exclusief, cumulatieve/alternatieve voorwaarde en recht/hoogte vormen de afleiders."
+    },
+    {
+      "path": [
+        "modules",
+        6,
+        "checkpoint",
+        "quiz",
+        7
+      ],
+      "id": "m07-cp-q8",
+      "rationale": "Duur, som en premie zijn gekoppeld aan dezelfde terminologie; extreme 10%-regel en juridische eeuwigheid verwijderd."
+    },
+    {
+      "path": [
+        "modules",
+        6,
+        "checkpoint",
+        "quiz",
+        8
+      ],
+      "id": "m07-cp-q9",
+      "rationale": "Vier parallelle uitspraken over dezelfde overgangsdatum en individuele werking; invaren/opname en premie-euro-afleiders verwijderd."
+    },
+    {
+      "path": [
+        "modules",
+        6,
+        "checkpoint",
+        "quiz",
+        9
+      ],
+      "id": "m07-cp-q10",
+      "rationale": "Alle opties behandelen toedeling van hetzelfde tekort; de fout is een verkeerde consequentie van gezamenlijk bestuur, deelnemers of kosten."
+    },
+    {
+      "path": [
+        "kit",
+        "m07-l3-zorgkosten-spot"
+      ],
+      "id": "m07-l3-zorgkosten-spot",
+      "rationale": "Fouten worden nabije begripsverwarringen tussen registratie/premie en eigen risico/contractvergoeding."
+    },
+    {
+      "path": [
+        "kit",
+        "m07-l4-uitkering-sort"
+      ],
+      "id": "m07-l4-uitkering-sort",
+      "rationale": "Verduidelijkt dat niet-duurzaamheid is vastgesteld; “herstel nog mogelijk” sluit een IVA bij slechts geringe herstelkans niet zelfstandig uit."
+    },
+    {
+      "path": [
+        "kit",
+        "m07-l5-inkomen-dilemma"
+      ],
+      "id": "m07-l5-inkomen-dilemma",
+      "rationale": "Plausibele prijs-/spaarstrategieën vervangen gegarandeerde ZW; het onderscheid zit in dekking vanaf aanvang."
+    },
+    {
+      "path": [
+        "kit",
+        "m07-l7-nabestaanden-spot"
+      ],
+      "id": "m07-l7-nabestaanden-spot",
+      "rationale": "Combinatie van deels relevante voorwaarden en verwarring met sparen vervangen “iedereen zonder voorwaarden” en automatische premie-restitutie."
+    },
+    {
+      "path": [
+        "kit",
+        "m07-l9-uitvoerder-dilemma"
+      ],
+      "id": "m07-l9-uitvoerder-dilemma",
+      "rationale": "Alle opties geven een handelingsroute; het onderscheid is controle van verplichtstelling vóór vervanging of productvergelijking."
+    },
+    {
+      "path": [
+        "modules",
+        7,
+        "checkpoint",
+        "quiz",
+        0
+      ],
+      "id": "m08-check-1",
+      "rationale": "Vier plausibele interpretaties van online aanvraagstatus; ongerelateerde begunstiging verwijderd."
+    },
+    {
+      "path": [
+        "modules",
+        7,
+        "checkpoint",
+        "quiz",
+        1
+      ],
+      "id": "m08-check-2",
+      "rationale": "Scope, gevolg/oorzaak en latere acceptatie zijn de afleiders; dossierverwijdering en ziekte-wordt-ongeval verwijderd."
+    },
+    {
+      "path": [
+        "modules",
+        7,
+        "checkpoint",
+        "quiz",
+        2
+      ],
+      "id": "m08-check-3",
+      "rationale": "Concrete maar te eenvoudige juridische beslisregels vervangen “altijd alles/ nooit gevolgen”."
+    },
+    {
+      "path": [
+        "modules",
+        7,
+        "checkpoint",
+        "quiz",
+        3
+      ],
+      "id": "m08-check-4",
+      "rationale": "Vier interpretatiemethoden op hetzelfde juridische niveau; frauderegister en schade verdubbelen verwijderd."
+    },
+    {
+      "path": [
+        "modules",
+        7,
+        "checkpoint",
+        "quiz",
+        5
+      ],
+      "id": "m08-check-6",
+      "rationale": "Vier samenloopmethoden; verzwijgen en omzetting naar sommenverzekering verwijderd."
+    },
+    {
+      "path": [
+        "modules",
+        7,
+        "checkpoint",
+        "quiz",
+        7
+      ],
+      "id": "m08-check-8",
+      "rationale": "Vier relevante documenten/handelingen bij premie-incasso; buurman, strafrecht en eigen risico verwijderd."
+    },
+    {
+      "path": [
+        "modules",
+        7,
+        "checkpoint",
+        "quiz",
+        8
+      ],
+      "id": "m08-check-9",
+      "rationale": "Vier verklaringen van de juridische reikwijdte; geen dure-claimvrijbrief of universele verhuisregel."
+    },
+    {
+      "path": [
+        "modules",
+        7,
+        "checkpoint",
+        "quiz",
+        9
+      ],
+      "id": "m08-check-10",
+      "rationale": "Vier verdedigbaar klinkende maar verschillende afrekenmethoden; alle premies terug en claimvoorwaarde verwijderd."
+    },
+    {
+      "path": [
+        "kit",
+        "m08-l3-verzwijgen"
+      ],
+      "id": "m08-l3-verzwijgen",
+      "rationale": "Reële maar ontoereikende aanvulling of late correctie vervangt directe frauderegistratie."
+    },
+    {
+      "path": [
+        "kit",
+        "m08-l5-bedragencontrole"
+      ],
+      "id": "m08-l5-bedragencontrole",
+      "rationale": "Fouten zijn herkenbare claimberekeningsregels; “altijd” en expliciet meer dan schade als winst verwijderd."
+    },
+    {
+      "path": [
+        "kit",
+        "m08-l7-aanmaningcontrole"
+      ],
+      "id": "m08-l7-aanmaningcontrole",
+      "rationale": "Onjuiste regels behouden gangbare brief-/respijt-/herstelverwarringen zonder opvallende absolute markeerwoorden."
+    },
+    {
+      "path": [
+        "kit",
+        "m08-l8-ziekterisico"
+      ],
+      "id": "m08-l8-ziekterisico",
+      "rationale": "Alternatieven zoeken dezelfde onjuiste risicowijziging via een andere datum of clausule, in plaats van administratieve nalatigheid."
+    },
+    {
+      "path": [
+        "kit",
+        "m08-l9-schadeklant"
+      ],
+      "id": "m08-l9-schadeklant",
+      "rationale": "Drie professionele servicekeuzes met verschil in onderbouwing en regie; bot afwimpelen verwijderd."
+    },
+    {
+      "path": [
+        "practice",
+        270
+      ],
+      "id": "m09-l1-q1",
+      "rationale": "Verwart samenlevingscontract of fiscale partnerduur met wettelijk erfgenaamschap; onderscheidt verblijvingsbeding van testament."
+    },
+    {
+      "path": [
+        "practice",
+        271
+      ],
+      "id": "m09-l1-q2",
+      "rationale": "Verwisselt de consensuele beëindigingsroute voor partnerschap met de echtscheidingsroute voor huwelijk."
+    },
+    {
+      "path": [
+        "practice",
+        273
+      ],
+      "id": "m09-l1-r1",
+      "rationale": "Toetst de samenloop van voorwaarden: geen minderjarige kinderen is niet voldoende zonder overeenstemming."
+    },
+    {
+      "path": [
+        "practice",
+        274
+      ],
+      "id": "m09-l1-r2",
+      "rationale": "Onderscheidt vermogensstand, besteedbare liquiditeit en periodiek inkomen zonder absurd gevolg van een erfenis."
+    },
+    {
+      "path": [
+        "practice",
+        275
+      ],
+      "id": "m09-l2-q1",
+      "rationale": "Alle opties zijn concrete vermogensposten; onderscheidt bestaand gezamenlijk vermogen, voorhuwelijks privévermogen en erfenissen."
+    },
+    {
+      "path": [
+        "practice",
+        276
+      ],
+      "id": "m09-l2-q2",
+      "rationale": "Verwart overgangsrecht met een knip in opbouwjaar of een administratieve keuze."
+    },
+    {
+      "path": [
+        "practice",
+        278
+      ],
+      "id": "m09-l2-r1",
+      "rationale": "Verwart niet uitvoeren met verval en juridische aanspraak met rekeningtenaamstelling."
+    },
+    {
+      "path": [
+        "practice",
+        279
+      ],
+      "id": "m09-l2-r2",
+      "rationale": "Toetst draagplicht tegenover externe aansprakelijkheid en het verschil tussen feitelijke betaling en contractuele wijziging."
+    },
+    {
+      "path": [
+        "practice",
+        280
+      ],
+      "id": "m09-l3-q1",
+      "rationale": "Vergelijkt vijf financiële handelingen; onderscheidt geldlening van goederenkrediet en woningbezwaring."
+    },
+    {
+      "path": [
+        "practice",
+        281
+      ],
+      "id": "m09-l3-q2",
+      "rationale": "Verwart woonbescherming met eigendomstitel of huwelijksvermogensrecht; alle opties geven een verkoopcriterium."
+    },
+    {
+      "path": [
+        "practice",
+        282
+      ],
+      "id": "m09-l3-q3",
+      "rationale": "Toetst de betekenis van vernietigbaarheid, nietigheid en wie zich op de bescherming kan beroepen."
+    },
+    {
+      "path": [
+        "practice",
+        283
+      ],
+      "id": "m09-l3-r1",
+      "rationale": "Verwart aard van de gift en privévermogen met uitzonderingen op partnertoestemming."
+    },
+    {
+      "path": [
+        "practice",
+        284
+      ],
+      "id": "m09-l3-r2",
+      "rationale": "Onderscheidt mede-eigendom en vertegenwoordigingsbevoegdheid van huwelijksrechtelijke toestemming."
+    },
+    {
+      "path": [
+        "practice",
+        285
+      ],
+      "id": "m09-l4-q1",
+      "rationale": "Plausibele verwarring tussen verwantschapsgraad en de wettelijke groepsrangorde."
+    },
+    {
+      "path": [
+        "practice",
+        286
+      ],
+      "id": "m09-l4-q2",
+      "rationale": "Vergelijkt concrete regels over familierechtelijke band, partnerstatus en plaatsvervulling."
+    },
+    {
+      "path": [
+        "practice",
+        289
+      ],
+      "id": "m09-l4-r2",
+      "rationale": "Verwart staaksgewijze plaatsvervulling met aanwas bij een broer of doorschuiven naar een volgende groep."
+    },
+    {
+      "path": [
+        "practice",
+        290
+      ],
+      "id": "m09-l5-q1",
+      "rationale": "Onderscheidt de benoeming van een executeur van erfstelling en de aanvullende werking van de wet."
+    },
+    {
+      "path": [
+        "practice",
+        291
+      ],
+      "id": "m09-l5-q2",
+      "rationale": "Toetst geldvordering tegenover goederenrechtelijk aandeel en erfgenaamschap tegenover opeisbaarheid."
+    },
+    {
+      "path": [
+        "practice",
+        294
+      ],
+      "id": "m09-l5-r2",
+      "rationale": "Verwart tijdig inroepen met later opeisbaar worden of automatische toepassing bij afwikkeling."
+    },
+    {
+      "path": [
+        "practice",
+        295
+      ],
+      "id": "m09-l6-q1",
+      "rationale": "Verwart boekhoudkundig verrekenen of toestemming mede-erfgenamen met bescherming tegen nalatenschapsschulden."
+    },
+    {
+      "path": [
+        "practice",
+        296
+      ],
+      "id": "m09-l6-q2",
+      "rationale": "Verwart beschermde aanvaarding met vrije verdeling; behoudt het onderscheid tussen overschot en persoonlijk aansprakelijkheidsrisico."
+    },
+    {
+      "path": [
+        "practice",
+        298
+      ],
+      "id": "m09-l6-r1",
+      "rationale": "Onderscheidt vertegenwoordiging van de vereiste rechterlijke bescherming van de minderjarige."
+    },
+    {
+      "path": [
+        "practice",
+        299
+      ],
+      "id": "m09-l6-r2",
+      "rationale": "Beperkt de casus tot art. 4:194a lid 1 vóór vereffening of verdeling: niet kennen/niet behoren te kennen en de driemaandstermijn na ontdekking. Voorkomt verwarring met de ontheffing van lid 2 na afwikkeling."
+    },
+    {
+      "path": [
+        "practice",
+        300
+      ],
+      "id": "m09-l7-q1",
+      "rationale": "Vergelijkt drie reële schuldhulp-/bewindrollen met verschillende bevoegdheidsgronden."
+    },
+    {
+      "path": [
+        "practice",
+        301
+      ],
+      "id": "m09-l7-q2",
+      "rationale": "Toetst vangnetfunctie, klantonderzoek en rekeningvoorwaarden; plausibele verwarring tussen verwacht boedelinkomen en bankkrediet."
+    },
+    {
+      "path": [
+        "practice",
+        303
+      ],
+      "id": "m09-l7-r1",
+      "rationale": "Professioneel plausibele controles zijn onvolledig zonder bevoegdheid voor de concrete opdracht."
+    },
+    {
+      "path": [
+        "practice",
+        304
+      ],
+      "id": "m09-l7-r2",
+      "rationale": "Onderscheidt toegang van eigendom en algemeen beschermingsbewind van insolventiebeheer."
+    },
+    {
+      "path": [
+        "practice",
+        305
+      ],
+      "id": "m09-l8-q1",
+      "rationale": "Verwart ontstaan van een schenking met geldrealisatie of notariële vastlegging."
+    },
+    {
+      "path": [
+        "practice",
+        306
+      ],
+      "id": "m09-l8-q2",
+      "rationale": "Vervangt absurde herhaalbaarheid door de veelvoorkomende fout van stapeling van jaarlijkse en verhoogde vrijstelling."
+    },
+    {
+      "path": [
+        "practice",
+        308
+      ],
+      "id": "m09-l8-r1",
+      "rationale": "Alle alternatieven betreffen het verkrijgingsmoment; verwart verkrijgen, opeisbaar worden en uitbetaling."
+    },
+    {
+      "path": [
+        "practice",
+        309
+      ],
+      "id": "m09-l8-r2",
+      "rationale": "Onderscheidt afgeschafte woningvrijstelling, bestaande algemene verhoogde vrijstelling en civiele toestemming."
+    },
+    {
+      "path": [
+        "modules",
+        8,
+        "checkpoint",
+        "quiz",
+        0
+      ],
+      "id": "m09-c1",
+      "rationale": "Verwart contractuele verblijving of rekeningtoegang met wettelijke erfopvolging."
+    },
+    {
+      "path": [
+        "modules",
+        8,
+        "checkpoint",
+        "quiz",
+        1
+      ],
+      "id": "m09-c2",
+      "rationale": "Toetst de verschillende standaardregels bij oude en beperkte gemeenschap."
+    },
+    {
+      "path": [
+        "modules",
+        8,
+        "checkpoint",
+        "quiz",
+        2
+      ],
+      "id": "m09-c3",
+      "rationale": "Drie bijna-overeenkomstige categoriecombinaties vereisen onderscheid tussen geldlening/goederenkrediet en gezinswoning/vakantieobject."
+    },
+    {
+      "path": [
+        "modules",
+        8,
+        "checkpoint",
+        "quiz",
+        3
+      ],
+      "id": "m09-c4",
+      "rationale": "Alle antwoorden bieden een concrete verdelingsmethode; vergelijkt takken met personen en het weglaten van het levende kind."
+    },
+    {
+      "path": [
+        "modules",
+        8,
+        "checkpoint",
+        "quiz",
+        4
+      ],
+      "id": "m09-c5",
+      "rationale": "Vergelijkt aard en ontstaansmoment van het kinderaandeel."
+    },
+    {
+      "path": [
+        "modules",
+        8,
+        "checkpoint",
+        "quiz",
+        5
+      ],
+      "id": "m09-c6",
+      "rationale": "Verwart geldrecht met goederenrecht en de legitimaire berekeningsbasis met de gewone boedel."
+    },
+    {
+      "path": [
+        "modules",
+        8,
+        "checkpoint",
+        "quiz",
+        6
+      ],
+      "id": "m09-c7",
+      "rationale": "Toetst wettelijke bescherming ondanks positief saldo en het verschil tussen ouderlijke en rechterlijke bevoegdheid."
+    },
+    {
+      "path": [
+        "modules",
+        8,
+        "checkpoint",
+        "quiz",
+        7
+      ],
+      "id": "m09-c8",
+      "rationale": "Vergelijkt echte beheerfuncties in plaats van onbevoegde vrienden of toevallige schuldeisers."
+    },
+    {
+      "path": [
+        "modules",
+        8,
+        "checkpoint",
+        "quiz",
+        8
+      ],
+      "id": "m09-c9",
+      "rationale": "Toetst stapeling, automatische toepassing en aanvullende voorwaarden."
+    },
+    {
+      "path": [
+        "modules",
+        8,
+        "checkpoint",
+        "quiz",
+        9
+      ],
+      "id": "m09-c10",
+      "rationale": "Alle keuzes verwerken een deel van het dossier, maar slechts één onderscheidt stand en stroom zonder liquiditeit te veronderstellen."
+    },
+    {
+      "path": [
+        "kit",
+        "m09-l2-activity"
+      ],
+      "id": "m09-l2-activity",
+      "rationale": "Vervangt herkenbare absolute woorden door foutieve juridische gevolgtrekkingen over verkrijgingsmoment en draagplicht."
+    },
+    {
+      "path": [
+        "kit",
+        "m09-l6-activity"
+      ],
+      "id": "m09-l6-activity",
+      "rationale": "Drie plausibele afwikkelingsroutes; taxatie en familie-instemming vervangen geen zorgvuldige aanvaardingskeuze."
+    },
+    {
+      "path": [
+        "kit",
+        "m09-l8-activity"
+      ],
+      "id": "m09-l8-activity",
+      "rationale": "Verwart belastingruimte met betaalbaarheid of behandelt fiscale voorwaarden pas na de gift; alle routes hebben een relevante maar verschillende eerste stap."
+    },
+    {
+      "path": [
+        "practice",
+        310
+      ],
+      "id": "m10-l1-q1",
+      "rationale": "Vergelijkt fiscale inkomenscategorieën in plaats van zelfstandigheid gelijk te stellen aan dividend of vrijstelling."
+    },
+    {
+      "path": [
+        "practice",
+        312
+      ],
+      "id": "m10-l1-q3",
+      "rationale": "Verwart inkomen met eerdere vermogensopbouw of een afwikkeling tussen ex-partners; gelijke fiscale precisie per optie."
+    },
+    {
+      "path": [
+        "practice",
+        313
+      ],
+      "id": "m10-l1-r1",
+      "rationale": "Plausibele maar onvoldoende vuistregels: regelmaat, inschrijving of een verkeerd toegepaste vrijstelling."
+    },
+    {
+      "path": [
+        "practice",
+        316
+      ],
+      "id": "m10-l2-q2",
+      "rationale": "Alle alternatieven plaatsen twee begrippen in dezelfde berekeningsketen; toetst grondslag, korting en voorheffing."
+    },
+    {
+      "path": [
+        "practice",
+        317
+      ],
+      "id": "m10-l2-q3",
+      "rationale": "Vervangt absurde boxwissels door misvattingen over jaarlijkse samenvoeging, inhouding en korting bij twee banen."
+    },
+    {
+      "path": [
+        "practice",
+        319
+      ],
+      "id": "m10-l2-r2",
+      "rationale": "Vergelijkt reële kortingsverwarringen in plaats van volledige belastingvrijheid te suggereren."
+    },
+    {
+      "path": [
+        "practice",
+        321
+      ],
+      "id": "m10-l3-q2",
+      "rationale": "Alle opties beantwoorden dezelfde saldo-vraag; fouten betreffen teken, weglaten of optellen van het forfait."
+    },
+    {
+      "path": [
+        "practice",
+        322
+      ],
+      "id": "m10-l3-q3",
+      "rationale": "Toetst samenloop van besteding, onderpand en aflossing; alle afleiders nemen één relevante voorwaarde ten onrechte als voldoende."
+    },
+    {
+      "path": [
+        "practice",
+        325
+      ],
+      "id": "m10-l4-q1",
+      "rationale": "Vergelijkt partneraggregatie, individuele toets, meerderheid en minstens/meer-dan-grens."
+    },
+    {
+      "path": [
+        "practice",
+        327
+      ],
+      "id": "m10-l4-q3",
+      "rationale": "Vier parallelle boxindelingen zonder absurd vrije boxkeuze; toetst werkbron versus aandeelhoudersbron."
+    },
+    {
+      "path": [
+        "practice",
+        334
+      ],
+      "id": "m10-l5-r2",
+      "rationale": "Systematische combinaties van twee reële misvattingen: duurzaam label/erkenning en forfait/rente/definitieve vaststelling."
+    },
+    {
+      "path": [
+        "practice",
+        336
+      ],
+      "id": "m10-l6-q2",
+      "rationale": "Alle alternatieven behandelen het moment of de voorwaarde voor waardestijging; geen afleiders uit een andere box."
+    },
+    {
+      "path": [
+        "practice",
+        337
+      ],
+      "id": "m10-l6-q3",
+      "rationale": "Vergelijkt vier concrete rekenmethoden: totaalvergelijking, cherry-picking, vrijstelling en korting."
+    },
+    {
+      "path": [
+        "practice",
+        339
+      ],
+      "id": "m10-l6-r2",
+      "rationale": "Toetst concrete aftrek- en tijdstoerekeningsregels zonder giveaway-woorden als altijd of zonder meer."
+    },
+    {
+      "path": [
+        "practice",
+        341
+      ],
+      "id": "m10-l7-q2",
+      "rationale": "Verwart productkwalificatie met persoonlijke ruimte en bancaire lijfrente met een verzekerd levensrisico."
+    },
+    {
+      "path": [
+        "practice",
+        344
+      ],
+      "id": "m10-l7-r2",
+      "rationale": "Alle antwoorden bieden een vergelijkingsmethode; voorkomt automatische belastingwinst op basis van AOW alleen."
+    },
+    {
+      "path": [
+        "practice",
+        345
+      ],
+      "id": "m10-l8-q1",
+      "rationale": "Verwart vermogensopbouw voor aflossing met rentebetaling en lijfrenteaftrek."
+    },
+    {
+      "path": [
+        "practice",
+        349
+      ],
+      "id": "m10-l8-r2",
+      "rationale": "Alle alternatieven behandelen dezelfde polis; onderscheidt kapitaaltoets, waardetoets en onjuiste grens-aftrek."
+    },
+    {
+      "path": [
+        "practice",
+        352
+      ],
+      "id": "m10-l9-q3",
+      "rationale": "Drie realistische stapelingsfouten: per jaar, per schenking en per ouder."
+    },
+    {
+      "path": [
+        "practice",
+        353
+      ],
+      "id": "m10-l9-r1",
+      "rationale": "Toetst fiscale tegenover civiele kindstatus en de reikwijdte over schenkingen én testamentaire verkrijgingen; geen kunstmatige verdeling via een ander kind."
+    },
+    {
+      "path": [
+        "practice",
+        354
+      ],
+      "id": "m10-l9-r2",
+      "rationale": "Vier parallelle uitkomsten voor dezelfde termijnen; toetst zes maanden, twee jaar en de alternatieve vijfjaarsroute."
+    },
+    {
+      "path": [
+        "modules",
+        9,
+        "checkpoint",
+        "quiz",
+        0
+      ],
+      "id": "m10-cp-q1",
+      "rationale": "Vergelijkt herkomst, schuld en inkomensbegrip; voorkomt antwoorden uit ongerelateerde productcategorieën."
+    },
+    {
+      "path": [
+        "modules",
+        9,
+        "checkpoint",
+        "quiz",
+        2
+      ],
+      "id": "m10-cp-q3",
+      "rationale": "Alle opties zijn reële woningwaarderingen; toetst belastingjaar, beschikkingsjaar en waardepeildatum."
+    },
+    {
+      "path": [
+        "modules",
+        9,
+        "checkpoint",
+        "quiz",
+        3
+      ],
+      "id": "m10-cp-q4",
+      "rationale": "Vier economisch plausibele waarderingsparen; onderscheidt fiscale kostprijs, nominale waarde en balanswaarde."
+    },
+    {
+      "path": [
+        "modules",
+        9,
+        "checkpoint",
+        "quiz",
+        4
+      ],
+      "id": "m10-cp-q5",
+      "rationale": "Parallelle verklaringen van één percentage; toetst ontvangen rente, forfait, definitieve vaststelling en belastingtarief."
+    },
+    {
+      "path": [
+        "modules",
+        9,
+        "checkpoint",
+        "quiz",
+        5
+      ],
+      "id": "m10-cp-q6",
+      "rationale": "Vergelijkt vier plausibele verliesmethoden in plaats van een uitbetaling of box 1-verrekening te verzinnen."
+    },
+    {
+      "path": [
+        "modules",
+        9,
+        "checkpoint",
+        "quiz",
+        6
+      ],
+      "id": "m10-cp-q7",
+      "rationale": "Alle alternatieven zijn nuttige lijfrentegegevens; slechts één bepaalt het fiscaal aftrekbare bedrag."
+    },
+    {
+      "path": [
+        "modules",
+        9,
+        "checkpoint",
+        "quiz",
+        7
+      ],
+      "id": "m10-cp-q8",
+      "rationale": "Alle antwoorden bieden een vermeende vrijstellingsvoorwaarde; drie missen de daadwerkelijke aflossingsbestemming."
+    },
+    {
+      "path": [
+        "modules",
+        9,
+        "checkpoint",
+        "quiz",
+        9
+      ],
+      "id": "m10-cp-q10",
+      "rationale": "Vier professioneel herkenbare vervolgroutes verschillen in volgorde, gegevensbasis en verantwoordelijk vervolg."
+    },
+    {
+      "path": [
+        "kit",
+        "m10-l3-woningfouten"
+      ],
+      "id": "m10-l3-woningfouten",
+      "rationale": "Gebruikt concrete, gangbare rekenfouten over leningdoel, annuïteit en afbouw van Hillen zonder absolute taal."
+    },
+    {
+      "path": [
+        "kit",
+        "m10-l6-tegenbewijs-fouten"
+      ],
+      "id": "m10-l6-tegenbewijs-fouten",
+      "rationale": "Vervangt altijd/nooit-signalen door plausibele maar onjuiste toepassingen van vrijstelling, verliesverrekening en gebruiksdagen."
+    },
+    {
+      "path": [
+        "kit",
+        "m10-l7-lijfrente-dilemma"
+      ],
+      "id": "m10-l7-lijfrente-dilemma",
+      "rationale": "Alle acties proberen een fiscaal kader toe te passen; twee verwarren bestemming of één heffing met de volledige afkoopbeoordeling."
+    },
+    {
+      "path": [
+        "practice",
+        355
+      ],
+      "id": "m11-l1-q1",
+      "rationale": "Vier echte toezichtcategorieën; onderscheidt soliditeit van één instelling van stelselrisico en marktgedrag."
+    },
+    {
+      "path": [
+        "practice",
+        356
+      ],
+      "id": "m11-l1-q2",
+      "rationale": "Alle signalen zijn ernstige toezichtszaken; het systeemkarakter volgt uit besmetting of infrastructuur, niet alleen uit schaal of ernst."
+    },
+    {
+      "path": [
+        "practice",
+        357
+      ],
+      "id": "m11-l1-q3",
+      "rationale": "Vergelijkt echte rechtsgangen en bevoegde appelinstanties, zonder fantasiecompensatie of irrelevante verzekeraars."
+    },
+    {
+      "path": [
+        "practice",
+        358
+      ],
+      "id": "m11-l1-r1",
+      "rationale": "Toetst samenloop en verschillende functies van toezicht, interne klacht en individuele rechtsbescherming."
+    },
+    {
+      "path": [
+        "practice",
+        359
+      ],
+      "id": "m11-l1-r2",
+      "rationale": "Verwart Europese prudentiële taakverdeling met overdracht van gedragstoezicht of geschilbeslechting."
+    },
+    {
+      "path": [
+        "practice",
+        360
+      ],
+      "id": "m11-l2-q1",
+      "rationale": "Alle acties onderzoeken relevante bedrijfsgegevens; drie verwarren identificatie of groepsverband met Wft-toelating."
+    },
+    {
+      "path": [
+        "practice",
+        361
+      ],
+      "id": "m11-l2-q2",
+      "rationale": "Vergelijkt automatische wettelijke bevoegdheid met melding, vrijstelling en inschrijving als verschillende toelatingsroutes."
+    },
+    {
+      "path": [
+        "practice",
+        362
+      ],
+      "id": "m11-l2-q3",
+      "rationale": "Parallelle en even concrete bewijsstukken; voorkomt dat alleen de onjuiste selectie de kortste omschrijvingen heeft."
+    },
+    {
+      "path": [
+        "practice",
+        363
+      ],
+      "id": "m11-l2-r1",
+      "rationale": "Verwart vakbekwaamheid, relatie of beloningsvorm met de reikwijdte van een vergunning."
+    },
+    {
+      "path": [
+        "practice",
+        364
+      ],
+      "id": "m11-l2-r2",
+      "rationale": "Alle opties gebruiken een echte controlebron; toetst de beperking van één bron en het Europese toelatingskader."
+    },
+    {
+      "path": [
+        "practice",
+        365
+      ],
+      "id": "m11-l3-q1",
+      "rationale": "Vier echte kwaliteitseisen met vergelijkbare specificiteit; verwijdert het kortste-juiste-antwoordprobleem van losse labels."
+    },
+    {
+      "path": [
+        "practice",
+        366
+      ],
+      "id": "m11-l3-q2",
+      "rationale": "Alle keuzes zijn concrete financiële diensten; de uitzondering is budgetbegeleiding zonder de bedoelde gereguleerde activiteit."
+    },
+    {
+      "path": [
+        "practice",
+        367
+      ],
+      "id": "m11-l3-q3",
+      "rationale": "Vergelijkt persoonskennis, diplomaplicht en organisatorische ondersteuning als verschillende vereisten."
+    },
+    {
+      "path": [
+        "practice",
+        368
+      ],
+      "id": "m11-l3-r1",
+      "rationale": "Toetst de uitzonderingsroute zonder ongerelateerde afleiders over klantafstand of eerdere schades."
+    },
+    {
+      "path": [
+        "practice",
+        369
+      ],
+      "id": "m11-l3-r2",
+      "rationale": "Vier beoordelingscriteria met parallelle formulering; onderscheidt geschiktheid en betrouwbaarheid."
+    },
+    {
+      "path": [
+        "practice",
+        370
+      ],
+      "id": "m11-l4-q1",
+      "rationale": "Alle combinaties gebruiken bestaande financiële informatiebronnen; toetst bronkeuze en bewijswaarde."
+    },
+    {
+      "path": [
+        "practice",
+        371
+      ],
+      "id": "m11-l4-q2",
+      "rationale": "Vergelijkt reële doelen van financiële regelgeving in plaats van winstgaranties of afschaffing van klantverantwoordelijkheid."
+    },
+    {
+      "path": [
+        "practice",
+        372
+      ],
+      "id": "m11-l4-q3",
+      "rationale": "Concrete execution-only-verwarring vervangt een absurde volledige vrijstelling; de overige stellingen blijven parallel."
+    },
+    {
+      "path": [
+        "practice",
+        373
+      ],
+      "id": "m11-l4-r1",
+      "rationale": "Plausibele procesvervangingen blijven onvoldoende: folder, ervaring en bedenktijd zijn geen herstel van het gegeven informatietekort."
+    },
+    {
+      "path": [
+        "practice",
+        374
+      ],
+      "id": "m11-l4-r2",
+      "rationale": "Vergelijkt bewijswaarde van branche, reclame, gedragscode en onderzoek zonder extreme of irrelevante uitspraken."
+    },
+    {
+      "path": [
+        "practice",
+        375
+      ],
+      "id": "m11-l5-q1",
+      "rationale": "Verwart relevante productanalyse met klantprofiel; alle opties zijn legitieme adviesinformatie van vergelijkbare omvang."
+    },
+    {
+      "path": [
+        "practice",
+        376
+      ],
+      "id": "m11-l5-q2",
+      "rationale": "Vier echte fasen van dienstverlening zonder productvreemde alternatieven."
+    },
+    {
+      "path": [
+        "practice",
+        377
+      ],
+      "id": "m11-l5-q3",
+      "rationale": "Drie professionele omwegen lossen het expliciete gegevensgebrek niet op; geen verzonnen inkomens of verkoopbonusafleiders."
+    },
+    {
+      "path": [
+        "practice",
+        378
+      ],
+      "id": "m11-l5-r1",
+      "rationale": "Plausibele enkelvoudige profielcriteria vervangen ten onrechte de gezamenlijke beoordeling."
+    },
+    {
+      "path": [
+        "practice",
+        379
+      ],
+      "id": "m11-l5-r2",
+      "rationale": "Onderscheidt algemene productdocumentatie van bewijs van de individuele adviesredenering."
+    },
+    {
+      "path": [
+        "practice",
+        380
+      ],
+      "id": "m11-l6-q1",
+      "rationale": "Vier relevante documenten bij een hypotheektraject; onderscheidt dienstinformatie van productinformatie."
+    },
+    {
+      "path": [
+        "practice",
+        381
+      ],
+      "id": "m11-l6-q2",
+      "rationale": "Plausibel moment bij polisafgifte tegenover wettelijk vooraf informeren; alle opties gaan over document en tijdstip."
+    },
+    {
+      "path": [
+        "practice",
+        382
+      ],
+      "id": "m11-l6-q3",
+      "rationale": "Behoudt echte productclassificaties maar maakt vorm en detailniveau van alle opties vergelijkbaar."
+    },
+    {
+      "path": [
+        "practice",
+        383
+      ],
+      "id": "m11-l6-r1",
+      "rationale": "Vier geloofwaardige prijsinterpretaties: gemiddelde, afspraak, maximum en voorschot."
+    },
+    {
+      "path": [
+        "practice",
+        384
+      ],
+      "id": "m11-l6-r2",
+      "rationale": "Alle opties behandelen overlap tussen dezelfde twee documenten; voorkomt ongerelateerde brochure- en gespreksafleiders."
+    },
+    {
+      "path": [
+        "kit",
+        "m11-l2-registercontrole"
+      ],
+      "id": "m11-l2-registercontrole",
+      "rationale": "Drie plausibele bewijsverwarringen zonder automatische/geen-verdere-controle-signaalwoorden."
+    },
+    {
+      "path": [
+        "kit",
+        "m11-l4-zorgplicht"
+      ],
+      "id": "m11-l4-zorgplicht",
+      "rationale": "Drie servicegerichte reacties; de verkeerde routes verwarren beschikbaarheid of bedenktijd met werkelijk herstel van een bekend informatietekort."
+    },
+    {
+      "path": [
+        "practice",
+        385
+      ],
+      "id": "m11-l7-q1",
+      "rationale": "Onderscheidt advieskosten, distributiekosten en de productprijs bij execution only."
+    },
+    {
+      "path": [
+        "practice",
+        386
+      ],
+      "id": "m11-l7-q2",
+      "rationale": "Vier echte posities in de distributieketen; onderscheidt formele verantwoordelijkheid van contractuele exclusiviteit en de volmachtfunctie."
+    },
+    {
+      "path": [
+        "practice",
+        387
+      ],
+      "id": "m11-l7-q3",
+      "rationale": "Verwart contractuele onafhankelijkheid met volledige marktdekking en objectiviteit van de feitelijke analyse."
+    },
+    {
+      "path": [
+        "practice",
+        388
+      ],
+      "id": "m11-l7-r1",
+      "rationale": "Drie serieuze selectiecriteria zijn op zichzelf onvoldoende: eerste prijs, kanaallabel en assortimentsbreedte."
+    },
+    {
+      "path": [
+        "practice",
+        389
+      ],
+      "id": "m11-l7-r2",
+      "rationale": "Plausibele classificaties van dezelfde digitale handelingen: informatie, advies, bemiddeling en administratie."
+    },
+    {
+      "path": [
+        "practice",
+        390
+      ],
+      "id": "m11-l8-q1",
+      "rationale": "Verwart ketencontrole met overname van zelfstandige advies- en klachtverantwoordelijkheden."
+    },
+    {
+      "path": [
+        "practice",
+        391
+      ],
+      "id": "m11-l8-q2",
+      "rationale": "Alle antwoorden zijn echte ketenpartijen; onderscheidt bevoegdheid tot acceptatie van dragen van het verzekerde risico."
+    },
+    {
+      "path": [
+        "practice",
+        393
+      ],
+      "id": "m11-l8-r1",
+      "rationale": "Verwart selectie door een serviceprovider, taakuitbesteding en klachtgestuurde controle met de eigen ketenplicht."
+    },
+    {
+      "path": [
+        "practice",
+        394
+      ],
+      "id": "m11-l8-r2",
+      "rationale": "Professioneel herkenbare deelmaatregelen worden ten onrechte gebruikt als vervanging voor registratie, herstel of melding."
+    },
+    {
+      "path": [
+        "practice",
+        396
+      ],
+      "id": "m11-l9-q2",
+      "rationale": "Verwart omzetbonus met afsluitprovisie en transparantie of toestemming met toelaatbaarheid."
+    },
+    {
+      "path": [
+        "practice",
+        398
+      ],
+      "id": "m11-l9-r1",
+      "rationale": "Past de directe-feelogica van andere producten of administratieve factuurscheiding ten onrechte op consumptief krediet toe."
+    },
+    {
+      "path": [
+        "practice",
+        399
+      ],
+      "id": "m11-l9-r2",
+      "rationale": "Alle afleiders zijn plausibele informatiemomenten of gedeeltelijke openbaarmaking; toetst actieve informatie vóór de klantbeslissing."
+    },
+    {
+      "path": [
+        "kit",
+        "m11-l8-ketencontrole"
+      ],
+      "id": "m11-l8-ketencontrole",
+      "rationale": "Vervangt openlijke nalatigheid door geloofwaardige maar onjuiste substituten: diploma, assortiment en herstelbelofte."
+    },
+    {
+      "path": [
+        "kit",
+        "m11-l9-beloningsprikkel"
+      ],
+      "id": "m11-l9-beloningsprikkel",
+      "rationale": "Drie beloningsbeoordelingen in dezelfde context; verwarring tussen transparantie, vormgeving en inhoud van de omzetprikkel."
+    },
+    {
+      "path": [
+        "practice",
+        401
+      ],
+      "id": "m11-l10-q2",
+      "rationale": "Alle koppelingen zijn concrete beheerwerkzaamheden; de fout verwart betalingsverkeer met contractbeëindiging."
+    },
+    {
+      "path": [
+        "practice",
+        402
+      ],
+      "id": "m11-l10-q3",
+      "rationale": "Onderscheidt toestemming om een overeenkomst aan te gaan van transparantie, bestaande relatie en latere opzegbaarheid."
+    },
+    {
+      "path": [
+        "practice",
+        404
+      ],
+      "id": "m11-l10-r2",
+      "rationale": "Drie aannemelijke maar ongegronde koppelingen van servicedatum, premiedatum en polisduur vervangen absurde polisgevolgen."
+    },
+    {
+      "path": [
+        "practice",
+        405
+      ],
+      "id": "m11-l11-q1",
+      "rationale": "Professionele maar te beperkte reacties: vormvereiste, standaardinformatie en voortijdige externe verwijzing."
+    },
+    {
+      "path": [
+        "practice",
+        406
+      ],
+      "id": "m11-l11-q2",
+      "rationale": "Echte instellingen en geschilsoorten, met één veelvoorkomende verwarring tussen toezichthouder en geschillenbeslechter."
+    },
+    {
+      "path": [
+        "practice",
+        407
+      ],
+      "id": "m11-l11-q3",
+      "rationale": "Toetst hoofdregel tegenover uitzonderlijke toelating en verwart rechterlijke toetsing niet met een vereiste voor intern beroep."
+    },
+    {
+      "path": [
+        "practice",
+        409
+      ],
+      "id": "m11-l11-r2",
+      "rationale": "Alle opties gaan over de omvang van cassatie; verwarring met feitelijk hoger beroep en vermeende bedrag- of bewijsuitzonderingen."
+    },
+    {
+      "path": [
+        "practice",
+        410
+      ],
+      "id": "m11-l12-q1",
+      "rationale": "Onderscheidt gevoeligheid in alledaags taalgebruik van de specifieke AVG-categorieën; alle opties blijven echte persoonsgegevens."
+    },
+    {
+      "path": [
+        "practice",
+        411
+      ],
+      "id": "m11-l12-q2",
+      "rationale": "Vier echte AVG-grondslagen met plausibele verkeerde motiveringen; vermijdt onbeperkt-gebruik-karikaturen."
+    },
+    {
+      "path": [
+        "practice",
+        412
+      ],
+      "id": "m11-l12-q3",
+      "rationale": "Onderscheidt identificatie, gezamenlijke documenten en rechten van derden van omvang en behandeling van het inzagerecht."
+    },
+    {
+      "path": [
+        "practice",
+        413
+      ],
+      "id": "m11-l12-r1",
+      "rationale": "Plausibele maar te ruime dossierbewaring, klantafstand en uitgestelde behandeling tegenover een gerichte bewaarplichtbeoordeling."
+    },
+    {
+      "path": [
+        "practice",
+        414
+      ],
+      "id": "m11-l12-r2",
+      "rationale": "Drie administratief geloofwaardige pogingen om een onjuist gegeven achteraf te legitimeren; geen openlijke bewijsvernietiging als afleider."
+    },
+    {
+      "path": [
+        "kit",
+        "m11-l10-dienstcontract"
+      ],
+      "id": "m11-l10-dienstcontract",
+      "rationale": "Plausibele contractregels over reactietermijn, taakverschuiving en prijsopbouw; fouten hangen af van inhoud, niet van absurde absolute formuleringen."
+    },
+    {
+      "path": [
+        "kit",
+        "m11-l12-gegevensincident"
+      ],
+      "id": "m11-l12-gegevensincident",
+      "rationale": "Drie herstelgerichte reacties; de afleiders maken registratie en risicobeoordeling ten onrechte afhankelijk van een deelmaatregel."
+    },
+    {
+      "path": [
+        "modules",
+        10,
+        "checkpoint",
+        "quiz",
+        0
+      ],
+      "id": "m11-check-1",
+      "rationale": "Toetst toepassing van toezichtscategorieën in één verzekeringscasus in plaats van irrelevante instanties."
+    },
+    {
+      "path": [
+        "modules",
+        10,
+        "checkpoint",
+        "quiz",
+        1
+      ],
+      "id": "m11-check-2",
+      "rationale": "Vier reële bewijsstukken/toetsen; alleen de ondernemingsbevoegdheid dekt het nog openstaande wettelijke vereiste."
+    },
+    {
+      "path": [
+        "modules",
+        10,
+        "checkpoint",
+        "quiz",
+        2
+      ],
+      "id": "m11-check-3",
+      "rationale": "Plausibele maar ontoereikende adviesreacties: verklaring, productrisicolabel en uitgestelde draagkrachtcontrole."
+    },
+    {
+      "path": [
+        "modules",
+        10,
+        "checkpoint",
+        "quiz",
+        3
+      ],
+      "id": "m11-check-4",
+      "rationale": "Alle alternatieven kennen een geloofwaardige documentfunctie toe, maar verwisselen dienst, product, adviesdossier of verstrekkingstijdstip."
+    },
+    {
+      "path": [
+        "modules",
+        10,
+        "checkpoint",
+        "quiz",
+        4
+      ],
+      "id": "m11-check-5",
+      "rationale": "Verwart zelfstandig selecteren met gebondenheid of bewezen objectieve analyse; toets op echte betekenis van het kanaallabel."
+    },
+    {
+      "path": [
+        "modules",
+        10,
+        "checkpoint",
+        "quiz",
+        5
+      ],
+      "id": "m11-check-6",
+      "rationale": "Drie geloofwaardige regimeverwarringen: verzekeringsclassificatie, kostenetiket en transparantie."
+    },
+    {
+      "path": [
+        "modules",
+        10,
+        "checkpoint",
+        "quiz",
+        7
+      ],
+      "id": "m11-check-8",
+      "rationale": "Plausibele maar verkeerde gevolgen voor informatie, incasso en polisbeheer; juiste antwoord maakt de grens van extra service concreet."
+    },
+    {
+      "path": [
+        "modules",
+        10,
+        "checkpoint",
+        "quiz",
+        8
+      ],
+      "id": "m11-check-9",
+      "rationale": "Onderscheidt beperkte rechterlijke toets van bindend advies en Kifids eigen beroep. Het stem noemt Kifid expliciet, zodat de genoemde reglementaire route vaststaat."
+    },
+    {
+      "path": [
+        "modules",
+        10,
+        "checkpoint",
+        "quiz",
+        9
+      ],
+      "id": "m11-check-10",
+      "rationale": "Drie aannemelijke procesroutes zijn onjuist in beslisbevoegdheid of timing; geen absurde openbaarheid als afleider."
+    },
+    {
+      "path": [
+        "practice",
+        415
+      ],
+      "id": "m12-l1-q1",
+      "rationale": "Drie gebruiksregimes voor dezelfde rekening; verwarring tussen volledige blokkering, eenrichtingsverkeer en een lage transactielimiet."
+    },
+    {
+      "path": [
+        "practice",
+        416
+      ],
+      "id": "m12-l1-q2",
+      "rationale": "Vervangt logo- en saldo-afleiders door echte dossierbegrippen: UBO, rekeningtoegang, identiteit en formele bevoegdheid."
+    },
+    {
+      "path": [
+        "practice",
+        417
+      ],
+      "id": "m12-l1-q3",
+      "rationale": "Onderscheidt bevoegdheid tot handelen, rekeninghouderschap en onbeperkte rekeningtoegang."
+    },
+    {
+      "path": [
+        "practice",
+        418
+      ],
+      "id": "m12-l1-r1",
+      "rationale": "Alle keuzes proberen begrip te controleren, maar ontvangst en instemmende ja-neevragen lossen het gesignaleerde begripsprobleem niet op."
+    },
+    {
+      "path": [
+        "practice",
+        419
+      ],
+      "id": "m12-l1-r2",
+      "rationale": "Plausibele shortcuts in bewijs en statusafhandeling, tegenover feitelijke vastlegging en bevoegde beoordeling."
+    },
+    {
+      "path": [
+        "practice",
+        421
+      ],
+      "id": "m12-l2-q2",
+      "rationale": "Drie geloofwaardige afhandelingsroutes; verwarring tussen teruggeven, onderzoek en al definitief boeken als vals geld."
+    },
+    {
+      "path": [
+        "practice",
+        422
+      ],
+      "id": "m12-l2-q3",
+      "rationale": "Toetst samenhang en voorgenomen transacties, zonder bewezen-criminaliteit-karikatuur."
+    },
+    {
+      "path": [
+        "practice",
+        425
+      ],
+      "id": "m12-l3-q1",
+      "rationale": "Alle alternatieven zijn werkelijke hypotheekvormen; onderscheidt doel van het vastgoed van aflossingsvorm."
+    },
+    {
+      "path": [
+        "practice",
+        427
+      ],
+      "id": "m12-l3-q3",
+      "rationale": "Verwart zakelijke tenaamstelling met afwezigheid van persoonlijke aansprakelijkheid en positieve met negatieve registratie."
+    },
+    {
+      "path": [
+        "practice",
+        428
+      ],
+      "id": "m12-l3-r1",
+      "rationale": "Drie bestaande CKI-aanduidingen die verschillende gebeurtenissen beschrijven; geen betaling-als-nieuwe-achterstand-afleider."
+    },
+    {
+      "path": [
+        "practice",
+        429
+      ],
+      "id": "m12-l3-r2",
+      "rationale": "Alle keuzes verdelen echte taken tussen BKR en aanbieder; fout is de toedeling van beslisbevoegdheid."
+    },
+    {
+      "path": [
+        "practice",
+        432
+      ],
+      "id": "m12-l4-q3",
+      "rationale": "Plausibele omgang met onzekerheid: uitgestelde controle en arbitraire marge tegenover onderbouwing van de aanname."
+    },
+    {
+      "path": [
+        "practice",
+        434
+      ],
+      "id": "m12-l4-r2",
+      "rationale": "Alle opties zijn mogelijke overdrachtsstukken; twee lopen onterecht vooruit op fiscale vaststelling of passendheidsbeoordeling."
+    },
+    {
+      "path": [
+        "practice",
+        435
+      ],
+      "id": "m12-l5-q1",
+      "rationale": "Drie werkbare dossierkeuzes, maar uitgestelde klachtregistratie en ongerichte overdracht laten een afzonderlijke vraag onbehandeld."
+    },
+    {
+      "path": [
+        "practice",
+        436
+      ],
+      "id": "m12-l5-q2",
+      "rationale": "Toetst bewijskwaliteit en actie-eigenaarschap zonder absurde privégegevensverzameling."
+    },
+    {
+      "path": [
+        "practice",
+        437
+      ],
+      "id": "m12-l5-q3",
+      "rationale": "Plausibele administratieve deeloplossingen missen de tijdige inhoudelijke controle van de wijziging."
+    },
+    {
+      "path": [
+        "practice",
+        438
+      ],
+      "id": "m12-l5-r1",
+      "rationale": "Drie behulpzaam bedoelde vervolgacties; onderscheidt verzenden of contactgegevens geven van bevestigde opvolging."
+    },
+    {
+      "path": [
+        "practice",
+        439
+      ],
+      "id": "m12-l5-r2",
+      "rationale": "Alle alternatieven erkennen de fout; onjuiste routes missen uitleg, herleidbaarheid of tijdig herstel."
+    },
+    {
+      "path": [
+        "kit",
+        "m12-l1-dossierfouten"
+      ],
+      "id": "m12-l1-dossierfouten",
+      "rationale": "Geloofwaardige dossier-shortcuts: startlimiet en IBAN-naamcontrole in plaats van de verkeerde registercategorie."
+    },
+    {
+      "path": [
+        "kit",
+        "m12-l5-dossierdilemma"
+      ],
+      "id": "m12-l5-dossierdilemma",
+      "rationale": "Alle opties bieden hulp; de fout zit in uitgestelde klachtbehandeling of een onvoldoende concrete overdracht."
+    },
+    {
+      "path": [
+        "modules",
+        11,
+        "checkpoint",
+        "quiz",
+        0
+      ],
+      "id": "m12-c1",
+      "rationale": "Plausibele gedeeltelijke activeringen tegenover de voorwaarde van geen gebruik."
+    },
+    {
+      "path": [
+        "modules",
+        11,
+        "checkpoint",
+        "quiz",
+        1
+      ],
+      "id": "m12-c2",
+      "rationale": "Vervangt het moeilijk herleidbare bedrag €730 door het foutief toepassen van twaalf stuks op beide coupures; tweede afleider telt alle biljetten tegen de hoogste coupure."
+    },
+    {
+      "path": [
+        "modules",
+        11,
+        "checkpoint",
+        "quiz",
+        2
+      ],
+      "id": "m12-c3",
+      "rationale": "Alle antwoorden zijn zakelijke kredieten; afleiders variëren precies de aansprakelijkheids- of bedragvoorwaarde."
+    },
+    {
+      "path": [
+        "modules",
+        11,
+        "checkpoint",
+        "quiz",
+        3
+      ],
+      "id": "m12-c4",
+      "rationale": "Toetst het doel van eigen inventarisatie tegenover registratiegrens en verwarring van stand met maandlast."
+    },
+    {
+      "path": [
+        "modules",
+        11,
+        "checkpoint",
+        "quiz",
+        5
+      ],
+      "id": "m12-c6",
+      "rationale": "Alle opties verklaren hetzelfde verschil, met omkering van rente/aflossing of verwarring over verwerkingstijdstip."
+    },
+    {
+      "path": [
+        "modules",
+        11,
+        "checkpoint",
+        "quiz",
+        6
+      ],
+      "id": "m12-c7",
+      "rationale": "Alle routes blijven binnen adviesbevoegdheid; verschil is tijdige klachtbehandeling en gerichte overdracht."
+    },
+    {
+      "path": [
+        "modules",
+        11,
+        "checkpoint",
+        "quiz",
+        7
+      ],
+      "id": "m12-c8",
+      "rationale": "Geloofwaardige dossieraantekeningen van vergelijkbare omvang; toetst actie, eigenaar en terugkoppeling in plaats van evidente slordigheid."
+    },
+    {
+      "path": [
+        "practice",
+        395
+      ],
+      "id": "m11-l9-q1",
+      "rationale": "Behoudt echte productcategorieën en verwijdert de extra kwalificaties die juist het ene niet-gekozen product langer maakten."
+    },
+    {
+      "path": [
+        "practice",
+        426
+      ],
+      "id": "m12-l3-q2",
+      "rationale": "Alle alternatieven beschrijven concrete verplichtingen; voegt bij de niet-geregistreerde schulden de relevante maandlast toe in plaats van twee korte labels."
+    },
+    {
+      "path": [
+        "kit",
+        "m09-l4-activity"
+      ],
+      "id": "m09-l4-activity",
+      "rationale": "Maakt de bedoelde didactische volgorde expliciet; voorkomt het onjuiste beeld dat juridische identiteitscontroles pas na de berekening mogen plaatsvinden."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        0
+      ],
+      "id": "mock-a-01",
+      "rationale": "Privévermogen en gebruikelijkheid zijn ieder afzonderlijk onvoldoende voor de wettelijke uitzondering."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        3
+      ],
+      "id": "mock-a-04",
+      "rationale": "Alle opties zijn werkelijke betaalvormen; initiatief en voorafgaande machtiging onderscheiden incasso."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        4
+      ],
+      "id": "mock-a-05",
+      "rationale": "Gelijksoortige uitspraken over rekeninghouder, bankvergunning en soort vermogen; behoud van de drie juiste rechtsvormregels."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        5
+      ],
+      "id": "mock-a-06",
+      "rationale": "Coupon en marktprijs vormen in iedere optie dezelfde twee variabelen."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        6
+      ],
+      "id": "mock-a-07",
+      "rationale": "Nominale rente en maandtermijn zijn geloofwaardige maar onvolledige kostenvergelijkingen."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        7
+      ],
+      "id": "mock-a-08",
+      "rationale": "Drie interpretaties van dezelfde akte: zekerheid, opnamefaciliteit of reeds toegezegd toekomstig krediet."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        8
+      ],
+      "id": "mock-a-09",
+      "rationale": "Koopprijs, herbouwwaarde en verkoopwaarde zijn reële, verwisselbare waardebegrippen."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        9
+      ],
+      "id": "mock-a-10",
+      "rationale": "Afleiders verwarren slachtofferrecht met polisverweer of maken betaling afhankelijk van regres."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        10
+      ],
+      "id": "mock-a-11",
+      "rationale": "Uitkeringsgrondslag wordt onderscheiden van de bestemming van geld en een verzekerd maximum."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        11
+      ],
+      "id": "mock-a-12",
+      "rationale": "Alle alternatieven zijn relevante wettelijke zorgkaders."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        12
+      ],
+      "id": "mock-a-13",
+      "rationale": "Verwisseling van volledig met duurzaam en een vermeende hernieuwde wachttijd zijn de afleiders."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        13
+      ],
+      "id": "mock-a-14",
+      "rationale": "Drie vermogensstructuren met een andere betekenis van de scheiding tussen kringen."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        14
+      ],
+      "id": "mock-a-15",
+      "rationale": "Vergelijking met twee echte vormen van spreiding/overdracht van verzekeringsrisico."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        15
+      ],
+      "id": "mock-a-16",
+      "rationale": "Alle opties verbinden een dekkingsuitkomst aan een concrete contractfactor: polisafgifte, object/tijd of verzekerd risico."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        16
+      ],
+      "id": "mock-a-17",
+      "rationale": "Alle opties beschrijven een aanmaning; vervaldag en wettelijke termijn maken het onderscheid."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        17
+      ],
+      "id": "mock-a-18",
+      "rationale": "Vervangen van verzonnen taken door bestaande, onderling te onderscheiden rollen."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        18
+      ],
+      "id": "mock-a-19",
+      "rationale": "Alle opties zijn bestaande financiële informatiedocumenten."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        19
+      ],
+      "id": "mock-a-20",
+      "rationale": "Factuurbenaming en klanttoestemming zijn geloofwaardige misvattingen over het provisieverbod."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        20
+      ],
+      "id": "mock-a-21",
+      "rationale": "Drie herkenbare bedrijfsrisico’s onderscheiden beroeps-, bedrijfs- en inkomensverzekeringen."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        21
+      ],
+      "id": "mock-a-22",
+      "rationale": "Alle reacties bieden dienstverlening; transparantie, keuzevrijheid en tijdig intern bespreken bepalen de beste combinatie."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        22
+      ],
+      "id": "mock-a-23",
+      "rationale": "Kennismatige identificatie wordt onderscheiden van toestemming en actieve opvolging bij een deadline."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        26
+      ],
+      "id": "mock-a-27",
+      "rationale": "UBO-status, identiteit en vertegenwoordigingsbevoegdheid worden afzonderlijk getoetst."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        32
+      ],
+      "id": "mock-a-33",
+      "rationale": "Opname tegen vergoeding is een plausibele maar niet overeengekomen depositovoorwaarde."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        33
+      ],
+      "id": "mock-a-34",
+      "rationale": "Vier geloofwaardige intakevragen; drie vernauwen te vroeg naar uitvoering, premie of aanbieder."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        34
+      ],
+      "id": "mock-a-35",
+      "rationale": "Alle opties betrekken een adviseur; liquiditeit en de volgorde van inventariseren vormen het inhoudelijke onderscheid."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        35
+      ],
+      "id": "mock-a-36",
+      "rationale": "Alle opties zijn mogelijke kasafhandelingen; het voorgeschreven moment van hertellen maakt het verschil."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        36
+      ],
+      "id": "mock-a-37",
+      "rationale": "Verwarring tussen voorlopig scenario, structurele ruimte en kredietruimte."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        37
+      ],
+      "id": "mock-a-38",
+      "rationale": "Afleiders blijven binnen een echte werkstroom maar kiezen te vroeg dekking of inventariseren onvolledig."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        39
+      ],
+      "id": "mock-a-40",
+      "rationale": "Alle opties behandelen de klacht, maar registratie, eigen verantwoordelijkheid en terugkoppeling verschillen."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        40
+      ],
+      "id": "mock-a-41",
+      "rationale": "Geloofwaardige verwarring tussen datum verwerking, adresmutatie en acceptatie van gewijzigd risico."
+    },
+    {
+      "path": [
+        "mockExams",
+        0,
+        "questions",
+        41
+      ],
+      "id": "mock-a-42",
+      "rationale": "Verschil tussen relatiebeheer, erfrechtelijke vordering en bankbevoegdheid zonder karikaturale privacyfouten."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        0
+      ],
+      "id": "mock-b-01",
+      "rationale": "Verplaatsing van vermogen onderscheiden van ontsparen, sparen uit inkomen en inkomen zelf."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        1
+      ],
+      "id": "mock-b-02",
+      "rationale": "Vier werkelijke inkomensbegrippen vervangen onder meer het onvergelijkbare banksaldo."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        2
+      ],
+      "id": "mock-b-03",
+      "rationale": "Alle opties gaan over het rechtsgevolg voor de toestemmende partner, met onderscheid toestemming, borg en volmacht."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        3
+      ],
+      "id": "mock-b-04",
+      "rationale": "Afleiders verwarren bank met merk en eigen aandeel met gehele gezamenlijke rekening."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        4
+      ],
+      "id": "mock-b-05",
+      "rationale": "Vier soorten zekerheid worden met dezelfde grammaticale vorm vergeleken."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        5
+      ],
+      "id": "mock-b-06",
+      "rationale": "Open-end, open toegang, beursliquiditeit en beperkte deelnemerskring zijn afzonderlijke kenmerken."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        6
+      ],
+      "id": "mock-b-07",
+      "rationale": "Alle afleiders zijn denkbare percentageberekeningen; inclusie van kosten en tijdshorizon onderscheiden JKP."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        7
+      ],
+      "id": "mock-b-08",
+      "rationale": "Vergelijking van zekerheid voor bepaalde versus ruim omschreven vorderingen en een onjuiste opnamefaciliteit."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        8
+      ],
+      "id": "mock-b-09",
+      "rationale": "Parallelle beschrijvingen van drie schuldverlopen; geen verdwenen schuld door rentebetaling."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        10
+      ],
+      "id": "mock-b-11",
+      "rationale": "Alle stellingen beschrijven een reële risicofunctie met fouten rond contractpartij of gecorreleerd risico."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        11
+      ],
+      "id": "mock-b-12",
+      "rationale": "Opzet op de handeling, causaliteit en strafrechtelijk bewijs worden onderscheiden van opzet op de schade."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        12
+      ],
+      "id": "mock-b-13",
+      "rationale": "Vier grenzen van het rechtstreekse vorderingsrecht; geen ongerelateerde polisrollen of casco."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        14
+      ],
+      "id": "mock-b-15",
+      "rationale": "Voorwaardelijke overgangsrechten en het verschil tussen percentage, grondslag en eurobedrag staan in vergelijkbare zinnen. Onafhankelijke tegenlezing: afleider over nieuwe deelnemers specificeert instroom ná de overstap, om deelname aan de oude regeling vóór de overgang niet onjuist uit te sluiten."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        15
+      ],
+      "id": "mock-b-16",
+      "rationale": "Alle opties beoordelen de Anw-toelating; laag inkomen of tijdelijk recht vervangt de ontbrekende toelatingsgrond niet."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        16
+      ],
+      "id": "mock-b-17",
+      "rationale": "Alle alternatieven zijn fondsorganisaties, onderscheiden naar verbonden ondernemingen, bedrijfstak of beroepsgroep."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        19
+      ],
+      "id": "mock-b-20",
+      "rationale": "Afleiders leggen elk een onjuiste afhankelijkheid tussen dienstverlenings- en verzekeringscontract."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        20
+      ],
+      "id": "mock-b-21",
+      "rationale": "Vier geloofwaardige werkwijzen met verschillende reikwijdte van bewaarplicht en gegevenswissing."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        21
+      ],
+      "id": "mock-b-22",
+      "rationale": "Elke aanpak corrigeert of escaleert; timing en volledige erkenning maken het relevante verschil."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        22
+      ],
+      "id": "mock-b-23",
+      "rationale": "Drie plausibele maar onvolledige onderzoeksroutes vervangen evident frauduleuze of ongeautoriseerde reacties."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        25
+      ],
+      "id": "mock-b-26",
+      "rationale": "Plausibele procedurefouten: aanvullend bewijs ondanks voltooiing, adresbewijs voor identiteit en voorwaardelijke vrijgave."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        31
+      ],
+      "id": "mock-b-32",
+      "rationale": "Drie parallelle contractstatussen, met aanvraag en tegenvoorstel als werkelijke verwisselbare bronnen."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        33
+      ],
+      "id": "mock-b-34",
+      "rationale": "Elke optie biedt een werkbare intake of overdracht; relevante toekomstige veranderingen moeten vóór selectie worden betrokken."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        34
+      ],
+      "id": "mock-b-35",
+      "rationale": "Fiscaliteit, blokkering en urgentie zijn in alle opties relevant; de fout zit in afkoopmoment of vermeende gedeeltelijke vrijstelling."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        35
+      ],
+      "id": "mock-b-36",
+      "rationale": "Meerdere opties gebruiken het correcte telbedrag; het procedurele verschil moet de keuze bepalen."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        36
+      ],
+      "id": "mock-b-37",
+      "rationale": "Alle opties zijn begrotingsmethoden; middelen over het jaar en het ontbreken van reservering zijn de misvattingen."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        37
+      ],
+      "id": "mock-b-38",
+      "rationale": "Open behoefteverkenning tegenover product- of administratief gerichte opening; toestemming tegenover alvast vastgelegde overdracht."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        39
+      ],
+      "id": "mock-b-40",
+      "rationale": "Alle opties erkennen enig deel van de klacht; samenhangende registratie en bevoegde opvolging maken de beste afhandeling."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        40
+      ],
+      "id": "mock-b-41",
+      "rationale": "Alle reacties melden de verhuur; de fout zit in een voortijdige dekkingsstatus of het acceptatiemoment."
+    },
+    {
+      "path": [
+        "mockExams",
+        1,
+        "questions",
+        41
+      ],
+      "id": "mock-b-42",
+      "rationale": "Actief relatiebeheer onderscheidt persoonlijke afspraken van rechten van bank, verzekeraar en andere betrokkenen. Onafhankelijke tegenlezing: de afleider stelt de scheidingsafspraak expliciet gelijk aan bankinstemming, zodat een legitiem verzoek om ontslag niet als fout wordt gerekend."
+    },
+    {
+      "path": [
+        "modules",
+        6,
+        "lessons",
+        3
+      ],
+      "id": "m07-l4",
+      "rationale": "De les en het voorbeeld sluiten nu aan op de expliciete UWV-duurzaamheidsbeoordeling in de herziene WGA-vraag. Enige herstelkans betekent niet op zichzelf dat IVA is uitgesloten. Bron: bestaande m07-iva, UWV https://www.uwv.nl/nl/wia/iva, opnieuw gelezen 2026-12-10."
+    }
+  ]
+}

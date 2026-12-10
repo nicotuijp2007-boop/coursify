@@ -1,0 +1,31 @@
+{
+  "baselineCommit": "201008c8abcbe32366a615995261a22a4d2f2fd5",
+  "courseSha256": "4b772a55a4f18915e1c24aa648cffa921ff9d0bca6be2347cc64e1a2bff1925d",
+  "courseBytes": 1878194,
+  "questionActivityEdits": 519,
+  "lessonClarifications": 1,
+  "qualityGate": "passed",
+  "unitTests": {
+    "passed": 196,
+    "skipped": 1
+  },
+  "finalContentIntegrityTests": {
+    "passed": 14
+  },
+  "wftBrowserChecks": {
+    "passed": 50,
+    "total": 50
+  },
+  "mockBrowserChecks": {
+    "passed": 37,
+    "total": 37
+  },
+  "build": "passed (includes TypeScript checks)",
+  "buildWarning": "Existing 616.33 kB JavaScript chunk-size warning",
+  "gradingIdentityChecks": "IDs, keyed indices, option counts, numeric answers, objective/source mappings preserved",
+  "mockVersions": [
+    "2026-01-v2",
+    "2026-01-v2"
+  ],
+  "backendVerification": "Fake account and in-memory backend only; no learner account data used"
+}

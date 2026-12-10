@@ -104,6 +104,25 @@ server-enforced examination; the learner controls the device and clock. It does 
 certificate. Wft `#exam` and `#certificate` routes show exam information; the SQL examination and
 certificate routes keep their existing behaviour.
 
+## Question-quality correction
+
+The December 2026 editorial revision responds to the learner's report that correct answers were
+often the longest and incorrect alternatives were implausible. Lesson questions, checkpoints,
+interactive activities and both mock sets were reviewed for realistic misconceptions, comparable
+specificity and an unambiguous answer. Feedback now explains the decisive distinction between
+plausible alternatives. The WGA lesson and its example also use an explicit non-durability finding
+instead of treating any possibility of recovery as enough to rule out IVA.
+
+[QUESTION_QUALITY.md](QUESTION_QUALITY.md) records the before/after measurements, the complete item
+review, preservation checks and the limits of the method. `npm run test:wft-question-quality`
+detects collection-level clues from both the longest and shortest options, using character and word
+counts and exact-set selection for multi-answer questions. This supplements editorial review;
+passing it does not establish empirical difficulty or predict a CDFD result.
+
+Both mock sets are now version `2026-01-v2`. Previous-version attempts are kept in storage but are
+not resumed or rescored against revised question wording. Ordinary lesson and checkpoint progress
+remains compatible because learning targets, keyed meanings and answer indices are preserved.
+
 ## Code and saved progress
 
 | Path | Responsibility |
@@ -123,7 +142,8 @@ certificate routes keep their existing behaviour.
 with answers, flags, position, mode and timestamps. Both maps use the existing per-account, per-course
 JSON and saver, including local caching, retries and visible save failures. Older and unknown progress
 fields are preserved. Incompatible mock versions remain in the stored document but are not resumed
-or rescored against different keys. Modules 01–05 and their existing question/kit IDs remain unchanged.
+or rescored against different keys. Existing lesson, question and activity IDs remain stable across
+this editorial correction; wording and distractors have been revised.
 One historical BKR source now carries an explicit download-availability note; its original citation is
 preserved alongside an accessible dated appendix for the code provisions. No database migration,
 authentication rule or protected examination table changes.
@@ -134,6 +154,7 @@ authentication rule or protected examination table changes.
 npm ci
 npm run typecheck
 npm test
+npm run test:wft-question-quality
 npm run build
 npm run preview -- --host 127.0.0.1
 ```
@@ -164,8 +185,10 @@ boundaries around shared navigation and progress.
 
 For a new examination period, select the official profile and legal reference date first. Follow
 `sourceIds` and `objectiveIds` to update explanations, examples, questions, calculations and coverage
-together. A changed question needs a new ID; a changed mock set needs a new version. Do not silently
-reuse old answers as evidence for different content. Review mutable tax, pension, insurance and
+together. A change to a question's learning target or keyed meaning needs a new ID; a changed mock
+set needs a new version. Editorial corrections may preserve ordinary practice IDs only when the
+target, keyed meaning, answer indices and grading remain compatible. Do not silently reuse old
+answers as evidence for different content. Review mutable tax, pension, insurance and
 credit figures before an exam on or after 1 April 2027.
 
 The course is hand-authored. The generic builder does not round-trip its study metadata, source
