@@ -399,6 +399,8 @@ const doneRow = [{ course_id: 'sql', progress: allPassed, updated_at: new Date()
   ok('exam: after passing, no second attempt is offered', (await p.locator('button', { hasText: 'Start the exam' }).count()) === 0);
   await p.goto(base);
   await p.locator('.catalog-card').first().waitFor();
+  // The card renders before its asynchronous account certificate query resolves.
+  await p.locator('.catalog-card').first().getByText('Certified · 100%', { exact: true }).waitFor();
   ok('catalogue: shows the course as certified', /Certified · 100%/.test(await p.locator('.catalog-card').first().textContent()));
   const certs = p.context().supabase.certificates;
   await p.context().close();

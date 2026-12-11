@@ -407,7 +407,9 @@ dialog.modal h2 { font-size: var(--text-xl); margin-bottom: var(--space-2); }
 
 /* ---------------------------------------------------------------- reduced motion: everything visible, nothing moves */
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; transition-delay: 0ms !important; scroll-behavior: auto !important; }
+  /* Disable transitions fully: even a 1ms visibility transition can leave drawer links hidden
+     when focus is moved into the newly opened menu. */
+  *, *::before, *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; transition: none !important; scroll-behavior: auto !important; }
   .mp-reveal, .mp-reveal[data-reveal="armed"] { opacity: 1; transform: none; }
   .flip[aria-pressed="true"] .flip-inner { transform: none; }
   .flip-face.back { transform: none; visibility: hidden; }

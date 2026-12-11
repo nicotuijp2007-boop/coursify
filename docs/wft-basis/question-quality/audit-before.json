@@ -1,0 +1,2064 @@
+{
+  "policy": {
+    "minGroupSize": 20,
+    "maxAdvantage": 0.1,
+    "ties": "Uniform random selection at the length boundary",
+    "multi": "Exact keyed set, no partial credit"
+  },
+  "groups": [
+    {
+      "group": "practice-single",
+      "count": 224,
+      "chance": 0.27380952380952406,
+      "longest-characters": 0.7418154761904763,
+      "shortest-characters": 0.09523809523809523,
+      "longest-words": 0.5840773809523808,
+      "shortest-words": 0.11532738095238095,
+      "answerPositionsByOptionCount": {
+        "3": [
+          15,
+          22,
+          27
+        ],
+        "4": [
+          38,
+          46,
+          50,
+          26
+        ]
+      }
+    },
+    {
+      "group": "practice-multi",
+      "count": 114,
+      "chance": 0.18128654970760233,
+      "longest-characters": 0.2719298245614035,
+      "shortest-characters": 0.16520467836257313,
+      "longest-words": 0.2514619883040935,
+      "shortest-words": 0.16374269005847952,
+      "answerPositionsByOptionCount": {}
+    },
+    {
+      "group": "checkpoint-single",
+      "count": 103,
+      "chance": 0.2944983818770225,
+      "longest-characters": 0.7241100323624595,
+      "shortest-characters": 0.1318770226537217,
+      "longest-words": 0.6407766990291263,
+      "shortest-words": 0.13430420711974111,
+      "answerPositionsByOptionCount": {
+        "3": [
+          19,
+          19,
+          17
+        ],
+        "4": [
+          8,
+          16,
+          15,
+          9
+        ]
+      }
+    },
+    {
+      "group": "dilemma-single",
+      "count": 22,
+      "chance": 0.3333333333333332,
+      "longest-characters": 0.9545454545454546,
+      "shortest-characters": 0,
+      "longest-words": 0.8863636363636364,
+      "shortest-words": 0,
+      "answerPositionsByOptionCount": {
+        "3": [
+          4,
+          18,
+          0
+        ]
+      }
+    },
+    {
+      "group": "exam-single",
+      "count": 41,
+      "chance": 0.282520325203252,
+      "longest-characters": 0.7073170731707317,
+      "shortest-characters": 0.1951219512195122,
+      "longest-words": 0.6219512195121951,
+      "shortest-words": 0.23170731707317074,
+      "answerPositionsByOptionCount": {
+        "3": [
+          5,
+          5,
+          6
+        ],
+        "4": [
+          4,
+          7,
+          8,
+          6
+        ]
+      }
+    },
+    {
+      "group": "exam-dropdown",
+      "count": 34,
+      "chance": 0.3333333333333334,
+      "longest-characters": 0.5049019607843137,
+      "shortest-characters": 0.19607843137254902,
+      "longest-words": 0.4264705882352942,
+      "shortest-words": 0.23529411764705882,
+      "answerPositionsByOptionCount": {
+        "3": [
+          14,
+          9,
+          11
+        ]
+      }
+    },
+    {
+      "group": "exam-multi",
+      "count": 10,
+      "chance": 0.13333333333333333,
+      "longest-characters": 0.5,
+      "shortest-characters": 0,
+      "longest-words": 0.3,
+      "shortest-words": 0,
+      "answerPositionsByOptionCount": {}
+    }
+  ],
+  "flags": [
+    {
+      "group": "practice-single",
+      "heuristic": "longest-characters",
+      "accuracy": 0.7418154761904763,
+      "chance": 0.27380952380952406,
+      "advantage": 0.4680059523809522
+    },
+    {
+      "group": "practice-single",
+      "heuristic": "longest-words",
+      "accuracy": 0.5840773809523808,
+      "chance": 0.27380952380952406,
+      "advantage": 0.31026785714285676
+    },
+    {
+      "group": "checkpoint-single",
+      "heuristic": "longest-characters",
+      "accuracy": 0.7241100323624595,
+      "chance": 0.2944983818770225,
+      "advantage": 0.42961165048543704
+    },
+    {
+      "group": "checkpoint-single",
+      "heuristic": "longest-words",
+      "accuracy": 0.6407766990291263,
+      "chance": 0.2944983818770225,
+      "advantage": 0.3462783171521038
+    },
+    {
+      "group": "dilemma-single",
+      "heuristic": "longest-characters",
+      "accuracy": 0.9545454545454546,
+      "chance": 0.3333333333333332,
+      "advantage": 0.6212121212121213
+    },
+    {
+      "group": "dilemma-single",
+      "heuristic": "longest-words",
+      "accuracy": 0.8863636363636364,
+      "chance": 0.3333333333333332,
+      "advantage": 0.5530303030303032
+    },
+    {
+      "group": "exam-single",
+      "heuristic": "longest-characters",
+      "accuracy": 0.7073170731707317,
+      "chance": 0.282520325203252,
+      "advantage": 0.4247967479674797
+    },
+    {
+      "group": "exam-single",
+      "heuristic": "longest-words",
+      "accuracy": 0.6219512195121951,
+      "chance": 0.282520325203252,
+      "advantage": 0.33943089430894313
+    },
+    {
+      "group": "exam-dropdown",
+      "heuristic": "longest-characters",
+      "accuracy": 0.5049019607843137,
+      "chance": 0.3333333333333334,
+      "advantage": 0.17156862745098028
+    }
+  ],
+  "lengthOutliers": [
+    {
+      "id": "m01-l1-q1",
+      "group": "practice-single",
+      "ratio": 1.61,
+      "lengths": [
+        36,
+        41,
+        67,
+        48
+      ]
+    },
+    {
+      "id": "m01-l1-q2",
+      "group": "practice-single",
+      "ratio": 2.83,
+      "lengths": [
+        113,
+        35,
+        52,
+        33
+      ]
+    },
+    {
+      "id": "m01-l1-q3",
+      "group": "practice-single",
+      "ratio": 2.2,
+      "lengths": [
+        32,
+        91,
+        40,
+        52
+      ]
+    },
+    {
+      "id": "m01-l1-r2",
+      "group": "practice-single",
+      "ratio": 2.73,
+      "lengths": [
+        32,
+        46,
+        34,
+        102
+      ]
+    },
+    {
+      "id": "m01-l2-q3",
+      "group": "practice-single",
+      "ratio": 1.64,
+      "lengths": [
+        63,
+        77,
+        67,
+        113
+      ]
+    },
+    {
+      "id": "m01-l3-q1",
+      "group": "practice-single",
+      "ratio": 1.68,
+      "lengths": [
+        59,
+        48,
+        92,
+        57
+      ]
+    },
+    {
+      "id": "m01-l3-q2",
+      "group": "practice-single",
+      "ratio": 1.72,
+      "lengths": [
+        100,
+        53,
+        63,
+        58
+      ]
+    },
+    {
+      "id": "m01-l3-r1",
+      "group": "practice-single",
+      "ratio": 1.9,
+      "lengths": [
+        44,
+        93,
+        49,
+        54
+      ]
+    },
+    {
+      "id": "m01-l4-q3",
+      "group": "practice-single",
+      "ratio": 1.51,
+      "lengths": [
+        90,
+        41,
+        71,
+        67
+      ]
+    },
+    {
+      "id": "m01-l4-r2",
+      "group": "practice-single",
+      "ratio": 1.65,
+      "lengths": [
+        58,
+        58,
+        64,
+        99
+      ]
+    },
+    {
+      "id": "m02-l3-q1",
+      "group": "practice-single",
+      "ratio": 1.72,
+      "lengths": [
+        56,
+        42,
+        61,
+        91
+      ]
+    },
+    {
+      "id": "m02-l3-r1",
+      "group": "practice-single",
+      "ratio": 2.06,
+      "lengths": [
+        133,
+        48,
+        90,
+        56
+      ]
+    },
+    {
+      "id": "m02-l4-q1",
+      "group": "practice-single",
+      "ratio": 1.92,
+      "lengths": [
+        25,
+        38,
+        80,
+        62
+      ]
+    },
+    {
+      "id": "m02-l6-r2",
+      "group": "practice-single",
+      "ratio": 1.95,
+      "lengths": [
+        40,
+        91,
+        62,
+        38
+      ]
+    },
+    {
+      "id": "m03-l1-q3",
+      "group": "practice-single",
+      "ratio": 1.72,
+      "lengths": [
+        56,
+        43,
+        85
+      ]
+    },
+    {
+      "id": "m03-l3-q3",
+      "group": "practice-single",
+      "ratio": 1.86,
+      "lengths": [
+        52,
+        59,
+        103
+      ]
+    },
+    {
+      "id": "m03-l6-q1",
+      "group": "practice-single",
+      "ratio": 1.75,
+      "lengths": [
+        15,
+        17,
+        28
+      ]
+    },
+    {
+      "id": "m03-l6-q2",
+      "group": "practice-single",
+      "ratio": 0.31,
+      "lengths": [
+        17,
+        52,
+        59
+      ]
+    },
+    {
+      "id": "m03-l6-q3",
+      "group": "practice-single",
+      "ratio": 1.6,
+      "lengths": [
+        65,
+        100,
+        60
+      ]
+    },
+    {
+      "id": "m04-l2-q1",
+      "group": "practice-single",
+      "ratio": 1.67,
+      "lengths": [
+        86,
+        115,
+        67,
+        53
+      ]
+    },
+    {
+      "id": "m04-l2-q3",
+      "group": "practice-single",
+      "ratio": 1.68,
+      "lengths": [
+        63,
+        44,
+        45,
+        85
+      ]
+    },
+    {
+      "id": "m04-l3-q2",
+      "group": "practice-single",
+      "ratio": 1.83,
+      "lengths": [
+        57,
+        30,
+        91,
+        62
+      ]
+    },
+    {
+      "id": "m04-l4-q1",
+      "group": "practice-single",
+      "ratio": 0.53,
+      "lengths": [
+        24,
+        17,
+        19,
+        53
+      ]
+    },
+    {
+      "id": "m04-l4-q2",
+      "group": "practice-single",
+      "ratio": 1.69,
+      "lengths": [
+        57,
+        38,
+        84,
+        54
+      ]
+    },
+    {
+      "id": "m04-l5-r2",
+      "group": "practice-single",
+      "ratio": 1.62,
+      "lengths": [
+        64,
+        99,
+        58,
+        61
+      ]
+    },
+    {
+      "id": "m04-l6-q1",
+      "group": "practice-single",
+      "ratio": 1.86,
+      "lengths": [
+        50,
+        59,
+        105,
+        60
+      ]
+    },
+    {
+      "id": "m04-l6-q3",
+      "group": "practice-single",
+      "ratio": 2.12,
+      "lengths": [
+        140,
+        80,
+        53,
+        65
+      ]
+    },
+    {
+      "id": "m04-l6-r1",
+      "group": "practice-single",
+      "ratio": 1.84,
+      "lengths": [
+        73,
+        65,
+        79,
+        133
+      ]
+    },
+    {
+      "id": "m05-l1-q3",
+      "group": "practice-single",
+      "ratio": 0.54,
+      "lengths": [
+        22,
+        54,
+        20,
+        36
+      ]
+    },
+    {
+      "id": "m05-l2-q2",
+      "group": "practice-single",
+      "ratio": 0.58,
+      "lengths": [
+        66,
+        67,
+        40,
+        75
+      ]
+    },
+    {
+      "id": "m05-l4-q2",
+      "group": "practice-single",
+      "ratio": 0.62,
+      "lengths": [
+        37,
+        30,
+        54,
+        55
+      ]
+    },
+    {
+      "id": "m05-l4-r2",
+      "group": "practice-single",
+      "ratio": 1.63,
+      "lengths": [
+        49,
+        48,
+        86,
+        61
+      ]
+    },
+    {
+      "id": "m05-l5-q2",
+      "group": "practice-single",
+      "ratio": 1.7,
+      "lengths": [
+        63,
+        70,
+        56,
+        107
+      ]
+    },
+    {
+      "id": "m05-l6-r2",
+      "group": "practice-single",
+      "ratio": 1.93,
+      "lengths": [
+        43,
+        103,
+        56,
+        61
+      ]
+    },
+    {
+      "id": "m06-l2-q1",
+      "group": "practice-single",
+      "ratio": 0.45,
+      "lengths": [
+        29,
+        63,
+        66
+      ]
+    },
+    {
+      "id": "m06-l8-q3",
+      "group": "practice-single",
+      "ratio": 1.52,
+      "lengths": [
+        58,
+        92,
+        63
+      ]
+    },
+    {
+      "id": "m07-l4-q2",
+      "group": "practice-single",
+      "ratio": 1.76,
+      "lengths": [
+        29,
+        37,
+        64,
+        43
+      ]
+    },
+    {
+      "id": "m07-l4-r2",
+      "group": "practice-single",
+      "ratio": 2.13,
+      "lengths": [
+        130,
+        67,
+        56,
+        60
+      ]
+    },
+    {
+      "id": "m07-l5-q1",
+      "group": "practice-single",
+      "ratio": 1.58,
+      "lengths": [
+        51,
+        72,
+        33,
+        82
+      ]
+    },
+    {
+      "id": "m07-l7-q1",
+      "group": "practice-single",
+      "ratio": 1.69,
+      "lengths": [
+        51,
+        41,
+        86,
+        61
+      ]
+    },
+    {
+      "id": "m07-l8-q1",
+      "group": "practice-single",
+      "ratio": 0.58,
+      "lengths": [
+        40,
+        22,
+        56,
+        17
+      ]
+    },
+    {
+      "id": "m07-l8-r2",
+      "group": "practice-single",
+      "ratio": 2.32,
+      "lengths": [
+        56,
+        47,
+        130,
+        65
+      ]
+    },
+    {
+      "id": "m07-l9-q1",
+      "group": "practice-single",
+      "ratio": 0.31,
+      "lengths": [
+        7,
+        42,
+        19,
+        6
+      ]
+    },
+    {
+      "id": "m07-l9-r2",
+      "group": "practice-single",
+      "ratio": 1.82,
+      "lengths": [
+        67,
+        60,
+        76,
+        123
+      ]
+    },
+    {
+      "id": "m08-l1-q3",
+      "group": "practice-single",
+      "ratio": 1.69,
+      "lengths": [
+        46,
+        44,
+        95,
+        79
+      ]
+    },
+    {
+      "id": "m08-l1-r1",
+      "group": "practice-single",
+      "ratio": 2.22,
+      "lengths": [
+        48,
+        43,
+        39,
+        96
+      ]
+    },
+    {
+      "id": "m08-l1-r2",
+      "group": "practice-single",
+      "ratio": 0.13,
+      "lengths": [
+        6,
+        39,
+        61,
+        37
+      ]
+    },
+    {
+      "id": "m08-l2-q3",
+      "group": "practice-single",
+      "ratio": 1.9,
+      "lengths": [
+        43,
+        86,
+        48,
+        45
+      ]
+    },
+    {
+      "id": "m08-l2-r1",
+      "group": "practice-single",
+      "ratio": 1.69,
+      "lengths": [
+        54,
+        62,
+        65,
+        102
+      ]
+    },
+    {
+      "id": "m08-l3-r2",
+      "group": "practice-single",
+      "ratio": 1.61,
+      "lengths": [
+        59,
+        56,
+        99,
+        69
+      ]
+    },
+    {
+      "id": "m08-l4-r2",
+      "group": "practice-single",
+      "ratio": 1.72,
+      "lengths": [
+        94,
+        48,
+        51,
+        65
+      ]
+    },
+    {
+      "id": "m08-l7-q1",
+      "group": "practice-single",
+      "ratio": 0.52,
+      "lengths": [
+        8,
+        9,
+        9,
+        35
+      ]
+    },
+    {
+      "id": "m08-l7-q3",
+      "group": "practice-single",
+      "ratio": 1.81,
+      "lengths": [
+        109,
+        75,
+        48,
+        58
+      ]
+    },
+    {
+      "id": "m08-l7-r1",
+      "group": "practice-single",
+      "ratio": 1.51,
+      "lengths": [
+        65,
+        19,
+        51,
+        68
+      ]
+    },
+    {
+      "id": "m08-l8-r2",
+      "group": "practice-single",
+      "ratio": 2.41,
+      "lengths": [
+        64,
+        80,
+        48,
+        154
+      ]
+    },
+    {
+      "id": "m08-l9-q3",
+      "group": "practice-single",
+      "ratio": 1.9,
+      "lengths": [
+        60,
+        47,
+        100,
+        51
+      ]
+    },
+    {
+      "id": "m09-l2-q2",
+      "group": "practice-single",
+      "ratio": 1.55,
+      "lengths": [
+        80,
+        110,
+        62
+      ]
+    },
+    {
+      "id": "m09-l3-q2",
+      "group": "practice-single",
+      "ratio": 1.55,
+      "lengths": [
+        56,
+        54,
+        85
+      ]
+    },
+    {
+      "id": "m09-l4-r2",
+      "group": "practice-single",
+      "ratio": 1.71,
+      "lengths": [
+        56,
+        60,
+        99
+      ]
+    },
+    {
+      "id": "m09-l6-r1",
+      "group": "practice-single",
+      "ratio": 1.62,
+      "lengths": [
+        69,
+        48,
+        95
+      ]
+    },
+    {
+      "id": "m09-l7-r1",
+      "group": "practice-single",
+      "ratio": 1.8,
+      "lengths": [
+        54,
+        57,
+        100
+      ]
+    },
+    {
+      "id": "m09-l8-r1",
+      "group": "practice-single",
+      "ratio": 1.83,
+      "lengths": [
+        48,
+        72,
+        110
+      ]
+    },
+    {
+      "id": "m10-l1-r1",
+      "group": "practice-single",
+      "ratio": 1.62,
+      "lengths": [
+        56,
+        29,
+        77,
+        58
+      ]
+    },
+    {
+      "id": "m10-l2-q3",
+      "group": "practice-single",
+      "ratio": 1.68,
+      "lengths": [
+        83,
+        54,
+        37,
+        57
+      ]
+    },
+    {
+      "id": "m10-l6-q2",
+      "group": "practice-single",
+      "ratio": 1.52,
+      "lengths": [
+        65,
+        76,
+        32,
+        53
+      ]
+    },
+    {
+      "id": "m10-l6-q3",
+      "group": "practice-single",
+      "ratio": 1.59,
+      "lengths": [
+        73,
+        64,
+        98,
+        48
+      ]
+    },
+    {
+      "id": "m10-l7-r2",
+      "group": "practice-single",
+      "ratio": 1.62,
+      "lengths": [
+        96,
+        50,
+        81,
+        47
+      ]
+    },
+    {
+      "id": "m11-l3-q3",
+      "group": "practice-single",
+      "ratio": 2.03,
+      "lengths": [
+        46,
+        111,
+        65,
+        53
+      ]
+    },
+    {
+      "id": "m11-l3-r1",
+      "group": "practice-single",
+      "ratio": 2.31,
+      "lengths": [
+        121,
+        58,
+        52,
+        47
+      ]
+    },
+    {
+      "id": "m11-l4-q2",
+      "group": "practice-single",
+      "ratio": 1.65,
+      "lengths": [
+        90,
+        43,
+        51,
+        70
+      ]
+    },
+    {
+      "id": "m11-l5-q2",
+      "group": "practice-single",
+      "ratio": 0.41,
+      "lengths": [
+        31,
+        38,
+        14,
+        34
+      ]
+    },
+    {
+      "id": "m11-l5-q3",
+      "group": "practice-single",
+      "ratio": 1.83,
+      "lengths": [
+        63,
+        105,
+        51,
+        58
+      ]
+    },
+    {
+      "id": "m11-l5-r1",
+      "group": "practice-single",
+      "ratio": 1.81,
+      "lengths": [
+        35,
+        65,
+        49,
+        90
+      ]
+    },
+    {
+      "id": "m11-l6-r2",
+      "group": "practice-single",
+      "ratio": 1.51,
+      "lengths": [
+        47,
+        33,
+        55,
+        68
+      ]
+    },
+    {
+      "id": "m11-l7-q2",
+      "group": "practice-single",
+      "ratio": 0.63,
+      "lengths": [
+        22,
+        40,
+        30,
+        35
+      ]
+    },
+    {
+      "id": "m11-l7-r1",
+      "group": "practice-single",
+      "ratio": 1.53,
+      "lengths": [
+        76,
+        81,
+        43,
+        102
+      ]
+    },
+    {
+      "id": "m11-l8-r2",
+      "group": "practice-single",
+      "ratio": 1.68,
+      "lengths": [
+        94,
+        73,
+        49,
+        46
+      ]
+    },
+    {
+      "id": "m11-l9-r1",
+      "group": "practice-single",
+      "ratio": 1.59,
+      "lengths": [
+        41,
+        80,
+        86,
+        41
+      ]
+    },
+    {
+      "id": "m11-l10-r2",
+      "group": "practice-single",
+      "ratio": 1.55,
+      "lengths": [
+        61,
+        68,
+        65,
+        100
+      ]
+    },
+    {
+      "id": "m11-l11-q1",
+      "group": "practice-single",
+      "ratio": 1.7,
+      "lengths": [
+        53,
+        96,
+        64,
+        52
+      ]
+    },
+    {
+      "id": "m11-l12-q2",
+      "group": "practice-single",
+      "ratio": 1.7,
+      "lengths": [
+        51,
+        100,
+        64,
+        61
+      ]
+    },
+    {
+      "id": "m11-l12-q3",
+      "group": "practice-single",
+      "ratio": 1.63,
+      "lengths": [
+        34,
+        39,
+        86,
+        85
+      ]
+    },
+    {
+      "id": "m11-l12-r1",
+      "group": "practice-single",
+      "ratio": 1.87,
+      "lengths": [
+        108,
+        63,
+        67,
+        43
+      ]
+    },
+    {
+      "id": "m12-l2-q2",
+      "group": "practice-single",
+      "ratio": 1.6,
+      "lengths": [
+        42,
+        75,
+        52
+      ]
+    },
+    {
+      "id": "m12-l3-q3",
+      "group": "practice-single",
+      "ratio": 1.52,
+      "lengths": [
+        51,
+        70,
+        92
+      ]
+    },
+    {
+      "id": "m12-l3-r1",
+      "group": "practice-single",
+      "ratio": 0.4,
+      "lengths": [
+        21,
+        52,
+        54
+      ]
+    },
+    {
+      "id": "m01-c1",
+      "group": "checkpoint-single",
+      "ratio": 1.82,
+      "lengths": [
+        29,
+        60,
+        37
+      ]
+    },
+    {
+      "id": "m01-c2",
+      "group": "checkpoint-single",
+      "ratio": 1.56,
+      "lengths": [
+        60,
+        45,
+        82
+      ]
+    },
+    {
+      "id": "m01-c3",
+      "group": "checkpoint-single",
+      "ratio": 1.58,
+      "lengths": [
+        68,
+        53,
+        33
+      ]
+    },
+    {
+      "id": "m01-c4",
+      "group": "checkpoint-single",
+      "ratio": 2.59,
+      "lengths": [
+        29,
+        92,
+        42
+      ]
+    },
+    {
+      "id": "m01-c6",
+      "group": "checkpoint-single",
+      "ratio": 2.36,
+      "lengths": [
+        85,
+        24,
+        48
+      ]
+    },
+    {
+      "id": "m02-c3",
+      "group": "checkpoint-single",
+      "ratio": 0.23,
+      "lengths": [
+        52,
+        8,
+        18
+      ]
+    },
+    {
+      "id": "m02-c4",
+      "group": "checkpoint-single",
+      "ratio": 1.67,
+      "lengths": [
+        7,
+        5,
+        10
+      ]
+    },
+    {
+      "id": "m02-c6",
+      "group": "checkpoint-single",
+      "ratio": 1.67,
+      "lengths": [
+        53,
+        85,
+        49
+      ]
+    },
+    {
+      "id": "m03-c5",
+      "group": "checkpoint-single",
+      "ratio": 2.16,
+      "lengths": [
+        37,
+        36,
+        79
+      ]
+    },
+    {
+      "id": "m04-c2",
+      "group": "checkpoint-single",
+      "ratio": 1.74,
+      "lengths": [
+        38,
+        86,
+        61
+      ]
+    },
+    {
+      "id": "m04-c3",
+      "group": "checkpoint-single",
+      "ratio": 1.59,
+      "lengths": [
+        56,
+        55,
+        88
+      ]
+    },
+    {
+      "id": "m04-c4",
+      "group": "checkpoint-single",
+      "ratio": 0.25,
+      "lengths": [
+        12,
+        48,
+        48
+      ]
+    },
+    {
+      "id": "m04-c6",
+      "group": "checkpoint-single",
+      "ratio": 2.03,
+      "lengths": [
+        65,
+        65,
+        132
+      ]
+    },
+    {
+      "id": "m05-cp-q1",
+      "group": "checkpoint-single",
+      "ratio": 2.19,
+      "lengths": [
+        84,
+        121,
+        36,
+        46
+      ]
+    },
+    {
+      "id": "m05-cp-q2",
+      "group": "checkpoint-single",
+      "ratio": 1.86,
+      "lengths": [
+        52,
+        46,
+        86,
+        41
+      ]
+    },
+    {
+      "id": "m05-cp-q5",
+      "group": "checkpoint-single",
+      "ratio": 1.65,
+      "lengths": [
+        49,
+        79,
+        36,
+        59
+      ]
+    },
+    {
+      "id": "m05-cp-q6",
+      "group": "checkpoint-single",
+      "ratio": 2.25,
+      "lengths": [
+        56,
+        63,
+        139,
+        66
+      ]
+    },
+    {
+      "id": "m05-cp-q7",
+      "group": "checkpoint-single",
+      "ratio": 2.04,
+      "lengths": [
+        64,
+        56,
+        128,
+        68
+      ]
+    },
+    {
+      "id": "m05-cp-q8",
+      "group": "checkpoint-single",
+      "ratio": 1.7,
+      "lengths": [
+        72,
+        121,
+        64,
+        77
+      ]
+    },
+    {
+      "id": "m06-c3",
+      "group": "checkpoint-single",
+      "ratio": 1.85,
+      "lengths": [
+        56,
+        64,
+        111
+      ]
+    },
+    {
+      "id": "m06-c4",
+      "group": "checkpoint-single",
+      "ratio": 1.54,
+      "lengths": [
+        101,
+        62,
+        69
+      ]
+    },
+    {
+      "id": "m06-c8",
+      "group": "checkpoint-single",
+      "ratio": 1.8,
+      "lengths": [
+        45,
+        98,
+        64
+      ]
+    },
+    {
+      "id": "m06-c9",
+      "group": "checkpoint-single",
+      "ratio": 1.75,
+      "lengths": [
+        71,
+        59,
+        114
+      ]
+    },
+    {
+      "id": "m06-c10",
+      "group": "checkpoint-single",
+      "ratio": 1.51,
+      "lengths": [
+        116,
+        87,
+        67
+      ]
+    },
+    {
+      "id": "m07-cp-q2",
+      "group": "checkpoint-single",
+      "ratio": 0.19,
+      "lengths": [
+        26,
+        34,
+        7,
+        49
+      ]
+    },
+    {
+      "id": "m07-cp-q5",
+      "group": "checkpoint-single",
+      "ratio": 1.86,
+      "lengths": [
+        71,
+        54,
+        54,
+        111
+      ]
+    },
+    {
+      "id": "m07-cp-q6",
+      "group": "checkpoint-single",
+      "ratio": 0.16,
+      "lengths": [
+        3,
+        3,
+        3,
+        49
+      ]
+    },
+    {
+      "id": "m07-cp-q7",
+      "group": "checkpoint-single",
+      "ratio": 2.02,
+      "lengths": [
+        58,
+        65,
+        119,
+        54
+      ]
+    },
+    {
+      "id": "m07-cp-q8",
+      "group": "checkpoint-single",
+      "ratio": 1.51,
+      "lengths": [
+        82,
+        41,
+        67,
+        55
+      ]
+    },
+    {
+      "id": "m07-cp-q9",
+      "group": "checkpoint-single",
+      "ratio": 1.53,
+      "lengths": [
+        101,
+        123,
+        69,
+        71
+      ]
+    },
+    {
+      "id": "m07-cp-q10",
+      "group": "checkpoint-single",
+      "ratio": 1.81,
+      "lengths": [
+        56,
+        52,
+        79,
+        113
+      ]
+    },
+    {
+      "id": "m08-check-1",
+      "group": "checkpoint-single",
+      "ratio": 1.66,
+      "lengths": [
+        52,
+        85,
+        44,
+        58
+      ]
+    },
+    {
+      "id": "m08-check-3",
+      "group": "checkpoint-single",
+      "ratio": 1.96,
+      "lengths": [
+        60,
+        119,
+        70,
+        52
+      ]
+    },
+    {
+      "id": "m08-check-4",
+      "group": "checkpoint-single",
+      "ratio": 1.99,
+      "lengths": [
+        68,
+        46,
+        35,
+        99
+      ]
+    },
+    {
+      "id": "m08-check-8",
+      "group": "checkpoint-single",
+      "ratio": 1.8,
+      "lengths": [
+        77,
+        32,
+        49,
+        47
+      ]
+    },
+    {
+      "id": "m08-check-9",
+      "group": "checkpoint-single",
+      "ratio": 1.94,
+      "lengths": [
+        75,
+        85,
+        73,
+        151
+      ]
+    },
+    {
+      "id": "m09-c1",
+      "group": "checkpoint-single",
+      "ratio": 1.91,
+      "lengths": [
+        59,
+        125,
+        72
+      ]
+    },
+    {
+      "id": "m09-c3",
+      "group": "checkpoint-single",
+      "ratio": 1.86,
+      "lengths": [
+        70,
+        78,
+        138
+      ]
+    },
+    {
+      "id": "m09-c4",
+      "group": "checkpoint-single",
+      "ratio": 1.73,
+      "lengths": [
+        45,
+        82,
+        50
+      ]
+    },
+    {
+      "id": "m09-c6",
+      "group": "checkpoint-single",
+      "ratio": 1.6,
+      "lengths": [
+        72,
+        62,
+        107
+      ]
+    },
+    {
+      "id": "m09-c7",
+      "group": "checkpoint-single",
+      "ratio": 1.88,
+      "lengths": [
+        57,
+        108,
+        58
+      ]
+    },
+    {
+      "id": "m09-c8",
+      "group": "checkpoint-single",
+      "ratio": 1.52,
+      "lengths": [
+        70,
+        49,
+        43
+      ]
+    },
+    {
+      "id": "m09-c9",
+      "group": "checkpoint-single",
+      "ratio": 1.5,
+      "lengths": [
+        80,
+        73,
+        115
+      ]
+    },
+    {
+      "id": "m10-cp-q3",
+      "group": "checkpoint-single",
+      "ratio": 1.56,
+      "lengths": [
+        64,
+        39,
+        49,
+        35
+      ]
+    },
+    {
+      "id": "m10-cp-q5",
+      "group": "checkpoint-single",
+      "ratio": 1.54,
+      "lengths": [
+        55,
+        62,
+        84,
+        103
+      ]
+    },
+    {
+      "id": "m10-cp-q6",
+      "group": "checkpoint-single",
+      "ratio": 2,
+      "lengths": [
+        108,
+        45,
+        51,
+        66
+      ]
+    },
+    {
+      "id": "m10-cp-q8",
+      "group": "checkpoint-single",
+      "ratio": 1.62,
+      "lengths": [
+        36,
+        60,
+        83,
+        58
+      ]
+    },
+    {
+      "id": "m10-cp-q10",
+      "group": "checkpoint-single",
+      "ratio": 1.78,
+      "lengths": [
+        64,
+        69,
+        74,
+        123
+      ]
+    },
+    {
+      "id": "m11-check-1",
+      "group": "checkpoint-single",
+      "ratio": 1.67,
+      "lengths": [
+        50,
+        87,
+        54,
+        52
+      ]
+    },
+    {
+      "id": "m11-check-2",
+      "group": "checkpoint-single",
+      "ratio": 1.89,
+      "lengths": [
+        31,
+        56,
+        99,
+        70
+      ]
+    },
+    {
+      "id": "m11-check-3",
+      "group": "checkpoint-single",
+      "ratio": 1.71,
+      "lengths": [
+        100,
+        44,
+        64,
+        67
+      ]
+    },
+    {
+      "id": "m11-check-5",
+      "group": "checkpoint-single",
+      "ratio": 1.98,
+      "lengths": [
+        51,
+        108,
+        58,
+        55
+      ]
+    },
+    {
+      "id": "m11-check-6",
+      "group": "checkpoint-single",
+      "ratio": 1.91,
+      "lengths": [
+        47,
+        54,
+        98,
+        53
+      ]
+    },
+    {
+      "id": "m11-check-8",
+      "group": "checkpoint-single",
+      "ratio": 1.99,
+      "lengths": [
+        59,
+        76,
+        25,
+        106
+      ]
+    },
+    {
+      "id": "m11-check-9",
+      "group": "checkpoint-single",
+      "ratio": 1.51,
+      "lengths": [
+        69,
+        102,
+        75,
+        59
+      ]
+    },
+    {
+      "id": "m11-check-10",
+      "group": "checkpoint-single",
+      "ratio": 1.58,
+      "lengths": [
+        88,
+        60,
+        63,
+        44
+      ]
+    },
+    {
+      "id": "m12-c6",
+      "group": "checkpoint-single",
+      "ratio": 1.73,
+      "lengths": [
+        71,
+        36,
+        46
+      ]
+    },
+    {
+      "id": "m12-c7",
+      "group": "checkpoint-single",
+      "ratio": 2.27,
+      "lengths": [
+        24,
+        83,
+        49
+      ]
+    },
+    {
+      "id": "m12-c8",
+      "group": "checkpoint-single",
+      "ratio": 2.45,
+      "lengths": [
+        37,
+        51,
+        108
+      ]
+    },
+    {
+      "id": "wft-listening-choice",
+      "group": "dilemma-single",
+      "ratio": 1.92,
+      "lengths": [
+        63,
+        97,
+        38
+      ]
+    },
+    {
+      "id": "wft-saving-dilemma",
+      "group": "dilemma-single",
+      "ratio": 1.57,
+      "lengths": [
+        35,
+        66,
+        49
+      ]
+    },
+    {
+      "id": "m03-l3-activity",
+      "group": "dilemma-single",
+      "ratio": 1.68,
+      "lengths": [
+        69,
+        114,
+        67
+      ]
+    },
+    {
+      "id": "m03-l6-activity",
+      "group": "dilemma-single",
+      "ratio": 1.87,
+      "lengths": [
+        69,
+        128,
+        68
+      ]
+    },
+    {
+      "id": "m04-schuldhulp-dilemma",
+      "group": "dilemma-single",
+      "ratio": 2.17,
+      "lengths": [
+        140,
+        71,
+        58
+      ]
+    },
+    {
+      "id": "m05-l5-rente-dilemma",
+      "group": "dilemma-single",
+      "ratio": 1.57,
+      "lengths": [
+        66,
+        103,
+        65
+      ]
+    },
+    {
+      "id": "m05-l6-nhg-dilemma",
+      "group": "dilemma-single",
+      "ratio": 1.62,
+      "lengths": [
+        60,
+        93,
+        55
+      ]
+    },
+    {
+      "id": "m06-l3-activity",
+      "group": "dilemma-single",
+      "ratio": 1.94,
+      "lengths": [
+        54,
+        103,
+        52
+      ]
+    },
+    {
+      "id": "m06-l6-activity",
+      "group": "dilemma-single",
+      "ratio": 1.74,
+      "lengths": [
+        59,
+        121,
+        80
+      ]
+    },
+    {
+      "id": "m07-l9-uitvoerder-dilemma",
+      "group": "dilemma-single",
+      "ratio": 1.97,
+      "lengths": [
+        78,
+        150,
+        74
+      ]
+    },
+    {
+      "id": "m08-l3-verzwijgen",
+      "group": "dilemma-single",
+      "ratio": 1.83,
+      "lengths": [
+        62,
+        107,
+        55
+      ]
+    },
+    {
+      "id": "m08-l9-schadeklant",
+      "group": "dilemma-single",
+      "ratio": 1.85,
+      "lengths": [
+        61,
+        100,
+        47
+      ]
+    },
+    {
+      "id": "m09-l8-activity",
+      "group": "dilemma-single",
+      "ratio": 2.28,
+      "lengths": [
+        58,
+        130,
+        56
+      ]
+    },
+    {
+      "id": "m10-l7-lijfrente-dilemma",
+      "group": "dilemma-single",
+      "ratio": 1.61,
+      "lengths": [
+        80,
+        119,
+        68
+      ]
+    },
+    {
+      "id": "m11-l9-beloningsprikkel",
+      "group": "dilemma-single",
+      "ratio": 1.86,
+      "lengths": [
+        39,
+        109,
+        78
+      ]
+    },
+    {
+      "id": "mock-a-10",
+      "group": "exam-single",
+      "ratio": 1.55,
+      "lengths": [
+        88,
+        71,
+        123
+      ]
+    },
+    {
+      "id": "mock-a-12",
+      "group": "exam-single",
+      "ratio": 0.37,
+      "lengths": [
+        23,
+        56,
+        69
+      ]
+    },
+    {
+      "id": "mock-a-14",
+      "group": "exam-single",
+      "ratio": 0.62,
+      "lengths": [
+        122,
+        107,
+        71
+      ]
+    },
+    {
+      "id": "mock-a-15",
+      "group": "exam-single",
+      "ratio": 0.37,
+      "lengths": [
+        34,
+        103,
+        81
+      ]
+    },
+    {
+      "id": "mock-a-18/part-2",
+      "group": "exam-dropdown",
+      "ratio": 0.6,
+      "lengths": [
+        21,
+        35,
+        35
+      ]
+    },
+    {
+      "id": "mock-a-19",
+      "group": "exam-single",
+      "ratio": 0.54,
+      "lengths": [
+        63,
+        35,
+        67
+      ]
+    },
+    {
+      "id": "mock-b-05",
+      "group": "exam-single",
+      "ratio": 1.73,
+      "lengths": [
+        133,
+        72,
+        89,
+        70
+      ]
+    },
+    {
+      "id": "mock-b-07",
+      "group": "exam-single",
+      "ratio": 1.69,
+      "lengths": [
+        85,
+        109,
+        89,
+        159
+      ]
+    },
+    {
+      "id": "mock-b-09/part-1",
+      "group": "exam-dropdown",
+      "ratio": 1.58,
+      "lengths": [
+        63,
+        44,
+        36
+      ]
+    },
+    {
+      "id": "mock-b-12",
+      "group": "exam-single",
+      "ratio": 1.63,
+      "lengths": [
+        89,
+        140,
+        89,
+        80
+      ]
+    },
+    {
+      "id": "mock-b-13",
+      "group": "exam-single",
+      "ratio": 1.67,
+      "lengths": [
+        155,
+        97,
+        101,
+        81
+      ]
+    },
+    {
+      "id": "mock-b-14/part-2",
+      "group": "exam-dropdown",
+      "ratio": 0.42,
+      "lengths": [
+        19,
+        8,
+        19
+      ]
+    },
+    {
+      "id": "mock-b-16",
+      "group": "exam-single",
+      "ratio": 1.88,
+      "lengths": [
+        92,
+        83,
+        175,
+        104
+      ]
+    },
+    {
+      "id": "mock-b-20",
+      "group": "exam-single",
+      "ratio": 1.91,
+      "lengths": [
+        91,
+        158,
+        76,
+        81
+      ]
+    },
+    {
+      "id": "mock-b-23",
+      "group": "exam-single",
+      "ratio": 1.69,
+      "lengths": [
+        201,
+        116,
+        121,
+        119
+      ]
+    },
+    {
+      "id": "mock-b-41",
+      "group": "exam-single",
+      "ratio": 1.56,
+      "lengths": [
+        128,
+        183,
+        118,
+        105
+      ]
+    }
+  ]
+}

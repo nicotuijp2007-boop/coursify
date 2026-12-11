@@ -8,7 +8,7 @@ import { ProgressSaver, type CloudState, type Opened, type ProgressBackend } fro
 import type { CourseMeta } from '@/lib/catalog';
 import type { Course } from '@/lib/types';
 
-type MapKey = 'ex' | 'drafts' | 'quiz' | 'lessons' | 'practical' | 'kit' | 'proj' | 'quizBest' | 'revealed';
+type MapKey = 'ex' | 'drafts' | 'quiz' | 'lessons' | 'practical' | 'kit' | 'proj' | 'quizBest' | 'revealed' | 'practice' | 'mockAttempts';
 export type Tone = 'ok' | 'err' | 'info';
 interface Toast { id: number; text: string; tone: Tone }
 
@@ -118,16 +118,16 @@ export function AppProvider({ meta, course, dataset, opened, backend, userId, ch
         {toasts.map(t => (
           <div key={t.id} className="toast-item" data-tone={t.tone} role={t.tone === 'err' ? 'alert' : undefined}>
             <span>{t.text}</span>
-            <button type="button" aria-label="Dismiss" onClick={() => setToasts(x => x.filter(y => y.id !== t.id))}>×</button>
+            <button type="button" aria-label={course.language === 'nl' ? 'Sluiten' : 'Dismiss'} onClick={() => setToasts(x => x.filter(y => y.id !== t.id))}>×</button>
           </div>
         ))}
       </div>
-      {dialog && <ConfirmDialog {...dialog} done={v => { dialog.resolve(v); setDialog(null); }} />}
+      {dialog && <ConfirmDialog {...dialog} language={course.language} done={v => { dialog.resolve(v); setDialog(null); }} />}
     </Ctx.Provider>
   );
 }
 
-function ConfirmDialog({ title, body, action, done }: { title: string; body: string; action: string; done: (v: boolean) => void }) {
+function ConfirmDialog({ title, body, action, done, language }: { title: string; body: string; action: string; done: (v: boolean) => void; language?: 'en' | 'nl' }) {
   const ref = useRef<HTMLDialogElement>(null);
   const actionRef = useRef<HTMLButtonElement>(null);
   const opener = useRef<Element | null>(document.activeElement);
@@ -144,7 +144,7 @@ function ConfirmDialog({ title, body, action, done }: { title: string; body: str
       <h2 id="dlg-title">{title}</h2>
       <p className="muted">{body}</p>
       <div className="btn-row" style={{ justifyContent: 'flex-end', marginTop: 'var(--space-6)' }}>
-        <button type="button" className="btn-ghost" onClick={() => done(false)}>Cancel</button>
+        <button type="button" className="btn-ghost" onClick={() => done(false)}>{language === 'nl' ? 'Annuleren' : 'Cancel'}</button>
         <button type="button" className="btn-primary" ref={actionRef} onClick={() => done(true)}>{action}</button>
       </div>
     </dialog>

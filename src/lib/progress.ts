@@ -10,6 +10,8 @@
 //   kit       – interactive teaching block completed
 //   proj      – learner self-reports a project step as done in their own app
 //   last      – last visited route, for "Continue where you left off" (new)
+import type { PracticeAttempt } from './study';
+import type { MockAttempt } from './mock-exam';
 
 export const KEY = 'harbourline-sql-course-v1';
 export const BACKUP_PREFIX = KEY + '-backup-';
@@ -26,11 +28,15 @@ export interface Progress {
   proj: Record<string, boolean>;
   quizBest: Record<string, { score: number; passed: boolean }>;
   revealed: Record<string, boolean>;
+  /** Answer evidence for general courses, separate from read/completed activity flags. */
+  practice: Record<string, PracticeAttempt>;
+  /** Practice exam history stays separate from spaced-recall evidence and SQL certification. */
+  mockAttempts: Record<string, MockAttempt>;
   last?: string;
   [extra: string]: unknown;
 }
 
-const MAPS = ['ex', 'drafts', 'quiz', 'lessons', 'practical', 'kit', 'proj', 'quizBest', 'revealed'] as const;
+const MAPS = ['ex', 'drafts', 'quiz', 'lessons', 'practical', 'kit', 'proj', 'quizBest', 'revealed', 'practice', 'mockAttempts'] as const;
 
 export type LoadIssue =
   | { kind: 'unavailable' }                       // storage cannot be read: progress will not be saved
@@ -43,7 +49,7 @@ export interface StorageLike {
 }
 
 export function emptyProgress(): Progress {
-  return { ex: {}, drafts: {}, quiz: {}, lessons: {}, practical: {}, kit: {}, proj: {}, quizBest: {}, revealed: {} };
+  return { ex: {}, drafts: {}, quiz: {}, lessons: {}, practical: {}, kit: {}, proj: {}, quizBest: {}, revealed: {}, practice: {}, mockAttempts: {} };
 }
 
 const isMap = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);

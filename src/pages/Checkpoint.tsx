@@ -9,6 +9,7 @@ import { ExerciseCard } from '@/components/Work';
 import { ActButton, Feedback, ResLabel, ResultTable, Reveal } from '@/components/ui';
 import { QUIZ_PASS_PERCENT } from '@/lib/course-progress';
 import { stripP, stripTags } from '@/lib/inline';
+import { courseTranslator } from '@/lib/language';
 import type { Module, QuizItem } from '@/lib/types';
 import { useApp } from '@/state/app';
 
@@ -23,7 +24,8 @@ function Head({ n, id, title, lead }: { n: number; id: string; title: string; le
 }
 
 function McQuiz({ mod, qs }: { mod: Module; qs: QuizItem[] }) {
-  const { P, setP } = useApp();
+  const { P, setP, course } = useApp();
+  const t = courseTranslator(course);
   const [choice, setChoice] = useState<Record<string, number | undefined>>(() => Object.fromEntries(qs.map(q => [q.id, P.quiz[q.id]?.choice])));
   const [submitted, setSubmitted] = useState(false);
   const [result, setResult] = useState<{ pct: number; right: number } | { missing: true } | null>(null);
@@ -64,24 +66,24 @@ function McQuiz({ mod, qs }: { mod: Module; qs: QuizItem[] }) {
             </div>
             <div aria-live="polite">
               {submitted && pick !== undefined && (pick === good
-                ? <Feedback tone="ok" title="Correct." html={q.explain ? stripP(q.explain) : ''} />
-                : <Feedback tone="err" title={'Correct answer: ' + stripTags(stripP(q.options![good].text))} html={q.explain ? stripP(q.explain) : ''} />)}
+                ? <Feedback tone="ok" title={t('Correct.', 'Goed.')} html={q.explain ? stripP(q.explain) : ''} />
+                : <Feedback tone="err" title={t('Correct answer: ', 'Het juiste antwoord: ') + stripTags(stripP(q.options![good].text))} html={q.explain ? stripP(q.explain) : ''} />)}
             </div>
           </fieldset>
         );
       })}
       <div className="btn-row" style={{ marginTop: 'var(--space-6)' }}>
-        {!submitted && <button type="submit" className="btn-primary"><ListChecks size={16} aria-hidden="true" />Submit answers</button>}
-        {submitted && <button type="button" className="btn-secondary" onClick={retry}>Try again</button>}
+        {!submitted && <button type="submit" className="btn-primary"><ListChecks size={16} aria-hidden="true" />{t('Submit answers', 'Controleer antwoorden')}</button>}
+        {submitted && <button type="button" className="btn-secondary" onClick={retry}>{t('Try again', 'Opnieuw proberen')}</button>}
       </div>
       <div ref={resultRef} role="status" aria-live="polite" id="quizresult" style={{ marginTop: result ? 'var(--space-5)' : 0 }}>
-        {result && 'missing' in result && <Feedback tone="info">Answer all {qs.length} questions first.</Feedback>}
+        {result && 'missing' in result && <Feedback tone="info">{t(`Answer all ${qs.length} questions first.`, `Beantwoord eerst alle ${qs.length} vragen.`)}</Feedback>}
         {result && 'pct' in result && (
           <div className={`score${result.pct >= QUIZ_PASS_PERCENT ? ' mp-pop' : ' mp-fade-in'}`}>
             <div className="score-ring" style={{ ['--p' as string]: result.pct, ['--ring' as string]: result.pct >= QUIZ_PASS_PERCENT ? 'var(--success)' : 'var(--warning)' }}><span>{result.pct}%</span></div>
             <div>
-              <strong style={{ fontSize: 'var(--text-lg)' }}>{result.pct >= QUIZ_PASS_PERCENT ? 'Passed.' : 'Not passed yet.'}</strong>
-              <p className="muted">{result.right} of {qs.length} correct. {result.pct >= QUIZ_PASS_PERCENT ? 'Well done.' : 'Read the feedback above, review the lessons behind the misses, and try again.'}</p>
+              <strong style={{ fontSize: 'var(--text-lg)' }}>{result.pct >= QUIZ_PASS_PERCENT ? t('Passed.', 'Oefenrichtlijn gehaald.') : t('Not passed yet.', 'Nog verder oefenen.')}</strong>
+              <p className="muted">{t(`${result.right} of ${qs.length} correct.`, `${result.right} van ${qs.length} goed.`)} {result.pct >= QUIZ_PASS_PERCENT ? t('Well done.', 'Goed gewerkt. Dit is een oefenscore, geen uitspraak over examengereedheid.') : t('Read the feedback above, review the lessons behind the misses, and try again.', 'Lees de toelichting, herhaal de onderwerpen die nog lastig zijn en probeer het later opnieuw.')}</p>
             </div>
           </div>
         )}
@@ -153,29 +155,32 @@ function PredictOrWrite({ mod, q }: { mod: Module; q: QuizItem }) {
 }
 
 function Timer({ minutes }: { minutes: number }) {
-  const { toast } = useApp();
+  const { toast, course } = useApp();
+  const t = courseTranslator(course);
+  const timeUp = t('Time is up. Finish your sentence, then check.', 'De tijd is om. Maak je zin af en vergelijk daarna je antwoord.');
   const [left, setLeft] = useState<number | null>(null);
   useEffect(() => {
     if (left === null || left <= 0) return;
     const t = setTimeout(() => {
       setLeft(left - 1);
-      if (left - 1 === 0) toast('Time is up. Finish your sentence, then check.');
+      if (left - 1 === 0) toast(timeUp);
     }, 1000);
     return () => clearTimeout(t);
-  }, [left, toast]);
+  }, [left, toast, timeUp]);
   const s = left ?? minutes * 60;
   return (
     <>
       <span className="timer mp-chip" data-tone={left === 0 ? 'warn' : 'muted'} id="timer" aria-live={left !== null && left % 60 === 0 ? 'polite' : 'off'}>
-        <Clock size={14} aria-hidden="true" />{left === 0 ? 'Time is up' : `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`}
+        <Clock size={14} aria-hidden="true" />{left === 0 ? t('Time is up', 'De tijd is om') : `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`}
       </span>
-      <button type="button" className="btn-secondary btn-sm" id="tstart" onClick={() => setLeft(minutes * 60)}>{left === null ? 'Start timer' : 'Restart timer'}</button>
+      <button type="button" className="btn-secondary btn-sm" id="tstart" onClick={() => setLeft(minutes * 60)}>{left === null ? t('Start timer', 'Start timer') : t('Restart timer', 'Herstart timer')}</button>
     </>
   );
 }
 
 export function CheckpointPage({ mod }: { mod: Module }) {
   const { course, P, setP } = useApp();
+  const t = courseTranslator(course);
   const cp = mod.checkpoint!, last = mod.lessons.length - 1, pr = cp.practical;
   const mcs = cp.quiz.filter(q => q.type === 'mc'), others = cp.quiz.filter(q => q.type !== 'mc');
   const best = P.quizBest[mod.id];
@@ -185,13 +190,13 @@ export function CheckpointPage({ mod }: { mod: Module }) {
     <>
       <header className="hero">
         <a className="crumb" href={'#' + mod.id}><ChevronLeft size={16} aria-hidden="true" />Module {mod.num} · {mod.title}</a>
-        <h1 tabIndex={-1}><span className="hero-num">✓</span>Checkpoint</h1>
-        <p className="lead">First the quiz, without notes. Then the practical task: documentation is allowed, AI that writes the answer is not.</p>
+        <h1 tabIndex={-1}><span className="hero-num">✓</span>{t('Checkpoint', 'Modulecheck')}</h1>
+        <p className="lead">{t('First the quiz, without notes. Then the practical task: documentation is allowed, AI that writes the answer is not.', 'Maak eerst de oefenquiz zonder aantekeningen. Werk daarna de klantcasus zelfstandig uit en vergelijk je antwoord met de uitwerking.')}</p>
         <div className="hero-meta">
-          {mcs.length > 0 && <span className="mp-chip">{mcs.length} quiz questions · pass at {QUIZ_PASS_PERCENT}%</span>}
-          {others.length > 0 && <span className="mp-chip" data-tone="muted">{others.length} predict-and-write</span>}
-          {pr && <span className="mp-chip" data-tone="muted">Practical ≈ {pr.minutes} min</span>}
-          {best && <span className="mp-chip" data-tone={best.passed ? 'ok' : 'warn'}>Best quiz score {best.score}%</span>}
+          {mcs.length > 0 && <span className="mp-chip">{t(`${mcs.length} quiz questions · pass at ${QUIZ_PASS_PERCENT}%`, `${mcs.length} oefenvragen · richtlijn ${QUIZ_PASS_PERCENT}%`)}</span>}
+          {others.length > 0 && <span className="mp-chip" data-tone="muted">{t(`${others.length} predict-and-write`, `${others.length} voorspel- en schrijfvragen`)}</span>}
+          {pr && <span className="mp-chip" data-tone="muted">{t('Practical', 'Praktijkopdracht')} ≈ {pr.minutes} min</span>}
+          {best && <span className="mp-chip" data-tone={best.passed ? 'ok' : 'warn'}>{t('Best quiz score', 'Beste oefenscore')} {best.score}%</span>}
         </div>
       </header>
       <Banners />
@@ -199,20 +204,20 @@ export function CheckpointPage({ mod }: { mod: Module }) {
 
       {mcs.length > 0 && (
         <section className="section" id="quiz" aria-labelledby="quiz-h">
-          <Head n={++n} id="quiz-h" title="Quiz" lead={`${mcs.length} questions · you pass at ${QUIZ_PASS_PERCENT}% · feedback on every answer · your best attempt counts.`} />
+          <Head n={++n} id="quiz-h" title={t('Quiz', 'Oefenquiz')} lead={t(`${mcs.length} questions · you pass at ${QUIZ_PASS_PERCENT}% · feedback on every answer · your best attempt counts.`, `${mcs.length} vragen · oefenrichtlijn ${QUIZ_PASS_PERCENT}% · toelichting bij elk antwoord · je hoogste oefenscore wordt bewaard. Dit is geen officiële examensimulatie.`)} />
           <McQuiz mod={mod} qs={mcs} />
         </section>
       )}
       {others.length > 0 && (
         <section className="section" aria-labelledby="pw-h">
-          <Head n={++n} id="pw-h" title="Predict and write" />
+          <Head n={++n} id="pw-h" title={t('Predict and write', 'Voorspellen en schrijven')} />
           {others.map(q => <Reveal key={q.id}><PredictOrWrite mod={mod} q={q} /></Reveal>)}
         </section>
       )}
       {pr && (
         <section className="section" aria-labelledby="pr-h">
-          <Head n={++n} id="pr-h" title="Practical task" lead="You pass when the check is green and you can explain your approach in three sentences in your notes." />
-          <ExerciseCard mod={mod} idx={last} e={pr} title="Practical" domId="prac"
+          <Head n={++n} id="pr-h" title={t('Practical task', 'Praktijkopdracht')} lead={t('You pass when the check is green and you can explain your approach in three sentences in your notes.', 'Werk de casus eerst zelfstandig uit. Vergelijk daarna met de uitwerking en beoordeel welke punten je al had. Dit is een zelfbeoordeling.')}/>
+          <ExerciseCard mod={mod} idx={last} e={pr} title={t('Practical', 'Praktijkopdracht')} domId="prac"
             onPass={() => { if (!P.practical[pr.id]) setP('practical', pr.id, true); }}
             extraHead={<Timer minutes={pr.minutes} />} />
         </section>
@@ -220,11 +225,11 @@ export function CheckpointPage({ mod }: { mod: Module }) {
 
       <div className="band">
         <div><p className="mp-eyebrow" style={{ color: 'var(--color-inverse-eyebrow)' }}>Module {mod.num}</p>
-          <h2>{pr && P.practical[pr.id] ? 'Module completed.' : 'Checkpoint'}</h2>
-          <p>{nm ? `Next: Module ${nm.num}, ${nm.title}.` : 'This is the last module.'}</p></div>
+          <h2>{pr && P.practical[pr.id] ? t('Module completed.', 'Praktijkopdracht zelf beoordeeld.') : t('Checkpoint', 'Modulecheck')}</h2>
+          <p>{nm ? t(`Next: Module ${nm.num}, ${nm.title}.`, `Hierna: module ${nm.num}, ${nm.title}.`) : t('This is the last module.', 'Dit is de laatste beschikbare module. Bekijk je herhaling en de cursusroute voor je volgende stap.')}</p></div>
         <div className="btn-row">
           {nm && <a className="btn-primary" href={'#' + nm.id}>Module {nm.num}: {nm.title}<ArrowRight size={16} aria-hidden="true" /></a>}
-          <a className="btn-secondary" href={'#' + (mod.lessons[last]?.id || mod.id)}><ChevronLeft size={16} aria-hidden="true" />Last lesson</a>
+          <a className="btn-secondary" href={'#' + (mod.lessons[last]?.id || mod.id)}><ChevronLeft size={16} aria-hidden="true" />{t('Last lesson', 'Laatste les')}</a>
         </div>
       </div>
     </>

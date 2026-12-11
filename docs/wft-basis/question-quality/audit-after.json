@@ -1,0 +1,172 @@
+{
+  "policy": {
+    "minGroupSize": 20,
+    "maxAdvantage": 0.1,
+    "ties": "Uniform random selection at the length boundary",
+    "multi": "Exact keyed set, no partial credit"
+  },
+  "groups": [
+    {
+      "group": "practice-single",
+      "count": 224,
+      "chance": 0.27380952380952406,
+      "longest-characters": 0.28125,
+      "shortest-characters": 0.2001488095238095,
+      "longest-words": 0.22172619047619052,
+      "shortest-words": 0.22991071428571436,
+      "answerPositionsByOptionCount": {
+        "3": [
+          15,
+          22,
+          27
+        ],
+        "4": [
+          38,
+          46,
+          50,
+          26
+        ]
+      }
+    },
+    {
+      "group": "practice-multi",
+      "count": 114,
+      "chance": 0.18128654970760233,
+      "longest-characters": 0.19298245614035087,
+      "shortest-characters": 0.13596491228070176,
+      "longest-words": 0.17105263157894737,
+      "shortest-words": 0.14766081871345033,
+      "answerPositionsByOptionCount": {}
+    },
+    {
+      "group": "checkpoint-single",
+      "count": 103,
+      "chance": 0.2944983818770225,
+      "longest-characters": 0.3106796116504854,
+      "shortest-characters": 0.26375404530744334,
+      "longest-words": 0.25566343042071193,
+      "shortest-words": 0.29935275080906143,
+      "answerPositionsByOptionCount": {
+        "3": [
+          19,
+          19,
+          17
+        ],
+        "4": [
+          8,
+          16,
+          15,
+          9
+        ]
+      }
+    },
+    {
+      "group": "dilemma-single",
+      "count": 22,
+      "chance": 0.3333333333333332,
+      "longest-characters": 0.3181818181818182,
+      "shortest-characters": 0.2727272727272727,
+      "longest-words": 0.18181818181818182,
+      "shortest-words": 0.2727272727272727,
+      "answerPositionsByOptionCount": {
+        "3": [
+          4,
+          18,
+          0
+        ]
+      }
+    },
+    {
+      "group": "exam-single",
+      "count": 41,
+      "chance": 0.282520325203252,
+      "longest-characters": 0.23170731707317074,
+      "shortest-characters": 0.25609756097560976,
+      "longest-words": 0.22357723577235772,
+      "shortest-words": 0.24390243902439024,
+      "answerPositionsByOptionCount": {
+        "3": [
+          5,
+          5,
+          6
+        ],
+        "4": [
+          4,
+          7,
+          8,
+          6
+        ]
+      }
+    },
+    {
+      "group": "exam-dropdown",
+      "count": 34,
+      "chance": 0.3333333333333334,
+      "longest-characters": 0.28431372549019607,
+      "shortest-characters": 0.37254901960784315,
+      "longest-words": 0.29411764705882365,
+      "shortest-words": 0.3235294117647059,
+      "answerPositionsByOptionCount": {
+        "3": [
+          14,
+          9,
+          11
+        ]
+      }
+    },
+    {
+      "group": "exam-multi",
+      "count": 10,
+      "chance": 0.13333333333333333,
+      "longest-characters": 0.1,
+      "shortest-characters": 0.13333333333333333,
+      "longest-words": 0.016666666666666666,
+      "shortest-words": 0.13333333333333336,
+      "answerPositionsByOptionCount": {}
+    }
+  ],
+  "flags": [],
+  "lengthOutliers": [
+    {
+      "id": "m03-l6-q1",
+      "group": "practice-single",
+      "ratio": 1.75,
+      "lengths": [
+        15,
+        17,
+        28
+      ]
+    },
+    {
+      "id": "m07-cp-q2",
+      "group": "checkpoint-single",
+      "ratio": 0.51,
+      "lengths": [
+        16,
+        12,
+        8,
+        19
+      ]
+    },
+    {
+      "id": "mock-a-18/part-2",
+      "group": "exam-dropdown",
+      "ratio": 0.66,
+      "lengths": [
+        21,
+        38,
+        26
+      ]
+    },
+    {
+      "id": "mock-b-14/part-2",
+      "group": "exam-dropdown",
+      "ratio": 0.42,
+      "lengths": [
+        19,
+        8,
+        19
+      ]
+    }
+  ]
+}

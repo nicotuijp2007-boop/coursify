@@ -17,6 +17,27 @@
       ],
       "legacyStorageKey": "harbourline-sql-course-v1",
       "modules": 15
+    },
+    {
+      "id": "wft-basis",
+      "kind": "general",
+      "language": "nl",
+      "stage": "course",
+      "plannedModules": 12,
+      "title": "Wft Basis — Van klantvraag naar vakkennis",
+      "eyebrow": "Leren voor je Wft Basis-examen",
+      "brand": "Wft Basis · Coursify",
+      "shortTitle": "Wft Basis",
+      "summary": "Twaalf modules met klantdossiers, berekeningen, interactieve keuzes en gespreide herhaling. Breng alles samen in twee volledige proefexamens.",
+      "lead": "Maak een keuze voor een fictieve klant, onderzoek het waarom en oefen het later opnieuw. Van betalen en beleggen tot verzekeringen, belasting, erfrecht en zorgvuldige dienstverlening.",
+      "pace": "Startplanning: 12 weken, ongeveer 1 uur per dag",
+      "outcomes": [
+        "klantvragen zorgvuldig behandelen, je bevoegdheid bewaken en dossiers bijhouden;",
+        "betalen, sparen, beleggen, lenen en woningfinanciering uitleggen;",
+        "verzekeringen, levensgebeurtenissen, belasting en toezicht met elkaar verbinden;",
+        "berekeningen maken en je afwegingen oefenen in gemengde klantdossiers en proefexamens."
+      ],
+      "modules": 12
     }
   ]
 }

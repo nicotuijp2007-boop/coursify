@@ -4,6 +4,26 @@ A course platform with learner accounts. The first course is the Harbourline SQL
 browser via PGlite against synthetic insurance data. Learners sign in with email and password (Supabase);
 their progress is saved to their account per course, so it follows them to every device.
 
+## Wft Basis course
+
+The Dutch **Wft Basis — Van klantvraag naar vakkennis** course is at `/?course=wft-basis`.
+All twelve modules are available: 88 lessons, 440 lesson/review questions,
+103 checkpoint questions and two original 42-question mock exams. Fictional client
+dossiers, interactive choices, calculations and spaced review connect the whole syllabus to practice.
+The existing SQL course keeps its English learning and certification flow.
+
+The Wft dashboard separates reading, independent correct answers and later retention. It recommends
+each module's quiz and client case before the next module. The mock exams add five question types,
+Wft weighting and partial credit, a two-hour or untimed mode, saved attempts and targeted lesson feedback.
+They are self-study exercises with public answer keys, not official examinations or Wft certificates.
+
+Progress uses the existing account save mechanism; this release needs no Supabase migration or model
+API key. The start plan is twelve weeks at about one hour a day, including review. Content targets the
+April 2026–March 2027 profile and legal reference date 1 January 2026; later exam periods need review.
+
+See [implementation and maintenance notes](docs/wft-basis/IMPLEMENTATION.md),
+[objective coverage](docs/wft-basis/COVERAGE.md), and [content sources](docs/wft-basis/SOURCES.md).
+
 ## Commands (npm, Node 20+)
 
 | Command | What it does |
@@ -16,6 +36,8 @@ their progress is saved to their account per course, so it follows them to every
 | `npm run test:grading-engine` | Every model answer through the TypeScript engine in Node (~80 s, no browser needed) |
 | `npm run test:grading` | Every model answer through the checker on the real page in Chromium (~5 min) |
 | `npm run test:ui` | Browser checks: sign-in, catalogue, account sync, saved progress, exercise flow, reset, keyboard, reduced motion, mobile drawer, blocks, failure states (~2 min) |
+| `npm run test:wft-ui` | Dutch lessons, practice, review, persistence, mobile navigation and course boundaries with fake account data |
+| `npm run test:wft-mocks-ui` | Full Wft mock workflow: five input types, saved attempts, partial credit, retakes, mobile and timeout |
 
 The browser checks need `npm run build && npm run preview` running and, once, `npx playwright install chromium`
 (or set `CHROMIUM_PATH` to an installed Chromium). They answer every Supabase request with a fake, signed-in
@@ -67,7 +89,7 @@ exercises the learner compares with a model answer, checkpoint quizzes, and the 
    `shortTitle`, `summary`, `lead`, `outcomes`, optional `pace` and `modules` (the module count).
 3. Deploy. The course appears in the catalogue at `/`, opens at `/?course=<id>`, and gets its own saved progress.
 
-Course files in `public/` can be downloaded by anyone who knows the address; only the exam answers are protected.
+Course files in `public/` are downloadable. Server-backed final-exam keys stay in Supabase; Wft mock-exam keys are public teaching content.
 
 ## Accounts and progress
 

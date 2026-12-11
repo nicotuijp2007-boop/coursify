@@ -3,7 +3,9 @@
 // (progress map `kit`) on the same events as before.
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Feedback, Inline, type FbTone } from '@/components/ui';
+import { PracticeCard } from '@/components/Practice';
 import { inline } from '@/lib/inline';
+import { courseTranslator } from '@/lib/language';
 import { useApp } from '@/state/app';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -16,9 +18,14 @@ function useDone(id: string) {
 }
 
 function Card({ tag, title, done, children }: { tag: string; title?: string; done?: boolean; children: ReactNode }) {
+  const t = courseTranslator(useApp().course);
+  const tags: Record<string, string> = {
+    Question: 'Vraag', Sort: 'Sorteren', 'Spot the errors': 'Zoek de fouten', Dilemma: 'Dilemma',
+    Predict: 'Voorspel', Perspectives: 'Perspectieven', 'Build it': 'Zet in volgorde', 'How it works': 'Stap voor stap',
+  };
   return (
     <div className="kit" data-done={done || undefined}>
-      <div className="kit-head"><span className="mp-eyebrow">{tag}{done ? ' · done' : ''}</span>{title && <Inline className="t" text={title} />}</div>
+      <div className="kit-head"><span className="mp-eyebrow">{t(tag, tags[tag] || tag)}{done ? t(' · done', ' · afgerond') : ''}</span>{title && <Inline className="t" text={title} />}</div>
       <div className="kit-body">{children}</div>
     </div>
   );
@@ -40,6 +47,7 @@ function KTable({ head, rows, caption }: { head: string[]; rows: string[][]; cap
 }
 
 function Mc({ b }: { b: B }) {
+  const tr = courseTranslator(useApp().course);
   const [done, markDone] = useDone(b.id);
   const [pick, setPick] = useState<number | null>(null);
   const good = b.options.findIndex((x: B) => x.correct);
@@ -54,13 +62,14 @@ function Mc({ b }: { b: B }) {
           </button>
         ))}
       </div>
-      <FbView fb={o ? (o.correct ? { tone: 'ok', title: 'Correct', html: inline(o.why) } : { tone: 'err', title: 'Not quite', html: inline(o.why + ' ' + (b.options[good].why || '')) }) : null} />
-      {o && !o.correct && <div><button type="button" className="btn-secondary" onClick={() => setPick(null)}>Try again</button></div>}
+      <FbView fb={o ? (o.correct ? { tone: 'ok', title: tr('Correct', 'Goed'), html: inline(o.why) } : { tone: 'err', title: tr('Not quite', 'Nog niet helemaal'), html: inline(o.why + ' ' + (b.options[good].why || '')) }) : null} />
+      {o && !o.correct && <div><button type="button" className="btn-secondary" onClick={() => setPick(null)}>{tr('Try again', 'Opnieuw proberen')}</button></div>}
     </Card>
   );
 }
 
 function FlipCards({ b }: { b: B }) {
+  const tr = courseTranslator(useApp().course);
   const [, markDone] = useDone(b.id);
   const [flipped, setFlipped] = useState<boolean[]>(() => b.cards.map(() => false));
   const seen = useRef(new Set<number>());
@@ -70,7 +79,7 @@ function FlipCards({ b }: { b: B }) {
         <button key={i} type="button" className="flip" aria-pressed={flipped[i]}
           onClick={() => { setFlipped(f => f.map((v, j) => (j === i ? !v : v))); seen.current.add(i); if (seen.current.size === b.cards.length) markDone(); }}>
           <span className="flip-inner">
-            <span className="flip-face front">{cd.front}<small>{cd.hint || 'Select to turn over'}</small></span>
+            <span className="flip-face front">{cd.front}<small>{cd.hint || tr('Select to turn over', 'Tik om de kaart om te draaien')}</small></span>
             <span className="flip-face back" dangerouslySetInnerHTML={{ __html: inline(cd.back) }} />
           </span>
         </button>
@@ -80,6 +89,7 @@ function FlipCards({ b }: { b: B }) {
 }
 
 function Sort({ b }: { b: B }) {
+  const tr = courseTranslator(useApp().course);
   const [done, markDone] = useDone(b.id);
   const [placed, setPlaced] = useState<Record<number, number>>({});
   const [selected, setSelected] = useState<number | null>(null);
@@ -92,43 +102,44 @@ function Sort({ b }: { b: B }) {
       onClick={() => { setSelected(selected === i ? null : i); setChecked(false); }}>{it.text}</button>;
   };
   const check = () => {
-    if (b.items.some((_: B, i: number) => placed[i] === undefined)) { setFb({ tone: 'info', html: inline(`Place all ${b.items.length} cards first.`) }); return; }
+    if (b.items.some((_: B, i: number) => placed[i] === undefined)) { setFb({ tone: 'info', html: inline(tr(`Place all ${b.items.length} cards first.`, `Plaats eerst alle ${b.items.length} kaarten.`)) }); return; }
     const right = b.items.filter((it: B, i: number) => String(placed[i]) === String(it.cat)).length;
     setChecked(true);
-    if (right === b.items.length) { setFb({ tone: 'ok', title: 'All correct', html: inline(b.why || 'Every card is in the right box.') }); markDone(); }
-    else setFb({ tone: 'err', title: `${right} of ${b.items.length} correct`, html: inline('Move the red cards: select one and choose the other box.' + (b.hint ? ' ' + b.hint : '')) });
+    if (right === b.items.length) { setFb({ tone: 'ok', title: tr('All correct', 'Alles goed'), html: inline(b.why || tr('Every card is in the right box.', 'Elke kaart staat in de juiste categorie.')) }); markDone(); }
+    else setFb({ tone: 'err', title: tr(`${right} of ${b.items.length} correct`, `${right} van ${b.items.length} goed`), html: inline(tr('Move the red cards: select one and choose the other box.', 'Verplaats de rode kaarten: selecteer een kaart en kies een andere categorie.') + (b.hint ? ' ' + b.hint : '')) });
   };
   return (
     <Card tag="Sort" title={b.intro} done={done}>
-      <div className="chip-row" aria-label="Cards to sort">{b.items.map((_: B, i: number) => placed[i] === undefined && chip(i))}</div>
+      <div className="chip-row" aria-label={tr('Cards to sort', 'Kaarten om te sorteren')}>{b.items.map((_: B, i: number) => placed[i] === undefined && chip(i))}</div>
       <div className="buckets">
         {b.categories.map((name: string, ci: number) => (
           <div className="bucket" key={ci}>
             <button type="button" className="btn-secondary btn-sm" onClick={() => {
-              if (selected === null) { setFb({ tone: 'info', html: 'First select a card, then choose its box.' }); return; }
+              if (selected === null) { setFb({ tone: 'info', html: tr('First select a card, then choose its box.', 'Selecteer eerst een kaart en kies daarna de categorie.') }); return; }
               setPlaced(p => ({ ...p, [selected]: ci })); setSelected(null); setFb(null); setChecked(false);
-            }}>Place in: {name}</button>
+            }}>{tr('Place in:', 'Plaats in:')} {name}</button>
             <div className="chip-row">{b.items.map((_: B, i: number) => placed[i] === ci && chip(i))}</div>
           </div>
         ))}
       </div>
       <FbView fb={fb} />
       <div className="btn-row">
-        <button type="button" className="btn-primary" onClick={check}>Check</button>
-        <button type="button" className="btn-secondary" onClick={() => { setPlaced({}); setSelected(null); setChecked(false); setFb(null); }}>Start over</button>
+        <button type="button" className="btn-primary" onClick={check}>{tr('Check', 'Controleren')}</button>
+        <button type="button" className="btn-secondary" onClick={() => { setPlaced({}); setSelected(null); setChecked(false); setFb(null); }}>{tr('Start over', 'Opnieuw beginnen')}</button>
       </div>
     </Card>
   );
 }
 
 function SpotErrors({ b }: { b: B }) {
+  const tr = courseTranslator(useApp().course);
   const [done, markDone] = useDone(b.id);
   const [marked, setMarked] = useState<boolean[]>(() => b.lines.map(() => false));
   const [checked, setChecked] = useState(false);
   const total = b.lines.filter((l: B) => l.error).length;
   let found = 0, wrong = 0;
   b.lines.forEach((l: B, i: number) => { if (l.error && marked[i]) found++; else if (!l.error && marked[i]) wrong++; });
-  const notes = b.lines.map((l: B, i: number) => (l.error ? `<li>${inline('Line ' + (i + 1) + ': ' + l.error)}</li>` : '')).join('');
+  const notes = b.lines.map((l: B, i: number) => (l.error ? `<li>${inline(tr('Line ', 'Regel ') + (i + 1) + ': ' + l.error)}</li>` : '')).join('');
   return (
     <Card tag="Spot the errors" title={b.intro} done={done}>
       <div>
@@ -138,19 +149,20 @@ function SpotErrors({ b }: { b: B }) {
             onClick={() => setMarked(m => m.map((v, j) => (j === i ? !v : v)))}>{l.text}</button>;
         })}
       </div>
-      <FbView fb={checked ? { tone: found === total && wrong === 0 ? 'ok' : 'warn', title: `You found ${found} of ${total} mistake${total > 1 ? 's' : ''}${wrong ? ` (and marked ${wrong} correct line${wrong > 1 ? 's' : ''})` : ''}`, html: `<ul style="margin:8px 0 0;padding-left:1.2em;list-style:disc">${notes}</ul>` } : null} />
+      <FbView fb={checked ? { tone: found === total && wrong === 0 ? 'ok' : 'warn', title: tr(`You found ${found} of ${total} mistake${total > 1 ? 's' : ''}${wrong ? ` (and marked ${wrong} correct line${wrong > 1 ? 's' : ''})` : ''}`, `Je vond ${found} van ${total} ${total === 1 ? 'fout' : 'fouten'}${wrong ? ` (en markeerde ${wrong} juiste ${wrong === 1 ? 'regel' : 'regels'})` : ''}`), html: `<ul style="margin:8px 0 0;padding-left:1.2em;list-style:disc">${notes}</ul>` } : null} />
       <div className="btn-row">
-        <button type="button" className="btn-primary" disabled={checked} onClick={() => { setChecked(true); markDone(); }}>Check</button>
-        <button type="button" className="btn-secondary" onClick={() => { setChecked(false); setMarked(b.lines.map(() => false)); }}>Try again</button>
+        <button type="button" className="btn-primary" disabled={checked} onClick={() => { setChecked(true); markDone(); }}>{tr('Check', 'Controleren')}</button>
+        <button type="button" className="btn-secondary" onClick={() => { setChecked(false); setMarked(b.lines.map(() => false)); }}>{tr('Try again', 'Opnieuw proberen')}</button>
       </div>
     </Card>
   );
 }
 
 function Dilemma({ b }: { b: B }) {
+  const tr = courseTranslator(useApp().course);
   const [done, markDone] = useDone(b.id);
   const [pick, setPick] = useState<number | null>(null);
-  const tones: Record<string, [FbTone, string]> = { good: ['ok', 'Good choice'], risky: ['warn', 'Risky'], bad: ['err', 'Think again'] };
+  const tones: Record<string, [FbTone, string]> = { good: ['ok', tr('Good choice', 'Goede keuze')], risky: ['warn', tr('Risky', 'Risicovol')], bad: ['err', tr('Think again', 'Denk nog eens na')] };
   const o = pick === null ? null : b.options[pick];
   const t = o ? tones[o.verdict] || tones.risky : null;
   return (
@@ -164,12 +176,13 @@ function Dilemma({ b }: { b: B }) {
         ))}
       </div>
       <FbView fb={o && t ? { tone: t[0], title: t[1], html: inline(o.outcome) } : null} />
-      {o && b.advice && <Feedback tone="info" title="Advice" html={inline(b.advice)} pop={false} />}
+      {o && b.advice && <Feedback tone="info" title={tr('Advice', 'Toelichting')} html={inline(b.advice)} pop={false} />}
     </Card>
   );
 }
 
 function Predict({ b }: { b: B }) {
+  const tr = courseTranslator(useApp().course);
   const [done, markDone] = useDone(b.id);
   const [pick, setPick] = useState<number | null>(null);
   return (
@@ -182,13 +195,14 @@ function Predict({ b }: { b: B }) {
             onClick={() => { setPick(i); markDone(); }}>{String(x)}</button>
         ))}
       </div>
-      <FbView fb={pick === null ? null : { tone: pick === b.answer ? 'ok' : 'err', title: pick === b.answer ? 'You predicted it' : 'The answer is ' + b.options[b.answer], html: inline(b.why) }} />
-      {pick !== null && b.reveal && <div className="mp-fade-in"><KTable head={b.reveal.head} rows={b.reveal.rows} caption="What the database returns" /></div>}
+      <FbView fb={pick === null ? null : { tone: pick === b.answer ? 'ok' : 'err', title: pick === b.answer ? tr('You predicted it', 'Goed voorspeld') : tr('The answer is ', 'Het antwoord is ') + b.options[b.answer], html: inline(b.why) }} />
+      {pick !== null && b.reveal && <div className="mp-fade-in"><KTable head={b.reveal.head} rows={b.reveal.rows} caption={tr('What the database returns', 'De uitkomst')} /></div>}
     </Card>
   );
 }
 
 function RoleTabs({ b }: { b: B }) {
+  const tr = courseTranslator(useApp().course);
   const [done, markDone] = useDone(b.id);
   const [cur, setCur] = useState(0);
   const seen = useRef(new Set([0]));
@@ -201,7 +215,7 @@ function RoleTabs({ b }: { b: B }) {
   const uid = 'rt-' + b.id, t = b.tabs[cur];
   return (
     <Card tag="Perspectives" title={b.title} done={done}>
-      <div role="tablist" aria-label={b.label || 'Perspectives'} className="tabs">
+      <div role="tablist" aria-label={b.label || tr('Perspectives', 'Perspectieven')} className="tabs">
         {b.tabs.map((x: B, i: number) => (
           <button key={i} ref={el => { tabs.current[i] = el; }} role="tab" type="button" className="tab" id={`${uid}-t${i}`} aria-controls={`${uid}-p`}
             aria-selected={i === cur} tabIndex={i === cur ? 0 : -1} onClick={() => select(i)}
@@ -221,6 +235,7 @@ function RoleTabs({ b }: { b: B }) {
 }
 
 function Builder({ b }: { b: B }) {
+  const tr = courseTranslator(useApp().course);
   const [done, markDone] = useDone(b.id);
   const order: number[] = b.shuffle || b.pieces.map((_: B, i: number) => i);
   const [line, setLine] = useState<number[]>([]);
@@ -229,22 +244,23 @@ function Builder({ b }: { b: B }) {
   const toggle = (idx: number) => { setLine(l => (l.includes(idx) ? l.filter(x => x !== idx) : [...l, idx])); setFb(null); };
   return (
     <Card tag="Build it" title={b.task} done={done}>
-      <div className={`drop-line chip-row${ok ? ' is-ok' : ''}`} aria-live="polite" aria-label="Your answer">
+      <div className={`drop-line chip-row${ok ? ' is-ok' : ''}`} aria-live="polite" aria-label={tr('Your answer', 'Jouw antwoord')}>
         {line.length ? line.map(idx => <button key={idx} type="button" className="chip-btn mp-fade-in" onClick={() => toggle(idx)}>{b.pieces[idx]}</button>)
-          : <span className="muted small">Select the pieces below in the right order…</span>}
+          : <span className="muted small">{tr('Select the pieces below in the right order…', 'Selecteer de onderdelen hieronder in de juiste volgorde…')}</span>}
       </div>
       <div className="chip-row">{order.filter(idx => !line.includes(idx)).map(idx => <button key={idx} type="button" className="chip-btn" onClick={() => toggle(idx)}>{b.pieces[idx]}</button>)}</div>
       <FbView fb={fb} />
       <div><button type="button" className="btn-primary" onClick={() => {
-        if (line.length < b.pieces.length) { setFb({ tone: 'info', html: inline(`Use all ${b.pieces.length} pieces.`) }); return; }
-        if (line.every((v, i) => v === i)) { setFb({ tone: 'ok', title: 'Correct', html: inline(b.success || '') }); markDone(); }
-        else setFb({ tone: 'err', title: 'Not yet', html: inline(b.hint || 'Read it top to bottom: which piece must come first? Select a piece to put it back.') });
-      }}>Check</button></div>
+        if (line.length < b.pieces.length) { setFb({ tone: 'info', html: inline(tr(`Use all ${b.pieces.length} pieces.`, `Gebruik alle ${b.pieces.length} onderdelen.`)) }); return; }
+        if (line.every((v, i) => v === i)) { setFb({ tone: 'ok', title: tr('Correct', 'Goed'), html: inline(b.success || '') }); markDone(); }
+        else setFb({ tone: 'err', title: tr('Not yet', 'Nog niet'), html: inline(b.hint || tr('Read it top to bottom: which piece must come first? Select a piece to put it back.', 'Lees van boven naar beneden: welk onderdeel hoort eerst? Selecteer een onderdeel om het terug te zetten.')) });
+      }}>{tr('Check', 'Controleren')}</button></div>
     </Card>
   );
 }
 
 function Stepper({ b }: { b: B }) {
+  const tr = courseTranslator(useApp().course);
   const [done, markDone] = useDone(b.id);
   const [i, setI] = useState(0);
   const [playing, setPlaying] = useState(false);
@@ -277,10 +293,10 @@ function Stepper({ b }: { b: B }) {
         ))}
       </p>
       <div className="btn-row">
-        <button type="button" className="btn-secondary btn-sm" disabled={i === 0} onClick={() => { setPlaying(false); setI(i - 1); }}>← Back</button>
-        <button type="button" className="btn-primary btn-sm" onClick={() => { if (playing) { setPlaying(false); return; } if (i >= n - 1) setI(0); setPlaying(true); }}>{playing ? 'Pause' : '▶ Play'}</button>
-        <button type="button" className="btn-secondary btn-sm" disabled={i === n - 1} onClick={() => { setPlaying(false); setI(i + 1); }}>Next →</button>
-        <span className="muted small">Step {i + 1} of {n}</span>
+        <button type="button" className="btn-secondary btn-sm" disabled={i === 0} onClick={() => { setPlaying(false); setI(i - 1); }}>{tr('← Back', '← Vorige')}</button>
+        <button type="button" className="btn-primary btn-sm" onClick={() => { if (playing) { setPlaying(false); return; } if (i >= n - 1) setI(0); setPlaying(true); }}>{playing ? tr('Pause', 'Pauzeren') : tr('▶ Play', '▶ Afspelen')}</button>
+        <button type="button" className="btn-secondary btn-sm" disabled={i === n - 1} onClick={() => { setPlaying(false); setI(i + 1); }}>{tr('Next →', 'Volgende →')}</button>
+        <span className="muted small">{tr(`Step ${i + 1} of ${n}`, `Stap ${i + 1} van ${n}`)}</span>
       </div>
     </Card>
   );
@@ -307,7 +323,13 @@ const BLOCKS: Record<string, (p: { b: B }) => ReactNode> = {
 
 export function KitBlock({ id }: { id: string }) {
   const { course } = useApp();
+  const t = courseTranslator(course);
   const b = course.kit?.[id];
+  if (b?.type === 'practice') {
+    const question = course.practice?.find(q => q.id === b.questionId);
+    return question ? <PracticeCard question={question} blockId={b.id} />
+      : <Feedback tone="warn" pop={false}>{t('This practice question could not be loaded.', 'Deze oefenvraag kon niet worden geladen.')}</Feedback>;
+  }
   const C = b && BLOCKS[b.type];
   if (!C) return null; // unknown blocks are dropped, as in the original
   return <C b={b} />;
